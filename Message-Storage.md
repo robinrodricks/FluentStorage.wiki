@@ -77,7 +77,7 @@ QueueMessage receivedMessage = QueueMessage.FromByteArray(wireData);
 
 These methods make sure that *all* of the message data is preserved, and also are backward compatible between any changes to this class.
 
-## Index
+## Providers
 
 - [In-Memory](#inmemory)
 - [Local Disk](#local-disk)
