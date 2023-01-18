@@ -1,0 +1,1 @@
+In order to use Key Vault reference [![NuGet](https://img.shields.io/nuget/v/FluentStorage.Microsoft.Azure.KeyVault.svg)](https://www.nuget.org/packages/FluentStorage.Microsoft.Azure.KeyVault) package first.
