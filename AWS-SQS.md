@@ -1,6 +1,6 @@
 
 In order to use [AWS Simple Queue Service](https://aws.amazon.com/sqs/) you need to reference
-[![NuGet](https://img.shields.io/nuget/v/FluentStorage.Amazon.Aws.svg)](https://www.nuget.org/packages/FluentStorage.Amazon.Aws/) first. The provider wraps around the standard AWS SDK.
+[![NuGet](https://img.shields.io/nuget/v/FluentStorage.AWS.svg)](https://www.nuget.org/packages/FluentStorage.AWS/) first. The provider wraps around the standard AWS SDK.
 
 To construct a publisher use the following:
 
