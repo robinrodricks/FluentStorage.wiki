@@ -8,6 +8,7 @@
 - [Databricks](https://github.com/robinrodricks/FluentStorage/wiki/Databricks-Storage)
 - [In-Memory, Local Disk & ZIP](https://github.com/robinrodricks/FluentStorage/wiki/Standard-Storage)
 - [FTP & FTPS Storage](https://github.com/robinrodricks/FluentStorage/wiki/FTP-Storage)
+- [SFTP Storage](https://github.com/robinrodricks/FluentStorage/wiki/SFTP-Storage)
 
 ## Getting Started
 
