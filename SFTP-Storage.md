@@ -1,4 +1,4 @@
-SFTP implementation is wrapping [SSH.NET](https://github.com/sshnet/SSH.NET/) library. As this is an external library, you need to reference [![NuGet](https://img.shields.io/nuget/v/FluentStorage.SFTP.svg)](https://www.nuget.org/packages/FluentStorage.SFTP/) package first.
+To use this, you need to reference [![NuGet](https://img.shields.io/nuget/v/FluentStorage.SFTP.svg)](https://www.nuget.org/packages/FluentStorage.SFTP/) package first, which wraps [SSH.NET](https://github.com/sshnet/SSH.NET/).
 
 The provider respects folder structure of the remote SFTP share.
 
