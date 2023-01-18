@@ -1,6 +1,4 @@
-In order to use Microsoft Azure blob or file storage you need to reference [![NuGet](https://img.shields.io/nuget/v/FluentStorage.Microsoft.Azure.Storage.svg)](https://www.nuget.org/packages/FluentStorage.Microsoft.Azure.Storage/) package first. The provider wraps around the standard Microsoft Storage SDK.
-
-For FluentStorage v9 use the according specific package Blobs [![NuGet](https://img.shields.io/nuget/v/FluentStorage.Microsoft.Azure.Storage.Blobs.svg)](https://www.nuget.org/packages/FluentStorage.Microsoft.Azure.Storage.Blobs/) wich is available for v9.
+In order to use Microsoft Azure blob or file storage you need to reference [![NuGet](https://img.shields.io/nuget/v/FluentStorage.Azure.Blobs.svg)](https://www.nuget.org/packages/FluentStorage.Azure.Blobs/).
 
 ## File Shares
 
