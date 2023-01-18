@@ -1,7 +1,5 @@
 # <img src="https://github.com/robinrodricks/FluentStorage/raw/develop/.github/logo.png" height="50" align="top"> Documentation
-    
-## Storage API
-
+ 
 FluentStorage supports many different storage types:
 
 - [Blob Storage](https://github.com/robinrodricks/FluentStorage/wiki/Blob-Storage) - store binary files of any size, that do not have any structure. Examples are Amazon S3, Azure Blob Storage, local folder etc.
