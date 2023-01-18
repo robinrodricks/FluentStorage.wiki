@@ -1,6 +1,5 @@
-# FluentStorage Documentation
-
-
+# <img src="https://github.com/robinrodricks/FluentStorage/raw/develop/.github/logo.png" height="50" style="vertical-align: middle; margin-bottom: 9px;"> Documentation
+    
 ## Storage Types
 
 ![Storagetypes](https://github.com/robinrodricks/FluentStorage/raw/master/doc/storagetypes.svg)
