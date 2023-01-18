@@ -4,12 +4,12 @@
 
 - [AWS S3 Storage](https://github.com/robinrodricks/FluentStorage/wiki/AWS-S3-Storage)
 - [GCP Storage](https://github.com/robinrodricks/FluentStorage/wiki/Google-Cloud-Storage)
-- [FTP & FTPS Storage](https://github.com/robinrodricks/FluentStorage/wiki/FTP-Storage)
-- [SFTP Storage](https://github.com/robinrodricks/FluentStorage/wiki/SFTP-Storage)
 - [Azure Blob and File Storage](https://github.com/robinrodricks/FluentStorage/wiki/Azure-Blob-Storage)
 - [Azure Data Lake](https://github.com/robinrodricks/FluentStorage/wiki/Azure-Data-Lake)
 - [Azure Key Vault](https://github.com/robinrodricks/FluentStorage/wiki/Azure-Key-Vault)
 - [Databricks](https://github.com/robinrodricks/FluentStorage/wiki/Databricks-Storage)
+- [FTP & FTPS Storage](https://github.com/robinrodricks/FluentStorage/wiki/FTP-Storage)
+- [SFTP Storage](https://github.com/robinrodricks/FluentStorage/wiki/SFTP-Storage)
 - [In-Memory, Disk & ZIP](https://github.com/robinrodricks/FluentStorage/wiki/Standard-Storage)
 
 
