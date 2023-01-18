@@ -2,7 +2,7 @@ SFTP implementation is wrapping [SSH.NET](https://github.com/sshnet/SSH.NET/) li
 
 The provider respects folder structure of the remote SFTP share.
 
-You can instantiate it either by using a simple helper method accepting the most basic parameters, like hostname, port, username and password, however for custom scenarios you can always construct your own instance of `FtpClient` from the FluentFTP library and pass it to FluentStorage to manage:
+You can instantiate it either by using a simple helper method accepting the most basic parameters, like hostname, port, username and password, however for custom scenarios you can always construct your own instance of `SftpClient` from the SSH.NET library and pass it to FluentStorage to manage:
 
 ```csharp
 IBlobStorage storage = StorageFactory.Blobs.Sftp("myhost.com", "username", "password");
