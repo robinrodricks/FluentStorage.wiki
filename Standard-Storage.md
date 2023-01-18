@@ -1,6 +1,6 @@
 Standard storage are the providers included in the base FluentStorage nuget.
 
-## Blob Storage
+## Standard Blob Storage
 
 ### In-Memory
 
@@ -56,7 +56,7 @@ To create from connection string:
 IBlobStorage storage = StorageFactory.Blobs.FromConnectionString("zip://path=path_to_file");
 ```
 
-## Message Storage
+## Standard Message Storage
 
 
 ### In-Memory
