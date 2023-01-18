@@ -1,5 +1,5 @@
 
-In order to use [Google Cloud Storage](https://cloud.google.com/storage/) reference [![NuGet](https://img.shields.io/nuget/v/FluentStorage.Gcp.CloudStorage.svg)](https://www.nuget.org/packages/FluentStorage.Gcp.CloudStorage) package first.
+In order to use [Google Cloud Storage](https://cloud.google.com/storage/) reference [![NuGet](https://img.shields.io/nuget/v/FluentStorage.GCP.svg)](https://www.nuget.org/packages/FluentStorage.GCP) package first.
 
 You definitely want to use FluentStorage for working with Google Storage, as it solves quite a few issues which are hard to beat with raw SDK:
 
