@@ -1,5 +1,3 @@
-# Blob Storage Providers
-
 This page lists blob storage providers available in FluentStorage
 
 ## Index
