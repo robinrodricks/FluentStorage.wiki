@@ -1,4 +1,4 @@
-In order to use, reference [![NuGet](https://img.shields.io/nuget/v/FluentStorage.Microsoft.Azure.DataLake.Store.svg)](https://www.nuget.org/packages/FluentStorage.Microsoft.Azure.DataLake.Store/) package first. Both **Gen1** and **Gen2** storage accounts are supported.
+In order to use, reference [![NuGet](https://img.shields.io/nuget/v/FluentStorage.Azure.DataLake.svg)](https://www.nuget.org/packages/FluentStorage.Azure.DataLake/) package first. Both **Gen1** and **Gen2** storage accounts are supported.
 
 ### Gen 1
 
