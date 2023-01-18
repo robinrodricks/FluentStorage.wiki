@@ -10,4 +10,4 @@ FluentStorage supports many different storage types:
 
 - [Data Transformation Sinks](https://github.com/robinrodricks/FluentStorage/wiki/Sinks) - encryption and compression data transformation sinks.
 
-![Storagetypes](https://github.com/robinrodricks/FluentStorage/raw/master/doc/storagetypes.svg)
+![Storagetypes](https://raw.githubusercontent.com/robinrodricks/FluentStorage/develop/.github/storagetypes.svg)
