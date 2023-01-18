@@ -1,4 +1,4 @@
-FTP implementation is provided by wrapping [FluentFTP](https://github.com/robinrodricks/FluentFTP) library. To use this, you need to reference [![NuGet](https://img.shields.io/nuget/v/FluentStorage.Ftp.svg)](https://www.nuget.org/packages/FluentStorage.Ftp/) package first.
+To use this, you need to reference [![NuGet](https://img.shields.io/nuget/v/FluentStorage.FTP.svg)](https://www.nuget.org/packages/FluentStorage.FTP/) package first, which wraps [FluentFTP](https://github.com/robinrodricks/FluentFTP).
 
 The provider respects folder structure of the remote FTP share.
 
