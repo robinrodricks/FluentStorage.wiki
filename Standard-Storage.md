@@ -1,4 +1,4 @@
-Standard storage are the providers included in the base FluentStorage nuget [![NuGet](https://img.shields.io/nuget/v/FluentStorage.svg)](https://www.nuget.org/packages/FluentStorage/).
+<img src="https://raw.githubusercontent.com/robinrodricks/FluentStorage/develop/.github/providers/local.png" width="128" align="right"></img> Standard storage are the providers included in the base FluentStorage nuget [![NuGet](https://img.shields.io/nuget/v/FluentStorage.svg)](https://www.nuget.org/packages/FluentStorage/).
 
 ## Standard Blob Storage
 
