@@ -1,3 +1,5 @@
+In order to use Azure Queue Storage reference [![NuGet](https://img.shields.io/nuget/v/FluentStorage.Azure.Queues.svg)](https://www.nuget.org/packages/FluentStorage.Azure.Queues) package first.
+
 
 ```csharp
 IMessagePublisher publisher = StorageFactory.Messages.AzureStorageQueuePublisher();
