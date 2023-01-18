@@ -1,6 +1,6 @@
 
 In order to use Microsoft Azure Service Bus you need to reference
-[![NuGet](https://img.shields.io/nuget/v/FluentStorage.Microsoft.Azure.ServiceBus.svg)](https://www.nuget.org/packages/FluentStorage.Microsoft.Azure.ServiceBus/) first. The provider wraps around the standard Microsoft Service Bus SDK.
+[![NuGet](https://img.shields.io/nuget/v/FluentStorage.Azure.ServiceBus.svg)](https://www.nuget.org/packages/FluentStorage.Azure.ServiceBus/) first. The provider wraps around the standard Microsoft Service Bus SDK.
 
 This provider supports both topics and queues, for publishing and receiving. To construct a publisher use the following:
 
