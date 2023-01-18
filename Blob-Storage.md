@@ -91,7 +91,7 @@ public async Task BlobStorage_sample2()
 
 The basic architecture of blobs is depicted in the following diagram:
 
-![](https://github.com/robinrodricks/FluentStorage/raw/master/doc/blobs-interfaces.svg)
+![](https://raw.githubusercontent.com/robinrodricks/FluentStorage/develop/.github/blobs-interfaces.svg)
 
 All of the core methods are defined in the `IBlobStorage` interface. This is the interface that's enough for a new storage provider to implement in order to add a new storage provider.
 
