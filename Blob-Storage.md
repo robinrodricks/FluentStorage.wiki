@@ -3,6 +3,7 @@
 - [AWS S3 Storage](https://github.com/robinrodricks/FluentStorage/wiki/AWS-S3-Storage)
 - [Azure Blob and File Storage](https://github.com/robinrodricks/FluentStorage/wiki/Azure-Blob-Storage)
 - [Azure Data Lake](https://github.com/robinrodricks/FluentStorage/wiki/Azure-Data-Lake)
+- [Azure Service Fabric](https://github.com/robinrodricks/FluentStorage/wiki/Azure-Service-Fabric)
 - [Google Cloud Storage](https://github.com/robinrodricks/FluentStorage/wiki/Google-Cloud-Storage)
 - [Azure Key Vault](https://github.com/robinrodricks/FluentStorage/wiki/Azure-Key-Vault)
 - [Databricks](https://github.com/robinrodricks/FluentStorage/wiki/Databricks-Storage)
