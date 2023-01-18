@@ -1,6 +1,6 @@
 # <img src="https://github.com/robinrodricks/FluentStorage/raw/develop/.github/logo.png" height="50" align="top"> Documentation
  
-FluentStorage supports many different storage types:
+FluentStorage supports 2 storage types:
 
 - [Blob Storage](https://github.com/robinrodricks/FluentStorage/wiki/Blob-Storage) - store unstructured binary files of any size. Examples are Amazon S3, Azure Blob Storage, local folder etc.
 
