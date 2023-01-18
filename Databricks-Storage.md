@@ -1,4 +1,4 @@
-In order to use Databricks on AWS/Azure you need to reference
+<img src="https://raw.githubusercontent.com/robinrodricks/FluentStorage/develop/.github/providers/databricks.png" width="128" align="right"></img> In order to use Databricks on AWS/Azure you need to reference
 [![NuGet](https://img.shields.io/nuget/v/FluentStorage.Databricks.svg)](https://www.nuget.org/packages/FluentStorage.Databricks/) first.
 
 ## Notebooks
