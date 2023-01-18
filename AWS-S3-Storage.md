@@ -1,4 +1,4 @@
-In order to use **S3** you need to reference [![NuGet](https://img.shields.io/nuget/v/FluentStorage.Amazon.Aws.svg)](https://www.nuget.org/packages/FluentStorage.Amazon.Aws/) package first. The provider wraps around the standard AWS SDK which is updated regularly, but adds a lot of untrivial workarounds that makes your life painless.
+In order to use **S3** you need to reference [![NuGet](https://img.shields.io/nuget/v/FluentStorage.AWS.svg)](https://www.nuget.org/packages/FluentStorage.Amazon.Aws/) package first. The provider wraps around the standard AWS SDK which is updated regularly, but adds a lot of untrivial workarounds that makes your life painless.
 
 ## Connecting
 
