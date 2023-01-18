@@ -1,4 +1,4 @@
-To use this, you need to reference [![NuGet](https://img.shields.io/nuget/v/FluentStorage.SFTP.svg)](https://www.nuget.org/packages/FluentStorage.SFTP/) package first, which wraps [SSH.NET](https://github.com/sshnet/SSH.NET/).
+<img src="https://raw.githubusercontent.com/robinrodricks/FluentStorage/develop/.github/providers/sftp.png" width="128" align="right"></img> To use this, you need to reference [![NuGet](https://img.shields.io/nuget/v/FluentStorage.SFTP.svg)](https://www.nuget.org/packages/FluentStorage.SFTP/) package first, which wraps [SSH.NET](https://github.com/sshnet/SSH.NET/).
 
 The provider respects folder structure of the remote SFTP share.
 
