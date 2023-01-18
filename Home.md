@@ -1,4 +1,4 @@
-# <img src="https://github.com/robinrodricks/FluentStorage/raw/develop/.github/logo.png" height="50" style="vertical-align: middle; margin-bottom: 9px;"> Documentation
+# <img src="https://github.com/robinrodricks/FluentStorage/raw/develop/.github/logo.png" height="50" align="top"> Documentation
     
 ## Storage Types
 
