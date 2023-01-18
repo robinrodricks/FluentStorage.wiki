@@ -16,10 +16,10 @@
 
 ### [Message Storage](https://github.com/robinrodricks/FluentStorage/wiki/Message-Storage)
 
-
 - [AWS SQS](https://github.com/robinrodricks/FluentStorage/wiki/AWS-SQS)
 - [Azure Queue Storage](https://github.com/robinrodricks/FluentStorage/wiki/Azure-Queue-Storage)
 - [Azure Service Bus](https://github.com/robinrodricks/FluentStorage/wiki/Azure-Service-Bus)
+- [Azure Event Hub](https://github.com/robinrodricks/FluentStorage/wiki/Azure-Event-Hub)
 - [In-Memory & Disk](https://github.com/robinrodricks/FluentStorage/wiki/Standard-Storage#standard-message-storage)
 
 ### [Data Transformation](https://github.com/robinrodricks/FluentStorage/wiki/Sinks)
