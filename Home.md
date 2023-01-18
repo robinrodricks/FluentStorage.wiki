@@ -1,7 +1,7 @@
 # FluentStorage Documentation
 
 
-## Features
+## Storage Types
 
 ![Storagetypes](https://github.com/robinrodricks/FluentStorage/raw/master/doc/storagetypes.svg)
 
