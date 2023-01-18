@@ -15,11 +15,11 @@ FluentStorage supports many messaging providers out of the box, including **Azur
 
 There are two abstractions available - **message publisher** and **message receiver**. As the name stands, one is publishing messages, and another is receiving them on another end.
 
-#### Publishing Messages
+### Publishing Messages
 
 To publish messages you will usually construct an instance of `IMessagePublisher` with an appropriate implementation. All the available implementations can be created using factory methods in the `FluentStorage.StorageFactory.Messages` class. More methods appear in that class as you reference an assembly containing specific implementations.
 
-#### Receiving Messages
+### Receiving Messages
 
 Similarly, to receive messages you can use factory methods to create receivers which all implement `IMessageReceiver` interface.
 
@@ -40,7 +40,7 @@ starts a message pump that listens for incoming queue messages and calls `Func<I
 
 You can find the list of supported messaging implementations [here](doc/messaging.md).
 
-#### Handling Large Messages
+### Handling Large Messages
 
 FluentStorage provides built-in capability to handle large message content by allowing you to offload message content over a certain threshold to an external blob storage. It works in the following way:
 
@@ -66,7 +66,7 @@ IMessageReceiver receiver = StorageFactory.Messages
   .HandleLargeContent(offloadStorage);
 ```
 
-#### Serialising/deserialising `QueueMessage`
+### Serialising/deserialising `QueueMessage`
 
 `QueueMessage` class itself is not a serialisable entity when we talk about JSON or built-in .NET binary serialisation due to the fact it is a functionally rich structure. However, you might want to transfer the whole `QueueMessage` across the wire sometimes. For these purposes you can use built-in binary methods:
 
