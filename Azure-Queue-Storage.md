@@ -1,4 +1,4 @@
-In order to use Azure Queue Storage reference [![NuGet](https://img.shields.io/nuget/v/FluentStorage.Azure.Queues.svg)](https://www.nuget.org/packages/FluentStorage.Azure.Queues) package first.
+<img src="https://raw.githubusercontent.com/robinrodricks/FluentStorage/develop/.github/providers/azure-queue-storage.png" width="128" align="right"></img> In order to use Azure Queue Storage reference [![NuGet](https://img.shields.io/nuget/v/FluentStorage.Azure.Queues.svg)](https://www.nuget.org/packages/FluentStorage.Azure.Queues) package first.
 
 
 ```csharp
