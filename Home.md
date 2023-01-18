@@ -2,9 +2,9 @@
  
 FluentStorage supports 2 storage types:
 
-- [Blob Storage](https://github.com/robinrodricks/FluentStorage/wiki/Blob-Storage) - store unstructured binary files of any size. Examples are Amazon S3, Azure Blob Storage, local folder etc.
+- [Blob Storage](https://github.com/robinrodricks/FluentStorage/wiki/Blob-Storage) - store unstructured binary files of any size. Examples are AWS S3, Azure Blob Storage, local folder etc.
 
-- [Message Storage](https://github.com/robinrodricks/FluentStorage/wiki/Message-Storage) - asynchronous mechanism to send and receive messages between disconnected systems. Examples are MSMQ, Azure Service Bus, Amazon Simple Queue.
+- [Message Storage](https://github.com/robinrodricks/FluentStorage/wiki/Message-Storage) - asynchronous mechanism to send and receive messages between disconnected systems. Examples are AWS SQS, MSMQ, Azure Service Bus.
 
 - [Data Transformation Sinks](https://github.com/robinrodricks/FluentStorage/wiki/Sinks) - encryption and compression data transformation sinks.
 
