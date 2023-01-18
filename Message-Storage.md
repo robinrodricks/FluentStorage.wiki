@@ -83,7 +83,7 @@ These methods make sure that *all* of the message data is preserved, and also ar
 - [Local Disk](#local-disk)
 - [Azure Storage Queue](#azure-storage-queue)
 - [Azure Service Bus](#azure-service-bus)
-- [Amazon Simple Queue](#amazon-simple-queue)
+- [AWS Simple Queue](#aws-sqs)
 
 ### In-Memory
 
@@ -211,9 +211,9 @@ Note that exception handler in Service Bus is for *informational purposes only*,
 
 
 
-### Amazon Simple Queue
+### AWS SQS
 
-In order to use [Amazon Simple Queue](https://aws.amazon.com/sqs/) you need to reference
+In order to use [AWS Simple Queue Service](https://aws.amazon.com/sqs/) you need to reference
 [![NuGet](https://img.shields.io/nuget/v/FluentStorage.Amazon.Aws.svg)](https://www.nuget.org/packages/FluentStorage.Amazon.Aws/) first. The provider wraps around the standard AWS SDK.
 
 To construct a publisher use the following:
