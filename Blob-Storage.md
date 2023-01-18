@@ -10,6 +10,18 @@
 - [FTP & FTPS Storage](https://github.com/robinrodricks/FluentStorage/wiki/FTP-Storage)
 - [SFTP Storage](https://github.com/robinrodricks/FluentStorage/wiki/SFTP-Storage)
 
+## Architecture
+
+![](https://raw.githubusercontent.com/robinrodricks/FluentStorage/develop/.github/blobs-interfaces.svg)
+
+## API
+
+All of the core methods are defined in the `IBlobStorage` interface. This is the interface that's enough for a new storage provider to implement in order to add a new storage provider.
+
+However, some providers support more than just basic operations, for instance Azure Blob Storage supports blob leasing, shared access signatures etc., therefore it actually implements `IAzureBlobStorage` interface that in turn implements `IBlobStorage` interface, and extends the functionality further. Same goes for AWS S3 and others.
+
+However, when you are browsing `IBlobStorage` interface, intellisesnse will shows you a plethora of methods that are not there. This is because there are plenty of **extension methods** defined for it. Extension methods add extra useful stuff, such as ability to write/read strings, JSON objects and so on, but they in turn use only methods from `IBlobStorage`. The decision to split those methods into extension methods was because that is logical functionality not dependent on any underlying implementation. Also implementing new storage providers is much easier, as you only have to implement a subset of methods.
+
 ## Getting Started
 
 Blob Storage stores files. A file has only two properties - `ID` and raw data. If you build an analogy with disk filesystem, file ID is a file name.
@@ -86,15 +98,3 @@ public async Task BlobStorage_sample2()
     string content = await storage.ReadTextAsync("mycontainer/someid");
 }
 ```
-
-## Architecture
-
-The basic architecture of blobs is depicted in the following diagram:
-
-![](https://raw.githubusercontent.com/robinrodricks/FluentStorage/develop/.github/blobs-interfaces.svg)
-
-All of the core methods are defined in the `IBlobStorage` interface. This is the interface that's enough for a new storage provider to implement in order to add a new storage provider.
-
-However, some providers support more than just basic operations, for instance Azure Blob Storage supports blob leasing, shared access signatures etc., therefore it actually implements `IAzureBlobStorage` interface that in turn implements `IBlobStorage` interface, and extends the functionality further. Same goes for AWS S3 and others.
-
-However, when you are browsing `IBlobStorage` interface, intellisesnse will shows you a plethora of methods that are not there. This is because there are plenty of **extension methods** defined for it. Extension methods add extra useful stuff, such as ability to write/read strings, JSON objects and so on, but they in turn use only methods from `IBlobStorage`. The decision to split those methods into extension methods was because that is logical functionality not dependent on any underlying implementation. Also implementing new storage providers is much easier, as you only have to implement a subset of methods.
