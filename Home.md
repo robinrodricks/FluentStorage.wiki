@@ -1,18 +1,18 @@
 # <img src="https://github.com/robinrodricks/FluentStorage/raw/develop/.github/logo.png" height="50" align="top"> Documentation
     
-## Storage Types
+## Storage API
+
+FluentStorage supports many different storage types:
+
+- [Blob Storage](https://github.com/robinrodricks/FluentStorage/wiki/Blob-Storage) - store binary files of any size, that do not have any structure. Examples are Amazon S3, Azure Blob Storage, local folder etc.
+
+- [Message Storage](https://github.com/robinrodricks/FluentStorage/wiki/Message-Storage) - asynchronous mechanism to send and receive messages between disconnected systems. Examples are MSMQ, Azure Service Bus, Amazon Simple Queue.
+
+- [Key/Value Storage](https://github.com/robinrodricks/FluentStorage/wiki/Key-Value-Storage) - store key/value pairs in cloud providers.
+
+- [Data Transformation Sinks](https://github.com/robinrodricks/FluentStorage/wiki/Sinks) - encryption and compression data tronsformation sinks.
 
 ![Storagetypes](https://github.com/robinrodricks/FluentStorage/raw/master/doc/storagetypes.svg)
-
-Storage.Net defines two different storage types:
-
-- **Blob Storage** is used to store arbitrary files of any size, that do not have any structure. The data is essentially a binary file. Examples of a blog storage is Azure Blob Storage, Amazon S3, local folder etc.
-- **Messaging** is an asynchronous mechanism to send and receive messages between disconnected systems. For instance MSMQ, Azure Service Bus, Amazon Simple Queue etc.
-
-Some effort has been made to document the supported storage options, you are welcome to contribute to documentation, or browse the following sections:
-
-- [Blob Storage Implementations](doc/blobs.md)
-- [Messaging Implementations](doc/messaging.md)
 
 ## Blob Storage
 
@@ -20,11 +20,11 @@ Blob Storage stores files. A file has only two properties - `ID` and raw data. I
 
 Blob Storage is really simple abstraction - you read or write file data by it's ID, nothing else.
 
-The entry point to a blog storage is [IBlobStorage](src/Storage.Net/Blobs/IBlobStorage.cs) interface. This interface is small but contains all possible methods to work with blobs, such as uploading and downloading data, listing storage contents, deleting files etc. The interface is kept small so that new storage providers can be added easily, without implementing a plethora of interface methods.
+The entry point to a blog storage is [IBlobStorage](src/FluentStorage/Blobs/IBlobStorage.cs) interface. This interface is small but contains all possible methods to work with blobs, such as uploading and downloading data, listing storage contents, deleting files etc. The interface is kept small so that new storage providers can be added easily, without implementing a plethora of interface methods.
 
 In addition to this interface, there are plency of extension methods which enrich the functionality, therefore you will see more methods than this interface actually declares. They add a lot of useful and functionality rich methods to work with storage. For instance, `IBlobStorage` upload functionality only works with streams, however extension methods allows you to upload text, stream, file or even a class as a blob. Extension methods are also provider agnostic, therefore all the rich functionality just works and doesn't have to be reimplemented in underlying data provider.
 
-All the storage implementations can be created either directly or using factory methods available in the `Storage.Net.StorageFactory.Blobs` class. More methods appear in that class as you reference a **NuGet** package containing specific implementations, however there are a few built-in implementations available out of the box as well. After referencing an appropriate package from NuGet you can call to a storage factory to create a respective storage implementation:
+All the storage implementations can be created either directly or using factory methods available in the `FluentStorage.StorageFactory.Blobs` class. More methods appear in that class as you reference a **NuGet** package containing specific implementations, however there are a few built-in implementations available out of the box as well. After referencing an appropriate package from NuGet you can call to a storage factory to create a respective storage implementation:
 
 ![](https://github.com/robinrodricks/FluentStorage/raw/master/doc/storagefactory-intellisense.gif)
 
@@ -34,11 +34,11 @@ You can also use connection strings to create blob storage instances. Connection
 IBlobStorage storage = StorageFactory.Blobs.FromConnectionString("azure.blobs://...parameters...");
 ```
 
-In this example we create a blob storage implementation which happens to be Microsoft Azure blob storage. The project is referencing an appropriate [nuget package](https://www.nuget.org/packages/Storage.Net.Microsoft.Azure.Storage.Blobs/). As blob storage methods promote streaming we create a `MemoryStream` over a string for simplicity sake. In your case the actual stream can come from a variety of sources.
+In this example we create a blob storage implementation which happens to be Microsoft Azure blob storage. The project is referencing an appropriate [nuget package](https://www.nuget.org/packages/FluentStorage.Microsoft.Azure.Storage.Blobs/). As blob storage methods promote streaming we create a `MemoryStream` over a string for simplicity sake. In your case the actual stream can come from a variety of sources.
 
 ```csharp
-using Storage.Net;
-using Storage.Net.Blobs;
+using FluentStorage;
+using FluentStorage.Blobs;
 using System.IO;
 using System.Text;
 
@@ -76,7 +76,7 @@ namespace Scenario
 }
 ```
 
-This is really simple, right? However, the code looks really long and boring. If I need to just save and read a string why the hell do I need to dance around with streams? That was examply my point when trying to use external SDKs. Why do we need to work in an ugly way if all we want to do is something simple? Therefore with Storage.Net you can decrease this code to just two lines of code:
+This is really simple, right? However, the code looks really long and boring. If I need to just save and read a string why the hell do I need to dance around with streams? That was examply my point when trying to use external SDKs. Why do we need to work in an ugly way if all we want to do is something simple? Therefore with FluentStorage you can decrease this code to just two lines of code:
 
 ```csharp
 public async Task BlobStorage_sample2()
@@ -109,7 +109,7 @@ However, when you are browsing `IBlobStorage` interface, intellisesnse will show
 
 #### Transform Sinks
 
-Transform sinks is another awesome feature of Storage.Net that works across all the storage providers. Transform sinks allow you to **transform data stream** for both upload and download to somehow transform the underlying stream of data. Examples of transform sinks would be *gzipping data* transparently, *encrypting it*, and so on.
+Transform sinks is another awesome feature of FluentStorage that works across all the storage providers. Transform sinks allow you to **transform data stream** for both upload and download to somehow transform the underlying stream of data. Examples of transform sinks would be *gzipping data* transparently, *encrypting it*, and so on.
 
 Let's say you would like to *gzip* all of the files that you upload/download to a storage. You can do that in the following way:
 
@@ -126,7 +126,7 @@ For more details on sinks available and how to implement your own sink, [read th
 
 ##### Implementation Details
 
-Due to the nature of the transforms, they can change both the underlying data, and stream size, therefore there is an issue with storage providers, as they need to know beforehand the size of the blob you are uploading. The matter becomes more complicated when some implementations need to calculate other statistics of the data before uploading i.e. hash, CRC and so on. Therefore the only *reliable* way to stream transformed data is to actually perform all of the transofrms, and then upload it. In this implementation, Storage.Net uses in-memory transforms to achieve this, however does it extremely efficiently by using [Microsoft.IO.RecyclableMemoryStream](https://github.com/Microsoft/Microsoft.IO.RecyclableMemoryStream) package that performs memory pooling and reclaiming for you so that you don't need to worry about software slowdows. You can read more about this technique [here](http://www.philosophicalgeek.com/2015/02/06/announcing-microsoft-io-recycablememorystream/).
+Due to the nature of the transforms, they can change both the underlying data, and stream size, therefore there is an issue with storage providers, as they need to know beforehand the size of the blob you are uploading. The matter becomes more complicated when some implementations need to calculate other statistics of the data before uploading i.e. hash, CRC and so on. Therefore the only *reliable* way to stream transformed data is to actually perform all of the transofrms, and then upload it. In this implementation, FluentStorage uses in-memory transforms to achieve this, however does it extremely efficiently by using [Microsoft.IO.RecyclableMemoryStream](https://github.com/Microsoft/Microsoft.IO.RecyclableMemoryStream) package that performs memory pooling and reclaiming for you so that you don't need to worry about software slowdows. You can read more about this technique [here](http://www.philosophicalgeek.com/2015/02/06/announcing-microsoft-io-recycablememorystream/).
 
 This also means that today a transform sink can upload a stream only as large as the amount of RAM available on your machine. I am, however, thinking of ways to go further than that, and there are some beta implementations available that might see the light soon.
 
@@ -139,13 +139,13 @@ Messaging is inteded for message passing between one or more systems in disconne
 
 To name a few examples, [Apache Kafka](http://kafka.apache.org/), [RabbitMQ](https://www.rabbitmq.com/), [Azure Service Bus](https://azure.microsoft.com/en-gb/services/service-bus/) are all falling into this category - essentially they are designed to pass messages. Some systems are more advanced to others of course, but most often it doesn't really matter.
 
-Storage.Net supports many messaging providers out of the box, including **Azure Service Bus Topics and Queues**, **Azure Event Hub** and others.
+FluentStorage supports many messaging providers out of the box, including **Azure Service Bus Topics and Queues**, **Azure Event Hub** and others.
 
 There are two abstractions available - **message publisher** and **message receiver**. As the name stands, one is publishing messages, and another is receiving them on another end.
 
 #### Publishing Messages
 
-To publish messages you will usually construct an instance of `IMessagePublisher` with an appropriate implementation. All the available implementations can be created using factory methods in the `Storage.Net.StorageFactory.Messages` class. More methods appear in that class as you reference an assembly containing specific implementations.
+To publish messages you will usually construct an instance of `IMessagePublisher` with an appropriate implementation. All the available implementations can be created using factory methods in the `FluentStorage.StorageFactory.Messages` class. More methods appear in that class as you reference an assembly containing specific implementations.
 
 #### Receiving Messages
 
@@ -170,7 +170,7 @@ You can find the list of supported messaging implementations [here](doc/messagin
 
 #### Handling Large Messages
 
-Storage.Net provides built-in capability to handle large message content by allowing you to offload message content over a certain threshold to an external blob storage. It works in the following way:
+FluentStorage provides built-in capability to handle large message content by allowing you to offload message content over a certain threshold to an external blob storage. It works in the following way:
 
 1. Check that message content is larger than `threshold value`.
 2. If not, do the usual processing.
