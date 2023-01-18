@@ -1,5 +1,3 @@
-This page lists blob storage providers available in FluentStorage
-
 ## Getting Started
 
 Blob Storage stores files. A file has only two properties - `ID` and raw data. If you build an analogy with disk filesystem, file ID is a file name.
