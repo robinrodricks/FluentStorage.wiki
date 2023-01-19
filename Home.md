@@ -1,6 +1,6 @@
 # <img src="https://github.com/robinrodricks/FluentStorage/raw/develop/.github/logo.png" height="50" align="top"> Documentation
  
-FluentStorage supports 2 storage types:
+- [Migration Guide](https://github.com/robinrodricks/FluentStorage/wiki/Migration-Guide) - how to migrate from Storage.NET and previous versions
 
 - [Blob Storage](https://github.com/robinrodricks/FluentStorage/wiki/Blob-Storage) - store unstructured binary files of any size. (AWS S3, Azure Blob Storage, GCP Storage, local folder..)
 
