@@ -1,4 +1,4 @@
-### [Project](/robinrodricks/FluentStorage/wiki)
+### [Index](/robinrodricks/FluentStorage/wiki)
 
 ### [Migration Guide](https://github.com/robinrodricks/FluentStorage/wiki/Migration-Guide)
 
