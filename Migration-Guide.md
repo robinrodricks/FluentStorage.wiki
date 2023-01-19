@@ -22,4 +22,4 @@ Change your **NuGet packages** and your **imports** using this mapping:
 
 ### API changes
 
-No other changes to the API have been made at present.
+No other breaking changes to the API have been made at present.
