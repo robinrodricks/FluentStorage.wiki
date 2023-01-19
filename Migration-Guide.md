@@ -1,6 +1,10 @@
 ## Migrating from Storage.NET
 
-| Storage.NET Nuget                                 | FluentStorage Nuget               |
+### Packaging changes
+
+Change your **NuGet packages** and your **imports** using this mapping:
+
+| Old name                                          | New name               |
 | ------------------------------------------------- | --------------------------------- |
 | Storage.Net                                       | FluentStorage                     |
 | Storage.Net.Amazon.Aws                            | FluentStorage.AWS                 |
@@ -15,3 +19,7 @@
 | Storage.Net.Microsoft.Azure.ServiceFabric         | FluentStorage.Azure.ServiceFabric |
 | Storage.Net.Microsoft.Azure.Queues                | FluentStorage.Azure.Queues        |
 | Storage.Net.Microsoft.Azure.DataLake.Storage.Gen1 | FluentStorage.Azure.DataLake      |
+
+### API changes
+
+No other changes to the API have been made at present.
