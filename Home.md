@@ -6,4 +6,4 @@ FluentStorage supports 2 storage types:
 
 - [Message Storage](https://github.com/robinrodricks/FluentStorage/wiki/Message-Storage) - send and receive messages between systems. (AWS SQS, MSMQ, Azure Service Bus..)
 
-- [Data Transformation Sinks](https://github.com/robinrodricks/FluentStorage/wiki/Sinks) - encryption and compression data transformation sinks.
+- [Data Transformation](https://github.com/robinrodricks/FluentStorage/wiki/Data-Transformation) - encryption and compression data transformation sinks.
