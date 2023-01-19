@@ -1,5 +1,7 @@
 ### [Project](/robinrodricks/FluentStorage/wiki)
 
+### [Migration Guide](https://github.com/robinrodricks/FluentStorage/wiki/Migration-Guide)
+
 ### [Blob Storage](https://github.com/robinrodricks/FluentStorage/wiki/Blob-Storage)
 
 - [AWS S3 Storage](https://github.com/robinrodricks/FluentStorage/wiki/AWS-S3-Storage)
