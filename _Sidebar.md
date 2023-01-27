@@ -1,5 +1,7 @@
 ### [Index](/robinrodricks/FluentStorage/wiki)
 
+### [Getting Started](https://github.com/robinrodricks/FluentStorage/wiki/Getting-Started)
+
 ### [Migration Guide](https://github.com/robinrodricks/FluentStorage/wiki/Migration-Guide)
 
 ### [Blob Storage](https://github.com/robinrodricks/FluentStorage/wiki/Blob-Storage)
