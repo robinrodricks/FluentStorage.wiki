@@ -1,4 +1,4 @@
-### Architecture
+## Architecture
 
 ![](https://raw.githubusercontent.com/robinrodricks/FluentStorage/develop/.github/sinks-memory.svg)
 
