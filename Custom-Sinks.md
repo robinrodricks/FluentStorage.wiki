@@ -42,7 +42,7 @@ public class GZipSink : ITransformSink
 
 This sink simply takes incoming stream and wraps it around in the standard built-in `GZipStream` from `System.IO.Compression` namespace.
 
-### Passing Your Sink To Storage
+## Passing Your Sink To Storage
 
 In order to use the sink, you can simply call `.WithSinks` extension method and pass the sink you want to use. For instance, to enable GZipSink do the following:
 
@@ -62,7 +62,7 @@ public static IBlobStorage WithGzipCompression(
 }
 ```
 
-### Chaining Sinks
+## Chaining Sinks
 
 `.WithSinks` extension method in fact accept an array of sinks, which means that sinks can be chained together. This is useful when you need to do multiple transformations at the same time. For instance, if I would like to both compress, and encrypt data in the target storage, I could initialise my storage in the following way:
 
