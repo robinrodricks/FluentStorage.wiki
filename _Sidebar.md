@@ -1,29 +1,32 @@
 ### [Index](/robinrodricks/FluentStorage/wiki)
 
-### [Getting Started](https://github.com/robinrodricks/FluentStorage/wiki/Getting-Started)
+### [Getting Started](/robinrodricks/FluentStorage/wiki/Getting-Started)
 
-### [Migration Guide](https://github.com/robinrodricks/FluentStorage/wiki/Migration-Guide)
+### [Migration Guide](/robinrodricks/FluentStorage/wiki/Migration-Guide)
 
-### [Blob Storage](https://github.com/robinrodricks/FluentStorage/wiki/Blob-Storage)
+### [Blob Storage](/robinrodricks/FluentStorage/wiki/Blob-Storage)
 
-- [AWS S3 Storage](https://github.com/robinrodricks/FluentStorage/wiki/AWS-S3-Storage)
-- [GCP Storage](https://github.com/robinrodricks/FluentStorage/wiki/Google-Cloud-Storage)
-- [Azure Blob & File Storage](https://github.com/robinrodricks/FluentStorage/wiki/Azure-Blob-Storage)
-- [Azure Data Lake](https://github.com/robinrodricks/FluentStorage/wiki/Azure-Data-Lake)
-- [Azure Key Vault](https://github.com/robinrodricks/FluentStorage/wiki/Azure-Key-Vault)
-- [Azure Service Fabric](https://github.com/robinrodricks/FluentStorage/wiki/Azure-Service-Fabric)
-- [Databricks](https://github.com/robinrodricks/FluentStorage/wiki/Databricks-Storage)
-- [FTP & FTPS Storage](https://github.com/robinrodricks/FluentStorage/wiki/FTP-Storage)
-- [SFTP Storage](https://github.com/robinrodricks/FluentStorage/wiki/SFTP-Storage)
-- [In-Memory, Disk & ZIP](https://github.com/robinrodricks/FluentStorage/wiki/Standard-Storage)
+- [AWS S3 Storage](/robinrodricks/FluentStorage/wiki/AWS-S3-Storage)
+- [GCP Storage](/robinrodricks/FluentStorage/wiki/Google-Cloud-Storage)
+- [Azure Blob & File Storage](/robinrodricks/FluentStorage/wiki/Azure-Blob-Storage)
+- [Azure Data Lake](/robinrodricks/FluentStorage/wiki/Azure-Data-Lake)
+- [Azure Key Vault](/robinrodricks/FluentStorage/wiki/Azure-Key-Vault)
+- [Azure Service Fabric](/robinrodricks/FluentStorage/wiki/Azure-Service-Fabric)
+- [Databricks](/robinrodricks/FluentStorage/wiki/Databricks-Storage)
+- [FTP & FTPS Storage](/robinrodricks/FluentStorage/wiki/FTP-Storage)
+- [SFTP Storage](/robinrodricks/FluentStorage/wiki/SFTP-Storage)
+- [In-Memory, Disk & ZIP](/robinrodricks/FluentStorage/wiki/Standard-Storage)
 
 
-### [Message Storage](https://github.com/robinrodricks/FluentStorage/wiki/Message-Storage)
+### [Message Storage](/robinrodricks/FluentStorage/wiki/Message-Storage)
 
-- [AWS SQS](https://github.com/robinrodricks/FluentStorage/wiki/AWS-SQS)
-- [Azure Queue Storage](https://github.com/robinrodricks/FluentStorage/wiki/Azure-Queue-Storage)
-- [Azure Service Bus](https://github.com/robinrodricks/FluentStorage/wiki/Azure-Service-Bus)
-- [Azure Event Hub](https://github.com/robinrodricks/FluentStorage/wiki/Azure-Event-Hub)
-- [In-Memory & Disk](https://github.com/robinrodricks/FluentStorage/wiki/Standard-Storage#standard-message-storage)
+- [AWS SQS](/robinrodricks/FluentStorage/wiki/AWS-SQS)
+- [Azure Queue Storage](/robinrodricks/FluentStorage/wiki/Azure-Queue-Storage)
+- [Azure Service Bus](/robinrodricks/FluentStorage/wiki/Azure-Service-Bus)
+- [Azure Event Hub](/robinrodricks/FluentStorage/wiki/Azure-Event-Hub)
+- [In-Memory & Disk](/robinrodricks/FluentStorage/wiki/Standard-Storage#standard-message-storage)
 
-### [Data Transformation](https://github.com/robinrodricks/FluentStorage/wiki/Data-Transformation)
+### [Data Transformation](/robinrodricks/FluentStorage/wiki/Data-Transformation)
+
+- [Data Compression](/robinrodricks/FluentStorage/wiki/Data-Compression)
+- [Data Encryption](/robinrodricks/FluentStorage/wiki/Data-Encryption)
