@@ -1,4 +1,4 @@
-## Available Sinks
+## Sinks
   - [GZip](/robinrodricks/FluentStorage/wiki/Data-Compression#gzip-compression)
   - [Rijndael Symmetric Encryption](/robinrodricks/FluentStorage/wiki/Data-Encryption#rijndael-symmetric-encryption)
   - [AES Symmetric Encryption](/robinrodricks/FluentStorage/wiki/Data-Encryption#aes-symmetric-encryption)
