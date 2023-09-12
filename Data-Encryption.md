@@ -1,5 +1,19 @@
 Part of the [Data Transformation](https://github.com/robinrodricks/FluentStorage/wiki/Data-Transformation) suite of functions.
 
+## AES Symmetric Encryption
+
+This sink implements [symmetric encryption](https://www.venafi.com/blog/what-symmetric-encryption) for upload/download data. I.e. uploaded data is encrypted with a key, and decrypted after download.
+
+It uses [AES](https://learn.microsoft.com/en-us/dotnet/api/system.security.cryptography.aes?view=net-7.0) encryption with default settings. You control which IV and Key are used.
+
+To add:
+
+```csharp
+IBlobStorage storage = StorageFactory.Blobs
+   .XXX()
+   .WithSymmetricEncryption(string encryptionKey)
+```
+
 ## Rijndael Symmetric Encryption
 
 This sink implements [symmetric encryption](https://www.venafi.com/blog/what-symmetric-encryption) for upload/download data. I.e. uploaded data is encrypted with a key, and decrypted after download.
@@ -28,18 +42,3 @@ void Main()
 ```
 
 Note that it's your own responsibility to store the key securely, make sure it's not put in plaintext anywhere it can be stoken from!
-
-
-## AES Symmetric Encryption
-
-This sink implements [symmetric encryption](https://www.venafi.com/blog/what-symmetric-encryption) for upload/download data. I.e. uploaded data is encrypted with a key, and decrypted after download.
-
-It uses [AES](https://learn.microsoft.com/en-us/dotnet/api/system.security.cryptography.aes?view=net-7.0) encryption with default settings. You control which IV and Key are used.
-
-To add:
-
-```csharp
-IBlobStorage storage = StorageFactory.Blobs
-   .XXX()
-   .WithSymmetricEncryption(string encryptionKey)
-```
