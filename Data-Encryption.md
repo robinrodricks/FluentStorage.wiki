@@ -11,7 +11,7 @@ To add:
 ```csharp
 IBlobStorage storage = StorageFactory.Blobs
    .XXX()
-   .WithSymmetricEncryption(string encryptionKey)
+   .WithAesSymmetricEncryption(string encryptionKey, string encryptionSecret)
 ```
 
 ## Rijndael Symmetric Encryption
@@ -25,7 +25,7 @@ To add:
 ```csharp
 IBlobStorage storage = StorageFactory.Blobs
    .XXX()
-   .WithSymmetricEncryption(string encryptionKey)
+   .WithSymmetricEncryption(string encryptionKey, string encryptionSecret)
 ```
 
 The encryption key is a baase64 encoded binary key. To generate it, you can use the following snippet:
