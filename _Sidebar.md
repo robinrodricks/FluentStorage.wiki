@@ -30,3 +30,4 @@
 
 - [Data Compression](/robinrodricks/FluentStorage/wiki/Data-Compression)
 - [Data Encryption](/robinrodricks/FluentStorage/wiki/Data-Encryption)
+- [Custom Sinks](/robinrodricks/FluentStorage/wiki/Custom-Sinks)
