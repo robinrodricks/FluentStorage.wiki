@@ -26,9 +26,9 @@ This also means that today a transform sink can upload a stream only as large as
 
 
 ## Available Sinks
-  - [GZip](#gzip-compression)
-  - [Rijndael Symmetric Encryption](#rijndael-symmetric-encryption)
-  - [AES Symmetric Encryption](#aes-symmetric-encryption)
+  - [GZip](/robinrodricks/FluentStorage/wiki/Data-Compression#gzip-compression)
+  - [Rijndael Symmetric Encryption](/robinrodricks/FluentStorage/wiki/Data-Encryption#rijndael-symmetric-encryption)
+  - [AES Symmetric Encryption](/robinrodricks/FluentStorage/wiki/Data-Encryption#aes-symmetric-encryption)
 
 
 ## Build Your Own Sink
