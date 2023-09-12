@@ -28,7 +28,8 @@ This also means that today a transform sink can upload a stream only as large as
 
 - Available Sinks
   - [GZip](#gzip-compression)
-  - [Symmetric Encryption](#symmetric-encryption)
+  - [Rijndael Symmetric Encryption](#rijndael-symmetric-encryption)
+  - [AES Symmetric Encryption](#aes-symmetric-encryption)
 - [Build Your Own](#build-your-own-sink)
 
 ## Available Sinks
@@ -43,7 +44,8 @@ IBlobStorage storage = StorageFactory.Blobs
    .WithGzipCompression(CompressionLevel compressionLevel = CompressionLevel.Optimal)
 ```
 
-## Symmetric Encryption
+
+## Rijndael Symmetric Encryption
 
 This sink implements [symmetric encryption](https://www.venafi.com/blog/what-symmetric-encryption) for upload/download data. I.e. uploaded data is encrypted with a key, and decrypted after download.
 
@@ -73,7 +75,20 @@ void Main()
 Note that it's your own responsibility to store the key securely, make sure it's not put in plaintext anywhere it can be stoken from!
 
 
-> the list of available sinks will be growing, this is a new functionality!
+## AES Symmetric Encryption
+
+This sink implements [symmetric encryption](https://www.venafi.com/blog/what-symmetric-encryption) for upload/download data. I.e. uploaded data is encrypted with a key, and decrypted after download.
+
+It uses [AES](https://learn.microsoft.com/en-us/dotnet/api/system.security.cryptography.aes?view=net-7.0) encryption with default settings. You control which IV and Key are used.
+
+To add:
+
+```csharp
+IBlobStorage storage = StorageFactory.Blobs
+   .XXX()
+   .WithSymmetricEncryption(string encryptionKey)
+```
+
 
 ## Build Your Own Sink
 
