@@ -4,56 +4,44 @@
 
 This provider supports both topics and queues, for publishing and receiving. To construct a publisher use the following:
 
-```csharp
-IMessagePublisher queuePublisher = StorageFactory.Messages.AzureServiceBusQueuePublisher(
-                       connectionString,
-                       queueName);
+### IMessageReceiver
 
-IMessagePublisher topicPublisher = StorageFactory.Messages.AzureServiceBusTopicPublisher(
-                       connectionString,
-                       topicName);
-```
+This new package introduces the following methods for the `IMessageReceiver` interface:
 
-To construct a receiver, use the following:
+- **AzureServiceBusTopicReceiver()** - Creates Azure Service Bus Receiver for topic and subscriptions
+- **AzureServiceBusQueueReceiver()** - Creates Azure Service Bus Receiver for queues
 
+Where `ServiceBusClientOptions` and `ServiceBusProcessorOptions` are optional parameters to fine-tune the options for the `ServiceBusClient` and `ServiceBusProcessor`:
 
-```csharp
-IMessageReceiver queueReceiver = StorageFactory.Messages.AzureServiceBusQueueReceiver(
-                       connectionString,
-                       queueName,
-                       peekLock);
+- [ServiceBusClientOptions docs](https://learn.microsoft.com/en-us/dotnet/api/azure.messaging.servicebus.servicebusclientoptions?view=azure-dotnet)
+- [ServiceBusProcessorOptions docs](https://learn.microsoft.com/en-us/dotnet/api/azure.messaging.servicebus.servicebusprocessoroptions?view=azure-dotnet)
 
-IMessageReceiver topicReceiver = StorageFactory.Messages.AzureServiceBusTopicReceiver(
-                       connectionString,
-                       topicName,
-                       subscriptionName,
-                       peekLock);
-```
+### IMessenger
+The interface used to send messages is `IMessenger` but is a bit limited because it doesn't have the notions of queues, topics and subscriptions.
 
-**peekLock** is a flag indicating [how to receive the message](https://docs.microsoft.com/en-us/rest/api/servicebus/peek-lock-message-non-destructive-read), is optional, and is `true` by default.
+So, if you want to use the `IMessenger` interface, when passing a channel you have to use this format:
+- _`q/queue name`_ for working with queues
+- _`t/topic name`_ for working with topics
+- _`t/topic name/subscription name`_ for working with subscriptions (as subscriptions are embedded inside topics)
 
-You also have an options to pass your own [MessageHandlerOptions](https://docs.microsoft.com/en-us/dotnet/api/microsoft.azure.servicebus.messagehandleroptions?view=azure-dotnet) to customise service bus behavior. For instance, if you need to define an exception handler that doesn't ignore errors (default behavior) and set for instance concurrency to more than 1 message (default) you could write the following:
+All the public methods of `IMessenger` that take a channel (or channel collections) in input need to follow this naming convention.
 
-```csharp
-var options = new MessageHandlerOptions(tExceptionReceiverHandler)
-{
-  AutoComplete = false,
-  MaxAutoRenewDuration = TimeSpan.FromMinutes(1),
-  MaxConcurrentCalls = 5 //instead of 1
-};
+### IAzureServiceBusMessenger
 
-private async Task ExceptionReceiverHandler(ExceptionReceivedEventArgs args)
-{
-    // your exception handling code
-}
+The new interface `IAzureServiceBusMessenger` extends `IMessenger`. So, if you cast your `AzureServiceBusMessenger` messenger to `IAzureServiceBusMessenger` you have access to these utility methods that target directly queues, messages, and subscriptions:
 
-IMessageReceiver topicReceiver = StorageFactory.Messages.AzureServiceBusTopicReceiver(
-                       connectionString,
-                       topicName,
-                       subscriptionName,
-                       peekLock,
-                       options);
-```
-
-Note that exception handler in Service Bus is for *informational purposes only*, it doesn't actually handle exceptions, and in case of errors the SDK [retries them automatically](https://docs.microsoft.com/en-us/dotnet/api/microsoft.azure.servicebus.messagehandleroptions.exceptionreceivedhandler?view=azure-dotnet#Microsoft_Azure_ServiceBus_MessageHandlerOptions_ExceptionReceivedHandler).
-
+- **SendToQueueAsync()** - Sends a collection of messages to the specified queue asynchronously.
+- **SendToQueueAsync()** - Sends a message to the specified queue asynchronously.
+- **SendToTopicAsync()** - Sends a collection of messages to the specified topic asynchronously.
+- **SendToTopicAsync()** - Sends a single message to the specified topic asynchronously.
+- **SendToSubscriptionAsync()** - Sends a collection of messages to the specified topic subscription asynchronously.
+- **SendToSubscriptionAsync()** - Sends a single message to the specified topic subscription asynchronously.
+- **CreateQueueAsync()** - Create a new Queue in Azure ServiceBus
+- **CreateTopicAsync()** - Create a new Topic in Azure ServiceBus
+- **CreateSubScriptionAsync()** - Create a new Subscription in Azure ServiceBus
+- **DeleteQueueAsync()** - Deletes the specified queue asynchronously.
+- **DeleteSubScriptionAsyn()** - Deletes the specified topic subscription asynchronously.
+- **DeleteTopicAsync()** - Deletes the specified topic asynchronously.
+- **CountQueueAsync()** - Counts the number of messages in the specified queue asynchronously.
+- **CountSubScriptionAsync()** - Counts the number of messages in the specified topic subscription asynchronously.
+- **CountTopicAsync()** - Counts the number of messages in the specified topic asynchronously
