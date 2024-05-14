@@ -2,7 +2,7 @@
 
 ## Connect to AWS S3
 
-There are a few overloads in this package, for instance:
+There are a many overloads called `AwsS3` with different options.
 
 ```csharp
 IBlobStorage storage = StorageFactory.Blobs.AwsS3(string accessKeyId,
