@@ -33,7 +33,7 @@ IBlobStorage storage = StorageFactory.Blobs.GoogleCloudStorageFromJson(
 
 The last parameter says whether the string is base64 encoded or not, which is handy if credentials are stored in some sort of config file.
 
-### Connection Strings
+## Connection Strings
 
 First, don't forget to initialise the module:
 
