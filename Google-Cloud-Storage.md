@@ -8,9 +8,7 @@ You definitely want to use FluentStorage for working with Google Storage, as it 
 
 ## Connect using environment variables
 
-If you have credentials stored in an environment variable.
-
-As described [here](https://cloud.google.com/storage/docs/reference/libraries#setting_up_authentication)
+If you have credentials stored in an environment variable. (As described [here](https://cloud.google.com/storage/docs/reference/libraries#setting_up_authentication))
 
 ```csharp
 IBlobStorage storage = StorageFactory.Blobs.GoogleCloudStorageFromEnvironmentVariable(string bucketName);
