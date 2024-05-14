@@ -14,7 +14,7 @@ IBlobStorage storage = StorageFactory.Blobs.AwsS3(string accessKeyId,
 
 ## Connect to DigitalOcean Spaces
 
-You can use the `DigitalOceanSpaces` method to connect to Digital Ocean spaces storage (S3 compatible).
+You can use the `DigitalOceanSpaces` method to connect to [DigitalOcean Spaces](https://www.digitalocean.com/products/spaces) storage (S3 compatible).
 
 ```csharp
 IBlobStorage storage = StorageFactory.Blobs.DigitalOceanSpaces(string accessKeyId,
@@ -26,7 +26,7 @@ string sessionToken = null);
 
 ## Connect to MinIO
 
-You can use the `MinIO` method to connect to MinIO storage servers (S3 compatible).
+You can use the `MinIO` method to connect to [MinIO](https://min.io/) storage servers (S3 compatible).
 
 ```csharp
 IBlobStorage storage = StorageFactory.Blobs.MinIO(string accessKeyId,
@@ -39,7 +39,7 @@ string sessionToken = null);
 
 ## Connect to Wasabi
 
-You can use the `Wasabi` method to connect to Wasabi storage (S3 compatible).
+You can use the `Wasabi` method to connect to [Wasabi](https://wasabi.com/) storage (S3 compatible).
 
 To obtain the `wasabiServiceUrl`, refer to [this Wasabi article](https://knowledgebase.wasabi.com/hc/en-us/articles/360015106031-What-are-the-service-URLs-for-Wasabi-s-different-storage-regions), and take the values in the `Service URL` column (add `https://` as a prefix).
 
