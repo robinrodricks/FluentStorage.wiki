@@ -16,18 +16,18 @@ IBlobStorage storage = StorageFactory.Blobs.GoogleCloudStorageFromEnvironmentVar
 
 ## Connect using credentials file
 
-If you have credentials stored in an external file.
+If you have credentials stored in an external JSON file.
 
 ```csharp
-IBlobStorage storage = StorageFactory.Blobs.GoogleCloudStorageFromEnvironmentVariable(string bucketName, string credentialsFilePath);
+IBlobStorage storage = StorageFactory.Blobs.GoogleCloudStorageFromJsonFile(string bucketName, string credentialsFilePath);
 ```
 
 ## Connect using credentials
 
-If you need the credentials passed as a string.
+If you need the credentials passed as a JSON string.
 
 ```csharp
-IBlobStorage storage = StorageFactory.Blobs.GoogleCloudStorageFromEnvironmentVariable(
+IBlobStorage storage = StorageFactory.Blobs.GoogleCloudStorageFromJson(
    string bucketName,
    string credentialsJsonString,
    bool isBase64EncodedString = false);
