@@ -24,7 +24,7 @@ IBlobStorage storage = StorageFactory.Blobs.GoogleCloudStorageFromEnvironmentVar
 
 ## Connect using credentials
 
-If you have credentials passed in a string.
+If you need the credentials passed as a string.
 
 ```csharp
 IBlobStorage storage = StorageFactory.Blobs.GoogleCloudStorageFromEnvironmentVariable(
