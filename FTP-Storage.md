@@ -14,6 +14,7 @@ var client = new FtpClient("myhost.com", 12345, new NetworkCredential("username"
 IBlobStorage storage = StorageFactory.Blobs.FtpFromFluentFtpClient(client);
 ```
 
+## Connection Strings
 To create from connection string, first register the module when your program starts by calling `StorageFactory.Modules.UseFtpStorage();` then use the following connections tring:
 
 ```csharp
