@@ -24,6 +24,8 @@ IBlobStorage storage = StorageFactory.Blobs.DigitalOceanSpaces(
 
 You can use the `MinIO` method to connect to [MinIO](https://min.io/) storage servers (S3 compatible).
 
+For `minioServerUrl`, you need to enter the absolute server URL of your MinIO endpoint.
+
 ```csharp
 IBlobStorage storage = StorageFactory.Blobs.MinIO(
     accessKeyId, secretAccessKey, bucketName, awsRegion, minioServerUrl);
