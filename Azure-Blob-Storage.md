@@ -18,13 +18,6 @@ IBlobStorage storage = StorageFactory.Blobs.FromConnectionString("azure.file://a
 ## Blob Storage
 <img src="https://raw.githubusercontent.com/robinrodricks/FluentStorage/develop/.github/providers/azure-blob-block.png" width="128" align="right"></img> 
 
-- [Native Operations](#native-operations)
-  - [Shared Access Signature Tokens](#sas-tokens)
-    - [Storage Account](#storage-account)
-    - [Container](#container)
-    - [Blob](#blob)
-  - [Blob Lease](#blob-lease)
-
 There are a few overloads in this package, for instance:
 
 ```csharp
@@ -55,7 +48,7 @@ This storage is working with `block blobs` only. We are planning to add `append 
 This package treats the first part of the path as **container name**. This allows you to have access to all the containers at once. For instance, path `root/file.txt` creates file `file.txt` in the root of container called `root`. `root/folder1/file.txt` creates file `file.txt` in folder `folder1` under container `root` and so on. You can check if the folder returned is a container by referring to `isContainer` custom property (`blob.Properties["IsContainer"] == "True"`).
 
 
-### Native Operations
+## Native Operations
 
 You can access some native, blob storage specific operations by casting (unsafe) `IBlobStorage` to `IAzureBlobStorage`.
 
