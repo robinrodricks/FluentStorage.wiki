@@ -37,6 +37,18 @@ string minioServerUrl,
 string sessionToken = null);
 ```
 
+## Connect to Wasabi
+
+You can use the `Wasabi` method to connect to Wasabi storage (S3 compatible).
+
+```csharp
+IBlobStorage storage = StorageFactory.Blobs.Wasabi(string accessKeyId,
+string secretAccessKey,
+string bucketName,
+string wasabiServiceUrl,
+string sessionToken = null);
+```
+
 ## Connection Strings
 
 To create with a connection string, first reference the module:
