@@ -65,12 +65,6 @@ IBlobStorage bs = StorageFactory.Blobs.AwsS3(
 
 [AwsCliCredentials](../../src/AWS/FluentStorage.Amazon.Aws/AwsCliCredentials.cs) class contains `credentials` file parrsing logic and some utility methods you mind find useful, for instance enumerating available profiles and so on.
 
-## Performance & Memory Consumption
-
-By default, `S3 SDK` is *extremely ineffective* and I have no idea why. Can it be that .NET developers are not paying enough attention to good quality code or Amazon is just not good in programming? In particular, SDK doesn't deal very well with streaming. When you stream with S3 SDK, it **accumulates data in memory and only uploads it on flush!**. Whoever designed it this way has probably never built real software. Unfortunately, S3 has a limitation that data length needs to be known beforehand in order to create a file. See issues [here](https://github.com/aws/aws-sdk-net/issues/1095) and [here](https://github.com/aws/aws-sdk-net/issues/1073) for more information.
-
-If you ever wonder why your application is slow, say thanks to Amazon engineers.
-
 
 #### Native Operations
 
