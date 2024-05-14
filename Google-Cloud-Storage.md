@@ -11,7 +11,8 @@ You definitely want to use FluentStorage for working with Google Storage, as it 
 If you have credentials stored in an environment variable. (As described [here](https://cloud.google.com/storage/docs/reference/libraries#setting_up_authentication))
 
 ```csharp
-IBlobStorage storage = StorageFactory.Blobs.GoogleCloudStorageFromEnvironmentVariable(string bucketName);
+IBlobStorage storage = StorageFactory.Blobs.GoogleCloudStorageFromEnvironmentVariable(
+   bucketName);
 ```
 
 ## Connect using credentials file
@@ -19,7 +20,8 @@ IBlobStorage storage = StorageFactory.Blobs.GoogleCloudStorageFromEnvironmentVar
 If you have credentials stored in an external JSON file.
 
 ```csharp
-IBlobStorage storage = StorageFactory.Blobs.GoogleCloudStorageFromJsonFile(string bucketName, string credentialsFilePath);
+IBlobStorage storage = StorageFactory.Blobs.GoogleCloudStorageFromJsonFile(
+   bucketName, credentialsFilePath);
 ```
 
 ## Connect using credentials
@@ -28,9 +30,7 @@ If you need the credentials passed as a JSON string.
 
 ```csharp
 IBlobStorage storage = StorageFactory.Blobs.GoogleCloudStorageFromJson(
-   string bucketName,
-   string credentialsJsonString,
-   bool isBase64EncodedString = false);
+   bucketName, credentialsJsonString, isBase64EncodedString = false);
 ```
 
 The last parameter says whether the string is base64 encoded or not, which is handy if credentials are stored in some sort of config file.
