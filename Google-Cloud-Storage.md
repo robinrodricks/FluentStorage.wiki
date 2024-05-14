@@ -6,6 +6,7 @@ You definitely want to use FluentStorage for working with Google Storage, as it 
 - Recursive and non-recursive listing
 - Upload and download operations are continuing to be optimised
 
+### Connect to GCP
 You can initialise it in one of few ways:
 
 #### Credentials stored in an environment variable
@@ -33,7 +34,7 @@ IBlobStorage storage = StorageFactory.Blobs.GoogleCloudStorageFromEnvironmentVar
 
 This method is fairly interesting, as it allows you to pass credential file content as a string. The last parameter says whether the string is base64 encoded or not, which is handy if credentials are stored in some sort of config file.
 
-#### From connecting string
+### Connection Strings
 
 First, don't forget to initialise the module:
 
