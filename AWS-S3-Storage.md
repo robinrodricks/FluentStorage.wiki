@@ -2,7 +2,7 @@
 
 ## Connect to AWS S3
 
-There are a many methods called `AwsS3` with different options.
+You can use the `AwsS3` methods to connect to [AWS S3](https://aws.amazon.com/s3/) storage.
 
 ```csharp
 IBlobStorage storage = StorageFactory.Blobs.AwsS3(string accessKeyId,
