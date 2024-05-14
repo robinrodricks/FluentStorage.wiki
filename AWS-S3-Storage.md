@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/robinrodricks/FluentStorage/develop/.github/providers/aws-s3.png" width="128" align="right"></img> In order to use **S3** you need to reference [![NuGet](https://img.shields.io/nuget/v/FluentStorage.AWS.svg)](https://www.nuget.org/packages/FluentStorage.AWS/) package first. The provider wraps around the standard AWS SDK which is updated regularly, but adds a lot of untrivial workarounds that makes your life painless.
 
-## Connecting
+## Connect to AWS S3
 
 There are a few overloads in this package, for instance:
 
@@ -12,7 +12,28 @@ IBlobStorage storage = StorageFactory.Blobs.AwsS3(string accessKeyId,
    RegionEndpoint regionEndpoint = null);
 ```
 
-Please see `StorageFactory.Blobs` factory entry for more options.
+## Connect to DigitalOcean Spaces
+
+```csharp
+IBlobStorage storage = StorageFactory.Blobs.DigitalOceanSpaces(string accessKeyId,
+string secretAccessKey,
+string bucketName,
+string digitalOceanRegion,
+string sessionToken = null);
+```
+
+## Connect to MinIO
+
+```csharp
+IBlobStorage storage = StorageFactory.Blobs.MinIO(string accessKeyId,
+string secretAccessKey,
+string bucketName,
+string awsRegion,
+string minioServerUrl,
+string sessionToken = null);
+```
+
+## Connect using Connection String
 
 To create with a connection string, first reference the module:
 
