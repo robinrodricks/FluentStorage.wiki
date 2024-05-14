@@ -2,6 +2,8 @@
 
 The provider respects folder structure of the remote FTP share.
 
+## Connect to FTP Server
+
 You can instantiate it either by using a simple helper method accepting the most basic parameters, like hostname, username and password, however for custom scenarios you can always construct your own instance of `FtpClient` from the FluentFTP library and pass it to FluentStorage to manage:
 
 ```csharp
