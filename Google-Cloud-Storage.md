@@ -6,10 +6,9 @@ You definitely want to use FluentStorage for working with Google Storage, as it 
 - Recursive and non-recursive listing
 - Upload and download operations are continuing to be optimised
 
-### Connect to GCP
-You can initialise it in one of few ways:
+## Connect using environment variables
 
-#### Credentials stored in an environment variable
+If you have credentials stored in an environment variable.
 
 As described [here](https://cloud.google.com/storage/docs/reference/libraries#setting_up_authentication)
 
@@ -17,13 +16,17 @@ As described [here](https://cloud.google.com/storage/docs/reference/libraries#se
 IBlobStorage storage = StorageFactory.Blobs.GoogleCloudStorageFromEnvironmentVariable(string bucketName);
 ```
 
-#### Credentials stored in an external file
+## Connect using credentials file
+
+If you have credentials stored in an external file.
 
 ```csharp
 IBlobStorage storage = StorageFactory.Blobs.GoogleCloudStorageFromEnvironmentVariable(string bucketName, string credentialsFilePath);
 ```
 
-#### Credentials passed in a string
+## Connect using credentials
+
+If you have credentials passed in a string.
 
 ```csharp
 IBlobStorage storage = StorageFactory.Blobs.GoogleCloudStorageFromEnvironmentVariable(
@@ -32,7 +35,7 @@ IBlobStorage storage = StorageFactory.Blobs.GoogleCloudStorageFromEnvironmentVar
    bool isBase64EncodedString = false);
 ```
 
-This method is fairly interesting, as it allows you to pass credential file content as a string. The last parameter says whether the string is base64 encoded or not, which is handy if credentials are stored in some sort of config file.
+The last parameter says whether the string is base64 encoded or not, which is handy if credentials are stored in some sort of config file.
 
 ### Connection Strings
 
