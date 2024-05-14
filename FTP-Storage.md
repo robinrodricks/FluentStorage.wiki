@@ -1,5 +1,7 @@
 <img src="https://raw.githubusercontent.com/robinrodricks/FluentStorage/develop/.github/providers/ftp.png" width="128" align="right"></img> To use this, you need to reference [![NuGet](https://img.shields.io/nuget/v/FluentStorage.FTP.svg)](https://www.nuget.org/packages/FluentStorage.FTP/) package first, which wraps [FluentFTP](https://github.com/robinrodricks/FluentFTP).
 
+You can use this package to connect to FTP and FTPS servers.
+
 The provider respects folder structure of the remote FTP share.
 
 ## Connect to FTP Server
