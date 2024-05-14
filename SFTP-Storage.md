@@ -2,6 +2,7 @@
 
 The provider respects folder structure of the remote SFTP share.
 
+## Connect to SFTP Server
 You can instantiate it either by using a simple helper method accepting the most basic parameters, like hostname, port, username and password, however for custom scenarios you can always construct your own instance of `SftpClient` from the SSH.NET library and pass it to FluentStorage to manage:
 
 ```csharp
@@ -15,6 +16,7 @@ var connectionInfo = new ConnectionInfo("sftp.foo.com", "guest", new PasswordAut
 IBlobStorage storage = StorageFactory.Blobs.Sftp(connectionInfo);
 ```
 
+## Connection Strings
 To create from connection string, first register the module when your program starts by calling `StorageFactory.Modules.UseSftpStorage();` then use the following connections tring:
 
 ```csharp
