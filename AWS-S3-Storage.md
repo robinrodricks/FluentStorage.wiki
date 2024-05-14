@@ -18,10 +18,10 @@ You can use the `DigitalOceanSpaces` method to connect to [DigitalOcean Spaces](
 
 ```csharp
 IBlobStorage storage = StorageFactory.Blobs.DigitalOceanSpaces(string accessKeyId,
-string secretAccessKey,
-string bucketName,
-string digitalOceanRegion,
-string sessionToken = null);
+   string secretAccessKey,
+   string bucketName,
+   string digitalOceanRegion,
+   string sessionToken = null);
 ```
 
 ## Connect to MinIO
@@ -30,11 +30,11 @@ You can use the `MinIO` method to connect to [MinIO](https://min.io/) storage se
 
 ```csharp
 IBlobStorage storage = StorageFactory.Blobs.MinIO(string accessKeyId,
-string secretAccessKey,
-string bucketName,
-string awsRegion,
-string minioServerUrl,
-string sessionToken = null);
+   string secretAccessKey,
+   string bucketName,
+   string awsRegion,
+   string minioServerUrl,
+   string sessionToken = null);
 ```
 
 ## Connect to Wasabi
@@ -45,10 +45,10 @@ To obtain the `wasabiServiceUrl`, refer to [this Wasabi article](https://knowled
 
 ```csharp
 IBlobStorage storage = StorageFactory.Blobs.Wasabi(string accessKeyId,
-string secretAccessKey,
-string bucketName,
-string wasabiServiceUrl,
-string sessionToken = null);
+   string secretAccessKey,
+   string bucketName,
+   string wasabiServiceUrl,
+   string sessionToken = null);
 ```
 
 ## Connection Strings
