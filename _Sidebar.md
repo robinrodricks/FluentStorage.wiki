@@ -13,7 +13,7 @@
 - [Azure Key Vault](/robinrodricks/FluentStorage/wiki/Azure-Key-Vault)
 - [Azure Service Fabric](/robinrodricks/FluentStorage/wiki/Azure-Service-Fabric)
 - [Databricks](/robinrodricks/FluentStorage/wiki/Databricks-Storage)
-- [FTP & FTPS Storage](/robinrodricks/FluentStorage/wiki/FTP-Storage)
+- [FTP Storage](/robinrodricks/FluentStorage/wiki/FTP-Storage)
 - [SFTP Storage](/robinrodricks/FluentStorage/wiki/SFTP-Storage)
 - [In-Memory, Disk & ZIP](/robinrodricks/FluentStorage/wiki/Standard-Storage)
 
