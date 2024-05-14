@@ -41,6 +41,8 @@ string sessionToken = null);
 
 You can use the `Wasabi` method to connect to Wasabi storage (S3 compatible).
 
+To obtain the `wasabiServiceUrl`, refer to [this Wasabi article](https://knowledgebase.wasabi.com/hc/en-us/articles/360015106031-What-are-the-service-URLs-for-Wasabi-s-different-storage-regions) and add `https://` as a prefix.
+
 ```csharp
 IBlobStorage storage = StorageFactory.Blobs.Wasabi(string accessKeyId,
 string secretAccessKey,
