@@ -13,7 +13,7 @@ IBlobStorage storage = StorageFactory.Blobs.AwsS3(
 
 You can use the `DigitalOceanSpaces` method to connect to [DigitalOcean Spaces](https://www.digitalocean.com/products/spaces) storage (S3 compatible).
 
-To obtain the `digitalOceanRegion`, you need to enter the DigitalOcean Region endpoint, like `nyc3`. This is internally combined into the following string which is used as the Service URL: `"https://{digitalOceanRegion}.digitaloceanspaces.com"`.
+For `digitalOceanRegion`, you need to enter the DigitalOcean Region endpoint, like `nyc3`. This is internally combined into the following string which is used as the Service URL: `"https://{digitalOceanRegion}.digitaloceanspaces.com"`.
 
 ```csharp
 IBlobStorage storage = StorageFactory.Blobs.DigitalOceanSpaces(
