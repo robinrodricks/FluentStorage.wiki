@@ -66,6 +66,6 @@ IBlobStorage bs = StorageFactory.Blobs.AwsS3(
 [AwsCliCredentials](../../src/AWS/FluentStorage.Amazon.Aws/AwsCliCredentials.cs) class contains `credentials` file parrsing logic and some utility methods you mind find useful, for instance enumerating available profiles and so on.
 
 
-#### Native Operations
+## Native Operations
 
 Native operations are exposed via [IAwsS3BlobStorageNativeOperations](../../src/AWS/FluentStorage.Amazon.Aws/Blobs/IAwsS3BlobStorage.cs) interface.
