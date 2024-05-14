@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/robinrodricks/FluentStorage/develop/.github/providers/gcp.png" width="128" align="right"></img> In order to use [Google Cloud Storage](https://cloud.google.com/storage/) reference [![NuGet](https://img.shields.io/nuget/v/FluentStorage.GCP.svg)](https://www.nuget.org/packages/FluentStorage.GCP) package first.
 
-You definitely want to use FluentStorage for working with Google Storage, as it solves quite a few issues which are hard to beat with raw SDK:
+You definitely want to use FluentStorage for working with Google Storage, as it solves quite a few issues which are hard to manage with the raw SDK:
 
 - Listing of files and folders
 - Recursive and non-recursive listing
