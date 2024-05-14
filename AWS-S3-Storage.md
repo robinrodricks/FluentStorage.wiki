@@ -33,7 +33,7 @@ string minioServerUrl,
 string sessionToken = null);
 ```
 
-## Connect using Connection String
+## Connection Strings
 
 To create with a connection string, first reference the module:
 
