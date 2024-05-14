@@ -2,7 +2,7 @@
 
 ## Connect to AWS S3
 
-There are a many overloads called `AwsS3` with different options.
+There are a many methods called `AwsS3` with different options.
 
 ```csharp
 IBlobStorage storage = StorageFactory.Blobs.AwsS3(string accessKeyId,
@@ -14,6 +14,8 @@ IBlobStorage storage = StorageFactory.Blobs.AwsS3(string accessKeyId,
 
 ## Connect to DigitalOcean Spaces
 
+You can use the `DigitalOceanSpaces` method to connect to Digital Ocean spaces storage (S3 compatible).
+
 ```csharp
 IBlobStorage storage = StorageFactory.Blobs.DigitalOceanSpaces(string accessKeyId,
 string secretAccessKey,
@@ -23,6 +25,8 @@ string sessionToken = null);
 ```
 
 ## Connect to MinIO
+
+You can use the `MinIO` method to connect to MinIO storage servers (S3 compatible).
 
 ```csharp
 IBlobStorage storage = StorageFactory.Blobs.MinIO(string accessKeyId,
