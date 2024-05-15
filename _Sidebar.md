@@ -4,6 +4,8 @@
 
 ### [Migration Guide](/robinrodricks/FluentStorage/wiki/Migration-Guide)
 
+### [Standard Storage](/robinrodricks/FluentStorage/wiki/Standard-Storage)
+
 ### [Blob Storage](/robinrodricks/FluentStorage/wiki/Blob-Storage)
 
 - [AWS S3 Storage](/robinrodricks/FluentStorage/wiki/AWS-S3-Storage)
@@ -15,8 +17,6 @@
 - [Databricks](/robinrodricks/FluentStorage/wiki/Databricks-Storage)
 - [FTP Storage](/robinrodricks/FluentStorage/wiki/FTP-Storage)
 - [SFTP Storage](/robinrodricks/FluentStorage/wiki/SFTP-Storage)
-- [In-Memory, Disk & ZIP](/robinrodricks/FluentStorage/wiki/Standard-Storage)
-
 
 ### [Message Storage](/robinrodricks/FluentStorage/wiki/Message-Storage)
 
@@ -24,7 +24,6 @@
 - [Azure Queue Storage](/robinrodricks/FluentStorage/wiki/Azure-Queue-Storage)
 - [Azure Service Bus](/robinrodricks/FluentStorage/wiki/Azure-Service-Bus)
 - [Azure Event Hub](/robinrodricks/FluentStorage/wiki/Azure-Event-Hub)
-- [In-Memory & Disk](/robinrodricks/FluentStorage/wiki/Standard-Storage#standard-message-storage)
 
 ### [Data Transformation](/robinrodricks/FluentStorage/wiki/Data-Transformation)
 
