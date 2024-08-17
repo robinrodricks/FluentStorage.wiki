@@ -1,6 +1,8 @@
 ## Providers
 
 - [AWS S3 Storage](https://github.com/robinrodricks/FluentStorage/wiki/AWS-S3-Storage)
+- [MinIO Storage](/robinrodricks/FluentStorage/wiki/MinIO-Storage)
+- [DigitalOcean Spaces Storage](/robinrodricks/FluentStorage/wiki/DigitalOcean-Spaces-Storage)
 - [Azure Blob and File Storage](https://github.com/robinrodricks/FluentStorage/wiki/Azure-Blob-Storage)
 - [Azure Data Lake](https://github.com/robinrodricks/FluentStorage/wiki/Azure-Data-Lake)
 - [Azure Service Fabric](https://github.com/robinrodricks/FluentStorage/wiki/Azure-Service-Fabric)
