@@ -1,5 +1,10 @@
 <img src="https://raw.githubusercontent.com/robinrodricks/FluentStorage/develop/.github/providers/aws-s3.png" width="128" align="right"></img> In order to use **AWS S3** or **S3-compatible** storage you need to reference [![NuGet](https://img.shields.io/nuget/v/FluentStorage.AWS.svg)](https://www.nuget.org/packages/FluentStorage.AWS/) package first. The provider wraps around the standard AWS SDK which is updated regularly, but adds a lot of untrivial workarounds that makes your life painless.
 
+## Special features for S3
+
+- Remote directory recursion occurs on S3 cloud rather than locally (`ListFolderAsync` API).
+- `ListOptions` has a `PageSize` parameter which can be used to control the internal paging size used for remote recursion.
+
 ## Connect to AWS S3
 
 You can use the `AwsS3` methods to connect to [AWS S3](https://aws.amazon.com/s3/) storage.
