@@ -80,20 +80,8 @@ Message receiver polls this folder every second to check for new files, get the 
 
 The provider is built into FluentStorage main package.
 
-To construct, use:
-
-```csharp
-IMessagePublisher publisher = StorageFactory.Messages.DirectoryFilesPublisher(path);
-
-IMessageReceiver receiver = StorageFactory.Messages.DirectoryFilesReceiver(path);
-```
-
-`path` is the path to the storage directory. It doesn't have to exist at the moment of construction, and will be created automagically.
-
 To construct from a connection string, use:
 
 ```csharp
-IMessagePublisher publisher = StorageFactory.Messages.PublisherFromConnectionString("disk://path=the_path");
-
-IMessageReceiver receiver = StorageFactory.Messages.ReceiverFromConnectionString("disk://path=the_path");
+IMessenger messenger = StorageFactory.Messages.MessengerFromConnectionString("disk://path=the_path");
 ```
