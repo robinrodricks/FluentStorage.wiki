@@ -22,10 +22,10 @@ There are a few overloads in this package, for instance:
 
 ```csharp
 //create from account name and key (secret)
-IBlobStorage storage = StorageFactory.Blobs.AzureBlobStorage(accountName, accountKey);
+IBlobStorage storage = StorageFactory.Blobs.AzureBlobStorageWithSharedKey(accountName, accountKey);
 
 //create to use local development storage emulator
-IBlobStorage storage = StorageFactory.Blobs.AzureBlobDevelopmentStorage();
+IBlobStorage storage = StorageFactory.Blobs.AzureBlobStorageWithLocalEmulator();
 
 //create an instance of Microsoft Azure Blob Storage that wraps around native CloudBlobClient
 IBlobStorage storage = StorageFactory.Blobs.AzureBlobStorage(client);
@@ -33,7 +33,7 @@ IBlobStorage storage = StorageFactory.Blobs.AzureBlobStorage(client);
 
 Please use the native option with caution, as it exposes the internal native client reference which may change in future.
 
-To use connection strings, first register the module when your program starts by calling `StorageFactory.Modules.UseAzureStorage();` then use the following:
+To use connection strings, first register the module when your program starts by calling `StorageFactory.Modules.UseAzureBlobStorage();` then use the following:
 
 ```csharp
 //using account name and key
@@ -61,7 +61,7 @@ You can obtain a SAS (Shared Access Signature) tokens to the following objects:
 Getting SAS token for an account involves granting limited access to entire account. To grant it, for instance, for one hour from now, create a policy first:
 
 ```csharp
-var policy = new AccountSasPolicy(DateTime.UtcNow, TimeSpan.FromHours(1));
+var policy = new AccountSasPolicy(DateTimeOffset.?, TimeSpan.FromHours(1));
 ```
 
 By default the policy is configured to give only `List` and `Read` permissions, meaning that users will be able to list containers and blobs, and also read them. You can customise policy permissions by modifying the `Permissions` flag property, for instance to also have `Write` permission you could explicitly assign it:
@@ -84,7 +84,7 @@ The second boolean parameter indicates whether to return full URL to the storage
 To connect to an account using a policy, use the following factory method:
 
 ```csharp
-IBlobStorage sasInstance = StorageFactory.Blobs.AzureBlobStorageFromSas(sasUrl);
+IBlobStorage sasInstance = StorageFactory.Blobs.AzureBlobStorageWithSas(sasUrl);
 ```
 
 ##### Container
