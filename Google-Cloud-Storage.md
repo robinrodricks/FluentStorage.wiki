@@ -9,7 +9,7 @@ You definitely want to use FluentStorage for working with Google Storage, as it 
 
 ## Connect using Service Account IAM 
 
-You can configure Service Account IAM permissions for accessing GCS buckets, but then simply omit the `cred` in the connection string, and it will fallback to Workload Identity setup.
+You can configure Service Account IAM permissions for accessing GCS buckets, and then simply omit the `cred` in the connection string, and then FluentStorage will fallback to connecting using the Workload Identity setup.
 
 You can thn use makes it impossible to use [Application Default Credentials](https://cloud.google.com/docs/authentication/application-default-credentials) (ADC), which is the recommended authentication approach for workloads running on Google Cloud and even for local development via                                                                                                                                                                                                                                                                                                                                                                                                                         `gcloud auth application-default login`.
 
