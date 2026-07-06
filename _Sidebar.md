@@ -9,8 +9,10 @@
 ### [Blob Storage](/robinrodricks/FluentStorage/wiki/Blob-Storage)
 
 - [AWS S3 Storage](/robinrodricks/FluentStorage/wiki/AWS-S3-Storage)
+- [Cloudflare R2 Storage](/robinrodricks/FluentStorage/wiki/Cloudflare-R2-Storage)
 - [MinIO Storage](/robinrodricks/FluentStorage/wiki/MinIO-Storage)
 - [DigitalOcean Spaces Storage](/robinrodricks/FluentStorage/wiki/DigitalOcean-Spaces-Storage)
+- [Wasabi Storage](/robinrodricks/FluentStorage/wiki/Wasabi-Storage)
 - [GCP Storage](/robinrodricks/FluentStorage/wiki/Google-Cloud-Storage)
 - [Azure Blob & File Storage](/robinrodricks/FluentStorage/wiki/Azure-Blob-Storage)
 - [Azure Data Lake](/robinrodricks/FluentStorage/wiki/Azure-Data-Lake)
