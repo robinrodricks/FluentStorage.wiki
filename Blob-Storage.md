@@ -4,6 +4,7 @@
 - [Cloudflare R2 Storage](/robinrodricks/FluentStorage/wiki/Cloudflare-R2-Storage)
 - [MinIO Storage](/robinrodricks/FluentStorage/wiki/MinIO-Storage)
 - [DigitalOcean Spaces Storage](/robinrodricks/FluentStorage/wiki/DigitalOcean-Spaces-Storage)
+- [Wasabi Storage](/robinrodricks/FluentStorage/wiki/Wasabi-Storage)
 - [Azure Blob and File Storage](/robinrodricks/FluentStorage/wiki/Azure-Blob-Storage)
 - [Azure Data Lake](/robinrodricks/FluentStorage/wiki/Azure-Data-Lake)
 - [Azure Service Fabric](/robinrodricks/FluentStorage/wiki/Azure-Service-Fabric)
