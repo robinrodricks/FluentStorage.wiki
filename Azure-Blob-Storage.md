@@ -49,23 +49,59 @@ To create with connection string:
 IBlobStorage storage = StorageFactory.Blobs.FromConnectionString("azure.file://account=account_name;key=secret_value");
 ```
 
+To create an instance of Azure Files that wraps around the native SDK `ShareServiceClient` (use the native option with caution)
+
+```csharp
+IBlobStorage storage = StorageFactory.Blobs.AzureFiles(client);
+```
+
 ## Blob Storage
 <img src="https://raw.githubusercontent.com/robinrodricks/FluentStorage/develop/.github/providers/azure-blob-block.png" width="128" align="right"></img> 
 
-There are a few overloads in this package, for instance:
+To create Azure Blob Storage with Shared Key:
 
 ```csharp
-//create from account name and key (secret)
 IBlobStorage storage = StorageFactory.Blobs.AzureBlobStorageWithSharedKey(accountName, accountKey);
+IBlobStorage storage = StorageFactory.Blobs.AzureBlobStorageWithSharedKey(accountName, accountKey, cloudEnvironment);
+IBlobStorage storage = StorageFactory.Blobs.AzureBlobStorageWithSharedKey(accountName, accountKey, serviceUri, cloudEnvironment);
+```
 
-//create to use local development storage emulator
-IBlobStorage storage = StorageFactory.Blobs.AzureBlobStorageWithLocalEmulator();
+To create Azure Blob Storage with Azure AD (optionally with AD Authority endpoint):
 
-//create an instance of Microsoft Azure Blob Storage that wraps around native CloudBlobClient
+```csharp
+IBlobStorage storage = StorageFactory.Blobs.AzureBlobStorageWithAzureAd(accountName, tenantId, applicationId, applicationSecret);
+IBlobStorage storage = StorageFactory.Blobs.AzureBlobStorageWithAzureAd(accountName, tenantId, applicationId, applicationSecret, cloudEnvironment);
+IBlobStorage storage = StorageFactory.Blobs.AzureBlobStorageWithAzureAd(accountName, tenantId, applicationId, applicationSecret, activeDirectoryAuthEndpoint);
+IBlobStorage storage = StorageFactory.Blobs.AzureBlobStorageWithAzureAd(accountName, tenantId, applicationId, applicationSecret, activeDirectoryAuthEndpoint, cloudEnvironment);
+```
+
+To create Azure Blob Storage with Token Credentials:
+
+```csharp
+IBlobStorage storage = StorageFactory.Blobs.AzureBlobStorageWithTokenCredential(accountName, tokenCredential);
+IBlobStorage storage = StorageFactory.Blobs.AzureBlobStorageWithTokenCredential(accountName, tokenCredential, cloudEnvironment);
+```
+
+To create Azure Blob Storage with Managed Identity:
+
+```csharp
+IBlobStorage storage = StorageFactory.Blobs.AzureBlobStorageWithMsi(accountName);
+IBlobStorage storage = StorageFactory.Blobs.AzureBlobStorageWithMsi(accountName, cloudEnvironment);
+IBlobStorage storage = StorageFactory.Blobs.AzureBlobStorageWithMsi(accountName, clientId);
+IBlobStorage storage = StorageFactory.Blobs.AzureBlobStorageWithMsi(accountName, clientId, cloudEnvironment);
+```
+
+To create an instance of Azure Blob Storage that wraps around the native SDK `CloudBlobClient` (use the native option with caution)
+
+```csharp
 IBlobStorage storage = StorageFactory.Blobs.AzureBlobStorage(client);
 ```
 
-Please use the native option with caution, as it exposes the internal native client reference which may change in future.
+To create an instance of Azure Blob Storage that uses the local development storage emulator:
+
+```csharp
+IBlobStorage storage = StorageFactory.Blobs.AzureBlobStorageWithLocalEmulator();
+```
 
 To use connection strings, first register the module when your program starts by calling `StorageFactory.Modules.UseAzureBlobStorage();` then use the following:
 
