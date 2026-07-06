@@ -7,9 +7,43 @@ To create file share by storage name and key:
 
 ```csharp
 IBlobStorage storage = StorageFactory.Blobs.AzureFiles(accountName, accountKey);
+IBlobStorage storage = StorageFactory.Blobs.AzureFiles(accountName, accountKey, serviceUri);
 ```
 
-or connection string:
+To create Azure Files with Shared Key:
+
+```csharp
+IBlobStorage storage = StorageFactory.Blobs.AzureFilesWithSharedKey(accountName, accountKey);
+IBlobStorage storage = StorageFactory.Blobs.AzureFilesWithSharedKey(accountName, accountKey, cloudEnvironment);
+IBlobStorage storage = StorageFactory.Blobs.AzureFilesWithSharedKey(accountName, accountKey, serviceUri, cloudEnvironment);
+```
+
+To create Azure Files with Azure AD (optionally with AD Authority endpoint):
+
+```csharp
+IBlobStorage storage = StorageFactory.Blobs.AzureFilesWithAzureAd(accountName, tenantId, applicationId, applicationSecret);
+IBlobStorage storage = StorageFactory.Blobs.AzureFilesWithAzureAd(accountName, tenantId, applicationId, applicationSecret, cloudEnvironment);
+IBlobStorage storage = StorageFactory.Blobs.AzureFilesWithAzureAd(accountName, tenantId, applicationId, applicationSecret, activeDirectoryAuthEndpoint);
+IBlobStorage storage = StorageFactory.Blobs.AzureFilesWithAzureAd(accountName, tenantId, applicationId, applicationSecret, activeDirectoryAuthEndpoint, cloudEnvironment);
+```
+
+To create Azure Files with Token Credentials:
+
+```csharp
+IBlobStorage storage = StorageFactory.Blobs.AzureFilesWithTokenCredential(accountName, tokenCredential);
+IBlobStorage storage = StorageFactory.Blobs.AzureFilesWithTokenCredential(accountName, tokenCredential, cloudEnvironment);
+```
+
+To create Azure Files with Managed Identity:
+
+```csharp
+IBlobStorage storage = StorageFactory.Blobs.AzureFilesWithMsi(accountName);
+IBlobStorage storage = StorageFactory.Blobs.AzureFilesWithMsi(accountName, cloudEnvironment);
+IBlobStorage storage = StorageFactory.Blobs.AzureFilesWithMsi(accountName, clientId);
+IBlobStorage storage = StorageFactory.Blobs.AzureFilesWithMsi(accountName, clientId, cloudEnvironment);
+```
+
+To create with connection string:
 
 ```csharp
 IBlobStorage storage = StorageFactory.Blobs.FromConnectionString("azure.file://account=account_name;key=secret_value");
