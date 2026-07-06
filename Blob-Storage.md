@@ -1,17 +1,18 @@
 ## Providers
 
-- [AWS S3 Storage](https://github.com/robinrodricks/FluentStorage/wiki/AWS-S3-Storage)
+- [AWS S3 Storage](/robinrodricks/FluentStorage/wiki/AWS-S3-Storage)
+- [Cloudflare R2 Storage](/robinrodricks/FluentStorage/wiki/Cloudflare-R2-Storage)
 - [MinIO Storage](/robinrodricks/FluentStorage/wiki/MinIO-Storage)
 - [DigitalOcean Spaces Storage](/robinrodricks/FluentStorage/wiki/DigitalOcean-Spaces-Storage)
-- [Azure Blob and File Storage](https://github.com/robinrodricks/FluentStorage/wiki/Azure-Blob-Storage)
-- [Azure Data Lake](https://github.com/robinrodricks/FluentStorage/wiki/Azure-Data-Lake)
-- [Azure Service Fabric](https://github.com/robinrodricks/FluentStorage/wiki/Azure-Service-Fabric)
-- [Google Cloud Storage](https://github.com/robinrodricks/FluentStorage/wiki/Google-Cloud-Storage)
-- [Azure Key Vault](https://github.com/robinrodricks/FluentStorage/wiki/Azure-Key-Vault)
-- [Databricks](https://github.com/robinrodricks/FluentStorage/wiki/Databricks-Storage)
-- [In-Memory, Local Disk & ZIP](https://github.com/robinrodricks/FluentStorage/wiki/Standard-Storage)
-- [FTP & FTPS Storage](https://github.com/robinrodricks/FluentStorage/wiki/FTP-Storage)
-- [SFTP Storage](https://github.com/robinrodricks/FluentStorage/wiki/SFTP-Storage)
+- [Azure Blob and File Storage](/robinrodricks/FluentStorage/wiki/Azure-Blob-Storage)
+- [Azure Data Lake](/robinrodricks/FluentStorage/wiki/Azure-Data-Lake)
+- [Azure Service Fabric](/robinrodricks/FluentStorage/wiki/Azure-Service-Fabric)
+- [Google Cloud Storage](/robinrodricks/FluentStorage/wiki/Google-Cloud-Storage)
+- [Azure Key Vault](/robinrodricks/FluentStorage/wiki/Azure-Key-Vault)
+- [Databricks](/robinrodricks/FluentStorage/wiki/Databricks-Storage)
+- [In-Memory, Local Disk & ZIP](/robinrodricks/FluentStorage/wiki/Standard-Storage)
+- [FTP & FTPS Storage](/robinrodricks/FluentStorage/wiki/FTP-Storage)
+- [SFTP Storage](/robinrodricks/FluentStorage/wiki/SFTP-Storage)
 
 ## Architecture
 
