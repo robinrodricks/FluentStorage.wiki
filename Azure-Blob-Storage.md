@@ -43,7 +43,7 @@ IBlobStorage storage = StorageFactory.Blobs.AzureFilesWithMsi(accountName, clien
 IBlobStorage storage = StorageFactory.Blobs.AzureFilesWithMsi(accountName, clientId, cloudEnvironment);
 ```
 
-To create with connection string:
+To create with connection string, first register the module when your program starts by calling `StorageFactory.Modules.UseAzureBlobStorage();` then use the following:
 
 ```csharp
 IBlobStorage storage = StorageFactory.Blobs.FromConnectionString("azure.file://account=account_name;key=secret_value");
