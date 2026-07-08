@@ -1,3 +1,14 @@
+## Migrating from FluentStorage v7 to v8+
+
+### Removed packages
+
+| Package | Reason |
+|---------|--------|
+| `FluentStorage.Databricks` | We will no longer maintain this package because DBFS is not a mainstream storage backend for a storage abstraction library. |
+| `FluentStorage.Azure.EventHub` | Due to low community usage, we will no longer maintain this package. |
+| `FluentStorage.Azure.DataLake` | We are no longer maintaining this package because it only supports Azure Data Lake Gen1, which has been superseded by Azure Data Lake Storage Gen2. Gen1 is a legacy service and is no longer recommended by Microsoft for new development. |
+| `FluentStorage.Azure.ServiceFabric` | We will no longer maintain this package because Service Fabric is neither a first-class object storage service nor a messaging service, which places it outside our current scope. It also has extremely low community usage. |
+
 ## Migrating from Storage.NET
 
 ### Packaging changes
