@@ -1,1 +1,0 @@
-<img src="https://raw.githubusercontent.com/robinrodricks/FluentStorage/develop/.github/providers/azure-event-hub.png" width="128" align="right"></img> In order to use Azure Event Hub reference [![NuGet](https://img.shields.io/nuget/v/FluentStorage.Azure.EventHub.svg)](https://www.nuget.org/packages/FluentStorage.Azure.EventHub) package first.
