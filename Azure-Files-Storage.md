@@ -61,4 +61,4 @@ IBlobStorage storage = StorageFactory.Blobs.AzureFiles(client);
 
 You can access some native, blob storage specific operations by casting (unsafe) `IBlobStorage` to `IAzureBlobStorage`.
 
-See [text](https://github.com/robinrodricks/FluentStorage/wiki/Azure-Blob-Storage#native-operations) for more info.
+See [this article](https://github.com/robinrodricks/FluentStorage/wiki/Azure-Blob-Storage#native-operations) for more info.
