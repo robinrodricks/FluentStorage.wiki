@@ -17,8 +17,6 @@
 - [Azure Blob & File Storage](/robinrodricks/FluentStorage/wiki/Azure-Blob-Storage)
 - [Azure Data Lake](/robinrodricks/FluentStorage/wiki/Azure-Data-Lake)
 - [Azure Key Vault](/robinrodricks/FluentStorage/wiki/Azure-Key-Vault)
-- [Azure Service Fabric](/robinrodricks/FluentStorage/wiki/Azure-Service-Fabric)
-- [Databricks](/robinrodricks/FluentStorage/wiki/Databricks-Storage)
 - [FTP Storage](/robinrodricks/FluentStorage/wiki/FTP-Storage)
 - [SFTP Storage](/robinrodricks/FluentStorage/wiki/SFTP-Storage)
 
@@ -27,7 +25,6 @@
 - [AWS SQS](/robinrodricks/FluentStorage/wiki/AWS-SQS)
 - [Azure Queue Storage](/robinrodricks/FluentStorage/wiki/Azure-Queue-Storage)
 - [Azure Service Bus](/robinrodricks/FluentStorage/wiki/Azure-Service-Bus)
-- [Azure Event Hub](/robinrodricks/FluentStorage/wiki/Azure-Event-Hub)
 
 ### [Data Transformation](/robinrodricks/FluentStorage/wiki/Data-Transformation)
 
