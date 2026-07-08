@@ -46,48 +46,6 @@ IBlobStorage storage = StorageFactory.Blobs.FromConnectionString("azure.blobs://
 In this example we create a blob storage implementation which happens to be Microsoft Azure blob storage. The project is referencing an appropriate [nuget package](https://www.nuget.org/packages/FluentStorage.Microsoft.Azure.Storage.Blobs/). As blob storage methods promote streaming we create a `MemoryStream` over a string for simplicity sake. In your case the actual stream can come from a variety of sources.
 
 ```csharp
-using FluentStorage;
-using FluentStorage.Blobs;
-using System.IO;
-using System.Text;
-
-namespace Scenario
-{
-   public class DocumentationScenarios
-   {
-      public async Task RunAsync()
-      {
-         //create the storage using a factory method
-         IBlobStorage storage = StorageFactory.Blobs.AzureBlobStorageWithSharedKey(
-            "storage name",
-            "storage key");
-
-         //upload it
-         string content = "test content";
-         using (var s = new MemoryStream(Encoding.UTF8.GetBytes(content)))
-         {
-            await storage.WriteAsync("mycontainer/someid", s);
-         }
-
-         //read back
-         using (var s = new MemoryStream())
-         {
-            using (Stream ss = await storage.OpenReadAsync("mycontainer/someid"))
-            {
-               await ss.CopyToAsync(s);
-
-               //content is now "test content"
-               content = Encoding.UTF8.GetString(s.ToArray());
-            }
-         }
-      }
-   }
-}
-```
-
-This is really simple, right? However, the code looks really long and boring. If I need to just save and read a string why the hell do I need to dance around with streams? That was examply my point when trying to use external SDKs. Why do we need to work in an ugly way if all we want to do is something simple? Therefore with FluentStorage you can decrease this code to just two lines of code:
-
-```csharp
 public async Task BlobStorage_sample2()
 {
     IBlobStorage storage = StorageFactory.Blobs.AzureBlobStorageWithSharedKey(
