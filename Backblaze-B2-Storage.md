@@ -2,7 +2,7 @@
 
 ## Connect to Backblaze B2
 
-You can use the `Backblaze B2` method to connect to [Backblaze B2](https://www.backblaze.com/cloud-storage/) storage servers (S3 compatible).
+You can use the `BackblazeB2` method to connect to [Backblaze B2](https://www.backblaze.com/cloud-storage/) storage servers (S3 compatible).
 
 ```csharp
 IBlobStorage storage = StorageFactory.Blobs.BackblazeB2(
