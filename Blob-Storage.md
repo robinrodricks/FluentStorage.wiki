@@ -14,10 +14,6 @@
 - [FTP & FTPS Storage](/robinrodricks/FluentStorage/wiki/FTP-Storage)
 - [SFTP Storage](/robinrodricks/FluentStorage/wiki/SFTP-Storage)
 
-## Architecture
-
-![](https://raw.githubusercontent.com/robinrodricks/FluentStorage/develop/.github/blobs-interfaces.svg)
-
 ## API
 
 All of the core methods are defined in the `IBlobStorage` interface. This is the interface that's enough for a new storage provider to implement in order to add a new storage provider.
