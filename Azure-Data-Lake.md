@@ -1,4 +1,4 @@
-## Azure Data Lake Gen 1
+## Azure Data Lake Gen 1 [deprecated]
 
 <img src="https://raw.githubusercontent.com/robinrodricks/FluentStorage/develop/.github/providers/azure-data-lake.png" width="128" align="right"></img> 
 In order to use Azure DataLake Gen 1, reference [![NuGet](https://img.shields.io/nuget/v/FluentStorage.Azure.DataLake.svg)](https://www.nuget.org/packages/FluentStorage.Azure.DataLake/) package first.
