@@ -32,6 +32,10 @@ Extension methods are no longer required as a means for users to call functions 
 - `StorageFactory.Blobs.AwsS3` -> `AwsS3Storage.FromCredentials`
 - `StorageFactory.Blobs.CloudflareR2` -> `CloudflareR2Storage.FromCredentials`
 
+### Type changes
+
+Collections returned by APIs will always be `List` instead of `IReadOnlyCollection`. 
+
 ### Renamed API
 
 The entire FluentStorage API surface was redesigned from scratch to keep it meaningful, simple and consistent.
