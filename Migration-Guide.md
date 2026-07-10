@@ -32,7 +32,7 @@ Extension methods are no longer required as a means for users to call functions 
 - `StorageFactory.Blobs.AwsS3` -> `AwsS3Storage.FromCredentials`
 - `StorageFactory.Blobs.CloudflareR2` -> `CloudflareR2Storage.FromCredentials`
 
-All Factory API will now return the concrete Store class rather than a generic IBucket. The advantages are:
+All Factory API will now return the concrete `*Store` class rather than a generic `IBucket`. The advantages are:
 
 - Store class implements multiple interfaces therefore returning a single interface does not suffice
 - Store class implements special API outside interfaces which is now easily accessible
