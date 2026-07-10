@@ -1,6 +1,116 @@
 ## Migrating from FluentStorage v7 to v8+
 
-### Removed packages
+### 1. Exclusively async API
+
+All methods should be async by now. The old goal of supporting sync and async makes no sense since all cloud transfer APIs are async and the handful of edge cases like local memory storage and local disk storage do not matter. So we need to drop "Async" in all API names, for example `WriteAsnc -> Write`, and `ListAsync -> List`.
+
+### 2. Remove extension methods
+
+I see no reason why extension methods are needed as a means for users to call functions within the factory classes. I think it would be better to directly access the factory classes to create instances. Also the factory method API names should be shortened. My solution is to allow direct access to the factory classes:
+
+- `StorageFactory.Blobs.AwsS3` -> `S3Factory.AwsS3`
+- `StorageFactory.Blobs.CloudflareR2` -> `S3Factory.CloudflareR2`
+- `StorageFactory.Blobs.AzureFilesWithSharedKey` -> `AzureFilesFactory.SharedKey`
+- `StorageFactory.Blobs.AzureFilesWithTokenCredential` -> `AzureFilesFactory.TokenCredential`
+
+### 3. Improve API names
+
+"Write" and "GetList" are strange and undescriptive. I want API names that are meaningful and give way for higher level APIs.
+
+This will be the new API surface of `IBlobStorage`.
+
+- `GetObject` / `SetObject` to read/write blobs in buckets (with overloads for `byte[]` and `Stream`)
+- `ListBuckets` to get a list of buckets
+- `DeleteObject` to delete a blob
+- `ObjectExists` to check if a blob exists
+- `GetObjectInfo` to get blob info like size, modified date, content type, storage class, metadata, etag
+- `SetObjectInfo` to change blob metadata
+- `OpenRead` to open a read stream to a blob
+
+### 4. New high level APIs
+
+Easy to implement for S3/S3-compatible/Azure Blob/Azure Files:
+
+- `GetClient` will return the internal AWS/Azure client object that can be used for platform specific API calls
+- `GetPresignedUrl` should be a new top level API and not just provider specific
+- `ListObjects` to get a list of all objects inside a bucket
+- `ListDirectory` to get a list of objects inside a bucket's virtual folder (supported by many cloud providers)
+- `DeleteObjects` to delete multiple blobs
+- `DeleteDirectory` to delete all objects in a bucket's virtual folder
+- `CopyObject` to copy object from one filename to another
+- `CopyObjects` to copy multiple objects
+- `MoveObject` to copy object from one filename to another
+- `UploadObject` to upload a file into a bucket
+- `DownloadObject` to download a object into the file system
+- `UploadDirectory` to transfer an entire folder from disk to the bucket
+- `DownloadDirectory` to download an entire virtual folder from bucket to disk
+
+As per suggestion from @gumbarros:
+
+- `ListObjectsEnumerable` to get a list of all objects inside a bucket with `IAsyncEnumerable`
+- `ListDirectoryEnumerable` to get a list of all objects inside a virtual directory with `IAsyncEnumerable`
+
+And future planned API:
+
+- `CreateBucket` - create bucket if does not exist
+- `DeleteBucket` - delete bucket if it exists
+- `BucketExists` - check if bucket exists
+
+### 5. New file system APIs
+
+For FTP/SFTP we will have a new interface called `IFileServer` which will introduce these filesystem APIs, focusing on a unified API between both FTP and SFTP servers.
+
+- `Connect` - connect/[auto connect](https://github.com/robinrodricks/FluentFTP/wiki/Automatic-Connection) to the server
+- `Disconect` - disconnect from the server
+- `Execute` - arbitrary FTP/SSH command execution
+- `GetServer` - get server metadata (see [this](https://github.com/robinrodricks/FluentFTP/wiki/Server-Information))
+- `GetCapabilities` - get server capabilities
+- `OpenWrite` - open a write stream to a file
+- `OpenAppend`  - open a append stream to a file
+- `DirectoryExists` 
+- `MoveDirectory` 
+- `RenameDirectory` 
+- `GetFileChecksum` - compute a hash/checksum for a file
+- `GetFilePermissions` - get chmod
+- `SetFilePermissions` - set chmod
+
+### 6. Improve interface names
+
+Short and descriptive interface names.
+
+- `IBlobStorage` -> `IBucket` because it manages a single bucket's contents
+- `IBlob` -> `IObject` as it caters to a single object within a bucket
+
+The reasoning is that "bucket" and "object" are more common terminology across our providers:
+
+| Provider | Top-level container | Stored item | Virtual folder |
+|----------|----------------------|-------------|-----------------|
+| AWS S3 | Bucket | Object | Prefix |
+| Azure Blob Storage | Container | Blob | Virtual Directory |
+| GCP | Bucket | Object | Prefix |
+| Cloudflare R2 | Bucket | Object | Prefix |
+| MinIO | Bucket | Object | Prefix |
+| Wasabi | Bucket | Object | Prefix |
+| DigitalOcean Spaces | Space | Object | Prefix |
+
+### 7. Concrete stores
+
+All Factory API will now return the concrete Store class rather than a generic IBucket. The advantages are:
+
+- Store class implements multiple interfaces therefore returning a single interface does not suffice
+- Store class implements special API outside interfaces which is now easily accessible
+- Future interfaces are automatically available
+- Full IntelliSense with no casting required
+
+### 8. Improve code organization
+
+- All projects have been organized into folders.
+- Exceptions moved into the `FluentStorage.Exceptions` NS
+- Enums moved into the `FluentStorage.Enums` NS
+
+### 9. Deleted libraries
+
+The following libraries have been deprecated and deleted from our codebase, reducing the maintenance effort and helping us focus on the important parts of our offering.
 
 |     | Package | Reason |
 |-----|---------|--------|
