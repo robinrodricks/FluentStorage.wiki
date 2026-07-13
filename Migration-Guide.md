@@ -73,6 +73,8 @@
 * `MoveObject`
 * `DownloadObject`
 * `UploadObject`
+* `OpenRead`
+* `OpenWrite`
 
 ### Renamed API
 
