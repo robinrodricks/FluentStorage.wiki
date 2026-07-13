@@ -7,7 +7,8 @@
 1. Factory classes can be accessed directly to construct new `IStore` objects: For example `StorageFactory.Blobs.AwsS3` is now `AwsS3Storage.FromCredentials`.
 2. All methods are `async` and the "Async" suffix has been dropped. The old goal of supporting sync and async makes no sense since all cloud transfer APIs are async and the handful of edge cases like local memory storage and local disk storage do not matter.
 2. At initialization, S3-compatible stores will no longer create the bucket if the specified bucket does not exist. FluentStorage is not an [IaC framework](https://aws.amazon.com/what-is/iac/) and this "feature" has been troublesome for many cloud storage providers.
-2. `WriteAsync()` is renamed to `SetObject()` and will compute the object's MIME type (`Content-Type`) if it is not supplied.
+2. `WriteAsync()` is renamed to `SetObject()` and will auto compute the object's MIME type (`Content-Type`) if it is not supplied.
+2. `GetPresignedUrl()` and its variations will auto compute the object's MIME type (`Content-Type`).
 2. `CreateDirectory()` will no longer create a "dummy file" in a cloud storage bucket.
 2. `RenameAsync()` is renamed to `MoveObject()` and will no longer perform a recursive copy and delete, instead it will efficiently move the object/file from the old path to the new path only if it exists.
 2. `ExistsAsync()` is renamed to `ObjectExists()` and will consistently return true/false if the file or folder exists on the bucket/server.
