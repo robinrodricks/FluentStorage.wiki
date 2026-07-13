@@ -65,16 +65,19 @@
 
 #### New bucket API
 
-* `GetClient`
-* `GetUploadUrl`
-* `GetDownloadUrl`
-* `GetPresignedUrl` (S3 friendly)
-* `GetObjectSas` (Azure friendly)
-* `MoveObject`
-* `DownloadObject`
-* `UploadObject`
-* `OpenRead`
-* `OpenWrite`
+* Client info
+  * `GetClient`
+* File manipulation
+  * `MoveObject`
+  * `DownloadObject`
+  * `UploadObject`
+  * `OpenRead`
+  * `OpenWrite`
+* Presigned URL generation
+  * `GetUploadUrl`
+  * `GetDownloadUrl`
+  * `GetPresignedUrl` (S3 friendly)
+  * `GetObjectSas` (Azure friendly)
 
 ### Renamed API
 
