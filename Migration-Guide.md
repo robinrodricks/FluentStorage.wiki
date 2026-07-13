@@ -66,7 +66,7 @@ The entire FluentStorage API surface was redesigned from scratch to keep it mean
 | IBlobStorage              | **IStore**                 | "Bucket" is the most common terminology across all providers |
 | IHierarchicalBlobStorage  | **IStore**                 |                                                              |
 | IExtendedBlobStorage      | **Istore**                 |                                                              |
-| Imessenger                | **IQueue**                 | "Queue" is the most common terminology across all providers  |
+| IMessenger                | **IQueue**                 | "Queue" is the most common terminology across all providers  |
 | IMessageReceiver          | **IQueueReceiver**         |                                                              |
 | IMessageProcessor         | **IQueueProcessor**        |                                                              |
 | IAzureServiceBusMessenger | **IAzureServiceBus**       |                                                              |
@@ -80,14 +80,14 @@ The entire FluentStorage API surface was redesigned from scratch to keep it mean
 
 | Old Static API                                        | New Static API                          | Notes                                       |
 | ----------------------------------------------------- | --------------------------------------- | ------------------------------------------- |
-| StorageFactory.Modules.UseAwsStorage                  | **AwsStorage.Use**                      | Only required for connection string support |
-| StorageFactory.Modules.UseAzureBlobStorage            | **AzureBlobStorage.Use**                | Only required for connection string support |
-| StorageFactory.Modules.UseAzureFilesStorage           | **AzureFilesStorage.Use**               | Only required for connection string support |
-| StorageFactory.Modules.UseAzureKeyVault               | **AzureKeyVaultStorage.Use**            | Only required for connection string support |
-| StorageFactory.Modules.UseAzureQueues                 | **AzureQueueStorage.Use**               | Only required for connection string support |
-| StorageFactory.Modules.UseFtpStorage                  | **FtpStorage.Use**                      | Only required for connection string support |
-| StorageFactory.Modules.UseSftpStorage                 | **SftpStorage.Use**                     | Only required for connection string support |
-| StorageFactory.Modules.UseGoogleCloudStorage          | **GoogleCloudStorage.Use**              | Only required for connection string support |
+| StorageFactory.Modules.UseAwsStorage                  | **AwsStorage.Use**                      | For connection strings |
+| StorageFactory.Modules.UseAzureBlobStorage            | **AzureBlobStorage.Use**                | For connection strings |
+| StorageFactory.Modules.UseAzureFilesStorage           | **AzureFilesStorage.Use**               | For connection strings |
+| StorageFactory.Modules.UseAzureKeyVault               | **AzureKeyVaultStorage.Use**            | For connection strings |
+| StorageFactory.Modules.UseAzureQueues                 | **AzureQueueStorage.Use**               | For connection strings |
+| StorageFactory.Modules.UseFtpStorage                  | **FtpStorage.Use**                      | For connection strings |
+| StorageFactory.Modules.UseSftpStorage                 | **SftpStorage.Use**                     | For connection strings |
+| StorageFactory.Modules.UseGoogleCloudStorage          | **GoogleCloudStorage.Use**              | For connection strings |
 | StorageFactory.Blobs.AzureBlob*                       | **AzureBlobStorage.From...**            |                                             |
 | StorageFactory.Blobs.AzureFiles*                      | **AzureFilesStorage.From...**           |                                             |
 | StorageFactory.Blobs.AzureDataLake*                   | **AzureDataLakeStorage.From...**        |                                             |
