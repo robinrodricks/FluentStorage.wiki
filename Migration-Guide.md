@@ -125,7 +125,7 @@ The entire FluentStorage API surface was redesigned from scratch to keep it mean
 | IBlobStorage.ReadTextAsync                        | IStore.**GetText**                               |                        |
 | IBlobStorage.ReadJsonAsync<T>                     | IStore.**GetJson**                               |                        |
 | IBlobStorage.ReadToFileAsync                      | IStore.**DownloadObject**                        |                        |
-| IBlobStorage.WriteAsync                           | IStore.**SetObject / IStore.**SetBytes**         |                        |
+| IBlobStorage.WriteAsync                           | IStore.**SetObject** / IStore.**SetBytes**         |                        |
 | IBlobStorage.WriteTextAsync                       | IStore.**SetText**                               |                        |
 | IBlobStorage.WriteJsonAsync<T>                    | IStore.**SetJson**                               |                        |
 | IBlobStorage.WriteFileAsync                       | IStore.**UploadObject**                          |                        |
