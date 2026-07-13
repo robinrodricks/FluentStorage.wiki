@@ -60,6 +60,16 @@
   * `GetBytes`
   * `SetBytes`
 
+#### New bucket API
+
+* `GetClient`
+* `GetUploadUrl`
+* `GetDownloadUrl`
+* `GetPresignedUrl`
+* `MoveObject`
+* `DownloadObject`
+* `UploadObject`
+
 ### Renamed API
 
 The entire FluentStorage API surface was redesigned from scratch to keep it meaningful, simple and consistent.
