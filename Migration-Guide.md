@@ -131,7 +131,7 @@ The entire FluentStorage API surface was redesigned from scratch to keep it mean
 | IBlobStorage.WriteFileAsync                       | IStore.**UploadObject**                          |                        |
 | IBlobStorage.CopyToAsync                          | IStore.**CopyObjectToBucket**                    |                        |
 | IBlobStorage.RenameAsync                          | IStore.**RenameObject**                          |                        |
-| IBlobStorage.DeleteAsync                          | IStore.**DeleteObject / IStore.**DeleteObjects** |                        |
+| IBlobStorage.DeleteAsync                          | IStore.**DeleteObject** / IStore.**DeleteObjects** |                        |
 | IBlobStorage.CreateFolderAsync                    | IStore.**CreateDirectory**                       |                        |
 | IQueue.CreateChannelsAsync2                       | IQueue.**CreateChannels**                        |                        |
 | IQueue.ListChannelsAsync                          | IQueue.**ListChannels**                          |                        |
