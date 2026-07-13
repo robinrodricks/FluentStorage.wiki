@@ -173,13 +173,6 @@ We have deleted less used functionality to reduce bloat and help focus on our pr
 | **IVirtualStorage**  | Virtual storage is out of scope and removed              |
 | **ZipStore**         | ZIP Archive support is out of scope and removed          |
 
-
-### Improved code organization
-
-- All projects have been organized into folders.
-- Exceptions moved into the `FluentStorage.Exceptions` NS
-- Enums moved into the `FluentStorage.Enums` NS
-
 ### Deleted libraries
 
 The following libraries have been deprecated and deleted from our codebase, reducing the maintenance effort and helping us focus on the important parts of our offering.
@@ -190,6 +183,12 @@ The following libraries have been deprecated and deleted from our codebase, redu
 | <img src="https://raw.githubusercontent.com/robinrodricks/FluentStorage/develop/.github/providers/azure-event-hub.png" width="32"></img>| **[FluentStorage.Azure.EventHub](https://www.nuget.org/packages/FluentStorage.Azure.EventHub)** | Due to low community usage, we will no longer maintain this library. |
 | <img src="https://raw.githubusercontent.com/robinrodricks/FluentStorage/develop/.github/providers/azure-data-lake.png" width="32"></img>| **[FluentStorage.Azure.DataLake](https://www.nuget.org/packages/FluentStorage.Azure.DataLake)** | We are no longer maintaining this package as it only caters to DataLake Gen 1, which has been superseded by DataLake Gen2. Gen1 is considered a legacy service and is no longer the direction Microsoft recommends for new development. |
 | <img src="https://raw.githubusercontent.com/robinrodricks/FluentStorage/develop/.github/providers/azure-service-fabric.png" width="32"></img>| **[FluentStorage.Azure.ServiceFabric](https://www.nuget.org/packages/FluentStorage.Azure.ServiceFabric)** | We will no longer maintain this package because ServiceFabric is not a first-class object storage or messaging service, which is outside our current scope, and it also has extremely low community usage. |
+
+### Improved code organization
+
+- All projects have been organized into folders.
+- Exceptions moved into the `FluentStorage.Exceptions` NS
+- Enums moved into the `FluentStorage.Enums` NS
 
 ## Migrating from Storage.NET
 
