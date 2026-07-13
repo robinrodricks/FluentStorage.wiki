@@ -9,6 +9,7 @@
 2. `ExistsAsync` is renamed to `ObjectExists` and will consistently return true/false if the file or folder exists on the bucket/FTP/SFTP server.
 2. `DeleteAsync` is renamed to `DeleteObject` and will consistently delete a single file or folder from the bucket/FTP/SFTP server.
 2. `DeleteObjects` will consistently delete multiple files or folders from the bucket/FTP/SFTP server.
+2. `GetClient` will consistently return the internal cloud SDK client for the store, and is implemented for all types of storage.
 2. Collections returned by APIs will always be `List` instead of `IReadOnlyCollection`. 
 2. Exceptions are moved into the `FluentStorage.Exceptions` namespace
 2. Enums are moved into the `FluentStorage.Enums` namespace
