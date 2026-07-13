@@ -1,8 +1,12 @@
 ## Migrating from FluentStorage v7 to v8+
 
-### Exclusively async API
+### Major API behavioral changes
 
-All methods are async by now. The old goal of supporting sync and async makes no sense since all cloud transfer APIs are async and the handful of edge cases like local memory storage and local disk storage do not matter. So we droped "Async" in all API names.
+1. All methods are async by now. The old goal of supporting sync and async makes no sense since all cloud transfer APIs are async and the handful of edge cases like local memory storage and local disk storage do not matter. So we droped "Async" in all API names.
+2. `CreateDirectory` will no longer create a "dummy file" in a cloud storage bucket
+3. `ExistsAsync` is renamed to `ObjectExists` and will consistently return true/false if the file or folder exists on the bucket/FTP/SFTP server.
+4. `DeleteAsync` is renamed to `DeleteObject` and will consistently delete a single file or folder from the bucket/FTP/SFTP server.
+5. `DeleteObjects` will consistently delete multiple files or folders from the bucket/FTP/SFTP server.
 
 ### New factory API
 
