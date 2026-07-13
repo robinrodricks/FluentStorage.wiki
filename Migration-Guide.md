@@ -68,7 +68,8 @@
 * `GetClient`
 * `GetUploadUrl`
 * `GetDownloadUrl`
-* `GetPresignedUrl`
+* `GetPresignedUrl` (S3 friendly)
+* `GetObjectSas` (Azure friendly)
 * `MoveObject`
 * `DownloadObject`
 * `UploadObject`
