@@ -54,6 +54,7 @@
   * `GetFilePermissions`
   * `SetFilePermissions`
 * File manipulation
+  * `RenameObject`
   * `DownloadObject`
   * `UploadObject`
   * `GetBytes`
