@@ -8,6 +8,7 @@
 2. `ExistsAsync` is renamed to `ObjectExists` and will consistently return true/false if the file or folder exists on the bucket/FTP/SFTP server.
 2. `DeleteAsync` is renamed to `DeleteObject` and will consistently delete a single file or folder from the bucket/FTP/SFTP server.
 2. `DeleteObjects` will consistently delete multiple files or folders from the bucket/FTP/SFTP server.
+2. Collections returned by APIs will always be `List` instead of `IReadOnlyCollection`. 
 
 ### Major new API
 
@@ -41,10 +42,6 @@
 * `MoveDirectory`
 * `GetFilePermissions`
 * `SetFilePermissions`
-
-### Type changes
-
-Collections returned by APIs will always be `List` instead of `IReadOnlyCollection`. 
 
 ### Renamed API
 
