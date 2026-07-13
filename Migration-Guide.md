@@ -7,10 +7,11 @@
 3. `ExistsAsync` is renamed to `ObjectExists` and will consistently return true/false if the file or folder exists on the bucket/FTP/SFTP server.
 4. `DeleteAsync` is renamed to `DeleteObject` and will consistently delete a single file or folder from the bucket/FTP/SFTP server.
 5. `DeleteObjects` will consistently delete multiple files or folders from the bucket/FTP/SFTP server.
+6. Extension methods are no longer required as a means for users to call functions within the factory classes. Henceforth, users can directly access to the factory classes: `StorageFactory.Blobs.AwsS3` -> `AwsS3Storage.FromCredentials`
 
-### New factory API
+### Major new API
 
-One factory class per provider is the new standard:
+#### One factory class per provider
 
 - `AwsS3Storage`
 - `AwsSqsStorage`
@@ -31,10 +32,15 @@ One factory class per provider is the new standard:
 - `FtpStorage`
 - `SftpStorage`
 
-Extension methods are no longer required as a means for users to call functions within the factory classes. Henceforth, users can directly access to the factory classes:
+#### New FTP/SFTP API
 
-- `StorageFactory.Blobs.AwsS3` -> `AwsS3Storage.FromCredentials`
-- `StorageFactory.Blobs.CloudflareR2` -> `CloudflareR2Storage.FromCredentials`
+* `GetServer`
+* `GetCapabilities`
+* `CreateDirectory`
+* `DirectoryExists`
+* `MoveDirectory`
+* `GetFilePermissions`
+* `SetFilePermissions`
 
 ### Type changes
 
