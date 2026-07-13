@@ -4,7 +4,7 @@
 
 1. Factory classes can be accessed directly to construct new `IStore` objects:  `StorageFactory.Blobs.AwsS3` is now `AwsS3Storage.FromCredentials`.
 2. All methods are `async` and the "Async" suffix has been dropped. The old goal of supporting sync and async makes no sense since all cloud transfer APIs are async and the handful of edge cases like local memory storage and local disk storage do not matter.
-2. `CreateDirectory` will no longer create a "dummy file" in a cloud storage bucket
+2. `CreateDirectory` will no longer create a "dummy file" in a cloud storage bucket.
 2. `ExistsAsync` is renamed to `ObjectExists` and will consistently return true/false if the file or folder exists on the bucket/FTP/SFTP server.
 2. `DeleteAsync` is renamed to `DeleteObject` and will consistently delete a single file or folder from the bucket/FTP/SFTP server.
 2. `DeleteObjects` will consistently delete multiple files or folders from the bucket/FTP/SFTP server.
