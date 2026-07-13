@@ -11,6 +11,7 @@
 2. Collections returned by APIs will always be `List` instead of `IReadOnlyCollection`. 
 2. Exceptions are moved into the `FluentStorage.Exceptions` namespace
 2. Enums are moved into the `FluentStorage.Enums` namespace
+2. We no longer support [Databricks, ServiceFabric, EventHub](#deleted-libraries), [Virtual storage and ZIP archives](#deleted-api)
 
 ### Major new API
 
