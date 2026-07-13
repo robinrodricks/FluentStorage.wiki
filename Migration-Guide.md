@@ -50,6 +50,130 @@ Collections returned by APIs will always be `List` instead of `IReadOnlyCollecti
 
 The entire FluentStorage API surface was redesigned from scratch to keep it meaningful, simple and consistent.
 
+| Old Class                 | New Class                  | Notes                                                        |
+| ------------------------- | -------------------------- | ------------------------------------------------------------ |
+| Blob                      | **StoreObject**            | "Object" is the most common terminology across all providers |
+| IBlobStorage              | **IStore**                 | "Bucket" is the most common terminology across all providers |
+| IHierarchicalBlobStorage  | **IStore**                 |                                                              |
+| IExtendedBlobStorage      | **Istore**                 |                                                              |
+| Imessenger                | **IQueue**                 | "Queue" is the most common terminology across all providers  |
+| IMessageReceiver          | **IQueueReceiver**         |                                                              |
+| IMessageProcessor         | **IQueueProcessor**        |                                                              |
+| IAzureServiceBusMessenger | **IAzureServiceBus**       |                                                              |
+| StorageConnectionString   | **ConnectionString**       | For consistency                                              |
+| KnownPrefix               | **ConnectionStringPrefix** | For consistency                                              |
+| KnownParameter            | **ConnectionStringParam**  | For consistency                                              |
+| RecursionMode             | **StorageRecursion**       | For consistency                                              |
+| BlobItemKind              | **StorageObjectType**      | For consistency                                              |
+| ErrorCode                 | **StorageErrorCode**       | For consistency                                              |
+| ListOptions               | **StorageListOptions**     | For consistency                                              |
+
+| Old Static API                                        | New Static API                          | Notes                                       |
+| ----------------------------------------------------- | --------------------------------------- | ------------------------------------------- |
+| StorageFactory.Modules.UseAwsStorage                  | **AwsStorage.Use**                      | Only required for connection string support |
+| StorageFactory.Modules.UseAzureBlobStorage            | **AzureBlobStorage.Use**                | Only required for connection string support |
+| StorageFactory.Modules.UseAzureFilesStorage           | **AzureFilesStorage.Use**               | Only required for connection string support |
+| StorageFactory.Modules.UseAzureKeyVault               | **AzureKeyVaultStorage.Use**            | Only required for connection string support |
+| StorageFactory.Modules.UseAzureQueues                 | **AzureQueueStorage.Use**               | Only required for connection string support |
+| StorageFactory.Modules.UseFtpStorage                  | **FtpStorage.Use**                      | Only required for connection string support |
+| StorageFactory.Modules.UseSftpStorage                 | **SftpStorage.Use**                     | Only required for connection string support |
+| StorageFactory.Modules.UseGoogleCloudStorage          | **GoogleCloudStorage.Use**              | Only required for connection string support |
+| StorageFactory.Blobs.AzureBlob*                       | **AzureBlobStorage.From...**            |                                             |
+| StorageFactory.Blobs.AzureFiles*                      | **AzureFilesStorage.From...**           |                                             |
+| StorageFactory.Blobs.AzureDataLake*                   | **AzureDataLakeStorage.From...**        |                                             |
+| StorageFactory.Blobs.AzureKeyVault*                   | **AzureKeyVaultStorage.From...**        |                                             |
+| StorageFactory.Messages.AzureStorageQueue*            | **AzureQueueStorage.From...**           |                                             |
+| StorageFactory.Messages.AzureServiceBus*              | **AzureServiceBus.From...**             |                                             |
+| StorageFactory.Blobs.GoogleCloud*                     | **GoogleCloudStorage.From...**          |                                             |
+| StorageFactory.Blobs.AwsS3*                           | **AwsS3Storage.From...**                |                                             |
+| StorageFactory.Messages.AwsSQS*                       | **AwsSqsStorage.From...**               |                                             |
+| StorageFactory.Blobs.MinIO                            | **MinIOStorage.From...**                |                                             |
+| StorageFactory.Blobs.Wasabi                           | **WasabiStorage.From...**               |                                             |
+| StorageFactory.Blobs.DigitalOceanSpaces               | **DigitalOceanSpacesStorage.From...**   |                                             |
+| StorageFactory.Blobs.BackblazeB2                      | **BackblazeB2Storage.From...**          |                                             |
+| StorageFactory.Blobs.CloudflareR2                     | **CloudflareR2Storage.From...**         |                                             |
+| StorageFactory.Blobs.Vultr                            | **VultrStorage.From...**                |                                             |
+| StorageFactory.Blobs.Hetzner                          | **HetznerStorage.From...**              |                                             |
+| StorageFactory.Blobs.Ftp                              | **FtpStorage.From...**                  |                                             |
+| StorageFactory.Blobs.Sftp                             | **SftpStorage.From...**                 |                                             |
+| StorageFactory.Blobs.FromConnectionString             | StorageFactory.**FromConnectionString** |                                             |
+| StorageFactory.Blobs.DirectoryFiles                   | StorageFactory.**DirectoryFiles**       |                                             |
+| StorageFactory.Blobs.ZipFile                          | StorageFactory.**ZipFile**              |                                             |
+| StorageFactory.Blobs.InMemory                         | StorageFactory.**InMemory**             |                                             |
+| StorageFactory.Blobs.Virtual                          | StorageFactory.**Virtual**              |                                             |
+| StorageFactory.Messages.MessengerFromConnectionString | QueueFactory.**FromConnectionString**   |                                             |
+| StorageFactory.Messages.Disk                          | QueueFactory.**Disk**                   |                                             |
+| StorageFactory.Messages.InMemory                      | QueueFactory.**InMemory**               |                                             |
+
+| Old Dynamic API                                   | New Dynamic API                                  | Notes                  |
+| ------------------------------------------------- | ------------------------------------------------ | ---------------------- |
+| Blob.Kind                                         | StorageObject.**Type**                           | Improved term          |
+| Blob.CreatedTime                                  | StorageObject.**DateCreated**                    | "Time" is a misnomer   |
+| Blob.LastModificationTime                         | StorageObject.**DateModified**                   | "Time" is a misnomer   |
+| IBlobStorage.ListAsync                            | IStore.**ListObjects**                           | "Async" suffix removed |
+| IBlobStorage.ListDirectoryAsync                   | IStore.**ListDirectory**                         |                        |
+| IBlobStorage.ListFilesAsync                       | IStore.**ListFiles**                             |                        |
+| IBlobStorage.ExistsAsync                          | IStore.**ObjectExists**                          |                        |
+| IBlobStorage.GetBlobAsync                         | IStore.**GetObjectInfo**                         |                        |
+| IBlobStorage.GetBlobsAsync                        | IStore.**GetObjectsInfo**                        |                        |
+| IBlobStorage.SetBlobAsync                         | IStore.**SetObjectInfo**                         |                        |
+| IBlobStorage.SetBlobsAsync                        | IStore.**SetObjectsInfo**                        |                        |
+| IBlobStorage.GetMD5HashAsync                      | IStore.**GetObjectMD5**                          |                        |
+| IBlobStorage.OpenReadAsync                        | IStore.**OpenRead**                              |                        |
+| IBlobStorage.ReadToStreamAsync                    | IStore.**GetObject**                             |                        |
+| IBlobStorage.ReadBytesAsync                       | IStore.**GetBytes**                              |                        |
+| IBlobStorage.ReadTextAsync                        | IStore.**GetText**                               |                        |
+| IBlobStorage.ReadJsonAsync<T>                     | IStore.**GetJson**                               |                        |
+| IBlobStorage.ReadToFileAsync                      | IStore.**DownloadObject**                        |                        |
+| IBlobStorage.WriteAsync                           | IStore.**SetObject / IStore.**SetBytes**         |                        |
+| IBlobStorage.WriteTextAsync                       | IStore.**SetText**                               |                        |
+| IBlobStorage.WriteJsonAsync<T>                    | IStore.**SetJson**                               |                        |
+| IBlobStorage.WriteFileAsync                       | IStore.**UploadObject**                          |                        |
+| IBlobStorage.CopyToAsync                          | IStore.**CopyObjectToBucket**                    |                        |
+| IBlobStorage.RenameAsync                          | IStore.**RenameObject**                          |                        |
+| IBlobStorage.DeleteAsync                          | IStore.**DeleteObject / IStore.**DeleteObjects** |                        |
+| IBlobStorage.CreateFolderAsync                    | IStore.**CreateDirectory**                       |                        |
+| IQueue.CreateChannelsAsync2                       | IQueue.**CreateChannels**                        |                        |
+| IQueue.ListChannelsAsync                          | IQueue.**ListChannels**                          |                        |
+| IQueue.DeleteChannelsAsync                        | IQueue.**DeleteChannels**                        |                        |
+| IQueue.GetMessageCountAsync                       | IQueue.**GetMessageCount**                       |                        |
+| IQueue.SendAsync                                  | IQueue.**SendMessages**                          |                        |
+| IQueue.ReceiveAsync                               | IQueue.**ReceiveMessages**                       |                        |
+| IQueue.PeekAsync                                  | IQueue.**PeekMessages**                          |                        |
+| IQueue.DeleteAsync                                | IQueue.**DeleteMessages**                        |                        |
+| IQueue.StartMessageProcessorAsync                 | IQueue.**StartMessageProcessor**                 |                        |
+| IAzureServiceBusMessenger.SendToQueueAsync        | IAzureServiceBus.**SendToQueue**                 |                        |
+| IAzureServiceBusMessenger.SendToTopicAsync        | IAzureServiceBus.**SendToTopic**                 |                        |
+| IAzureServiceBusMessenger.SendToSubscriptionAsync | IAzureServiceBus.**SendToSubscription**          |                        |
+| IAzureServiceBusMessenger.CreateQueueAsync        | IAzureServiceBus.**CreateQueue**                 |                        |
+| IAzureServiceBusMessenger.CreateTopicAsync        | IAzureServiceBus.**CreateTopic**                 |                        |
+| IAzureServiceBusMessenger.CreateSubScriptionAsync | IAzureServiceBus.**CreateSubscription**          |                        |
+| IAzureServiceBusMessenger.DeleteQueueAsync        | IAzureServiceBus.**DeleteQueue**                 |                        |
+| IAzureServiceBusMessenger.DeleteSubScriptionAsync | IAzureServiceBus.**DeleteSubscription**          |                        |
+| IAzureServiceBusMessenger.DeleteTopicAsync        | IAzureServiceBus.**DeleteTopic**                 |                        |
+| IAzureServiceBusMessenger.CountQueueAsync         | IAzureServiceBus.**CountQueue**                  |                        |
+| IAzureServiceBusMessenger.CountSubScriptionAsync  | IAzureServiceBus.**CountSubscription**           |                        |
+| IAzureServiceBusMessenger.CountTopicAsync         | IAzureServiceBus.**CountTopic**                  |                        |
+
+| Old Namespace                        | New Namespace                            |
+| ------------------------------------ | ---------------------------------------- |
+| FluentStorage.AWS.Blobs              | FluentStorage.AWS.Storage                |
+| FluentStorage.Azure.Blobs.Gen2.Model | FluentStorage.Azure.Blobs.DataLake.Model |
+| FluentStorage.Gcp.CloudStorage       | FluentStorage.GCP                        |
+
+### Deleted API
+
+We have deleted less used functionality to reduce bloat and help focus on our priority offering.
+
+| Deleted classes      | Reason                                                   |
+| -------------------- | -------------------------------------------------------- |
+| **ITransaction**     | Transactions were never implemented so this was dead API |
+| **EmptyTransaction** | Transactions were never implemented so this was dead API |
+| **VirtualStorage**   | Virtual storage is out of scope and removed              |
+| **IVirtualStorage**  | Virtual storage is out of scope and removed              |
+| **ZipStore**         | ZIP Archive support is out of scope and removed          |
+
+
 ### Improved code organization
 
 - All projects have been organized into folders.
