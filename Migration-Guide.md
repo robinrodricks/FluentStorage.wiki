@@ -8,7 +8,7 @@
 2. S3 and S3-compatible stores will no longer create the bucket if the specified bucket does not exist. FluentStorage is not an IaC framework and this "feature" has been troublesome for many cloud storage providers and is best removed.
 2. `SetObject()` now automatically computes the object's MIME type (`Content-Type`) if it is not supplied.
 2. `CreateDirectory()` will no longer create a "dummy file" in a cloud storage bucket.
-2. `RenameAsync` is renamed to `MoveObject()` and will no longer perform a complicated recursive copy and delete operation.
+2. `RenameAsync` is renamed to `MoveObject()` and will no longer perform a recursive copy and delete operation.
 2. `ExistsAsync()` is renamed to `ObjectExists()` and will consistently return true/false if the file or folder exists on the bucket/server.
 2. `DeleteAsync()` is renamed to `DeleteObject()` and will consistently delete a single file or folder from the bucket/server.
 2. `DeleteObjects()` will consistently delete multiple files or folders from the bucket/server.
