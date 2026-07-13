@@ -6,9 +6,9 @@
 2. All methods are `async` and the "Async" suffix has been dropped. The old goal of supporting sync and async makes no sense since all cloud transfer APIs are async and the handful of edge cases like local memory storage and local disk storage do not matter.
 2. S3 and S3-compatible stores will no longer create the bucket if the specified bucket does not exist. FluentStorage is not an IaC framework and this "feature" has been troublesome for many cloud storage providers and is best removed.
 2. `CreateDirectory()` will no longer create a "dummy file" in a cloud storage bucket.
-2. `ExistsAsync()` is renamed to `ObjectExists()` and will consistently return true/false if the file or folder exists on the bucket/FTP/SFTP server.
-2. `DeleteAsync()` is renamed to `DeleteObject()` and will consistently delete a single file or folder from the bucket/FTP/SFTP server.
-2. `DeleteObjects()` will consistently delete multiple files or folders from the bucket/FTP/SFTP server.
+2. `ExistsAsync()` is renamed to `ObjectExists()` and will consistently return true/false if the file or folder exists on the bucket/server.
+2. `DeleteAsync()` is renamed to `DeleteObject()` and will consistently delete a single file or folder from the bucket/server.
+2. `DeleteObjects()` will consistently delete multiple files or folders from the bucket/server.
 2. `GetClient()` will consistently return the internal cloud SDK client for all types of cloud storage.
 2. Collections returned by APIs will always be `List` instead of `IReadOnlyCollection`. 
 2. Exceptions are moved into the `FluentStorage.Exceptions` namespace
