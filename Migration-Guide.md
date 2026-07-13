@@ -16,7 +16,7 @@
 
 ### Major new API
 
-#### One factory class per provider
+#### New factory classes per provider
 
 - `AwsS3Storage`
 - `AwsSqsStorage`
