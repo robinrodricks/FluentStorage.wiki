@@ -40,7 +40,6 @@
 #### New FTP/SFTP API
 
 * `GetServer`
-* `GetCapabilities`
 * `CreateDirectory`
 * `DeleteDirectory`
 * `DirectoryExists`
