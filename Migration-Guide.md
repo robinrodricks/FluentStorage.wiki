@@ -40,6 +40,7 @@
 * `GetServer`
 * `GetCapabilities`
 * `CreateDirectory`
+* `DeleteDirectory`
 * `DirectoryExists`
 * `MoveDirectory`
 * `GetFilePermissions`
