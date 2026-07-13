@@ -98,9 +98,7 @@ The entire FluentStorage API surface was redesigned from scratch to keep it mean
 | StorageFactory.Blobs.Sftp                             | **SftpStorage.From...**                 |                                             |
 | StorageFactory.Blobs.FromConnectionString             | StorageFactory.**FromConnectionString** |                                             |
 | StorageFactory.Blobs.DirectoryFiles                   | StorageFactory.**DirectoryFiles**       |                                             |
-| StorageFactory.Blobs.ZipFile                          | Removed              |                                             |
 | StorageFactory.Blobs.InMemory                         | StorageFactory.**InMemory**             |                                             |
-| StorageFactory.Blobs.Virtual                          | Removed                           |                                             |
 | StorageFactory.Messages.MessengerFromConnectionString | QueueFactory.**FromConnectionString**   |                                             |
 | StorageFactory.Messages.Disk                          | QueueFactory.**Disk**                   |                                             |
 | StorageFactory.Messages.InMemory                      | QueueFactory.**InMemory**               |                                             |
@@ -171,7 +169,9 @@ We have deleted less used functionality to reduce bloat and help focus on our pr
 | **EmptyTransaction** | Transactions were never implemented so this was dead API |
 | **VirtualStorage**   | Virtual storage is out of scope and removed              |
 | **IVirtualStorage**  | Virtual storage is out of scope and removed              |
+| **StorageFactory.Blobs.Virtual()**         | Virtual storage is out of scope and removed              |
 | **ZipStore**         | ZIP Archive support is out of scope and removed          |
+| **StorageFactory.Blobs.ZipFile()**         | ZIP Archive support is out of scope and removed          |
 
 ### Deleted libraries
 
