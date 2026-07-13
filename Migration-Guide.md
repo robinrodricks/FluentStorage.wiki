@@ -41,13 +41,20 @@
 
 #### New FTP/SFTP API
 
-* `GetServer`
-* `CreateDirectory`
-* `DeleteDirectory`
-* `DirectoryExists`
-* `MoveDirectory`
-* `GetFilePermissions`
-* `SetFilePermissions`
+* Server info
+  * `GetServer`
+* Directory manipulation
+  * `CreateDirectory`
+  * `DeleteDirectory`
+  * `DirectoryExists`
+  * `MoveDirectory`
+  * `GetFilePermissions`
+  * `SetFilePermissions`
+* File manipulation
+  * `DownloadObject`
+  * `UploadObject`
+  * `GetBytes`
+  * `SetBytes`
 
 ### Renamed API
 
