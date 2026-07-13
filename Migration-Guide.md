@@ -2,7 +2,7 @@
 
 ### Major API behavioral changes
 
-1. All extension-method factory API has been removed: For example `StorageFactory.Blobs` and `StorageFactory.Messages`.
+1. All extension-method factory API has been removed: For example `StorageFactory.Blobs` and `StorageFactory.Messages` no longer exist.
 1. Factory classes can be accessed directly to construct new `IStore` objects: For example `StorageFactory.Blobs.AwsS3` is now `AwsS3Storage.FromCredentials`.
 2. All methods are `async` and the "Async" suffix has been dropped. The old goal of supporting sync and async makes no sense since all cloud transfer APIs are async and the handful of edge cases like local memory storage and local disk storage do not matter.
 2. S3 and S3-compatible stores will no longer create the bucket if the specified bucket does not exist. FluentStorage is not an IaC framework and this "feature" has been troublesome for many cloud storage providers and is best removed.
