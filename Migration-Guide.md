@@ -11,8 +11,8 @@
 2. Collections returned by APIs will always be `List` instead of `IReadOnlyCollection`. 
 2. Exceptions are moved into the `FluentStorage.Exceptions` namespace
 2. Enums are moved into the `FluentStorage.Enums` namespace
-2. We no longer support [Databricks, ServiceFabric, EventHub](#deleted-libraries), [Virtual storage and ZIP archives](#deleted-api)
 2. FTP and SFTP server stores now support [directory and server API](#new-ftpsftp-api) in addition to the object manipulation API
+2. We no longer support [Databricks, ServiceFabric, EventHub](#deleted-libraries), [Virtual storage and ZIP archives](#deleted-api)
 
 ### Major new API
 
