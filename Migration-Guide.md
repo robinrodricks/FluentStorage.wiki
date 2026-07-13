@@ -9,8 +9,8 @@
 2. `DeleteAsync` is renamed to `DeleteObject` and will consistently delete a single file or folder from the bucket/FTP/SFTP server.
 2. `DeleteObjects` will consistently delete multiple files or folders from the bucket/FTP/SFTP server.
 2. Collections returned by APIs will always be `List` instead of `IReadOnlyCollection`. 
-2. Exceptions are moved into the `FluentStorage.Exceptions` NS
-2. Enums are moved into the `FluentStorage.Enums` NS
+2. Exceptions are moved into the `FluentStorage.Exceptions` namespace
+2. Enums are moved into the `FluentStorage.Enums` namespace
 
 ### Major new API
 
