@@ -174,13 +174,13 @@ The entire FluentStorage API surface was redesigned from scratch to keep it mean
 | IQueue.PeekAsync                                  | IQueue.**PeekMessages**                          |                        |
 | IQueue.DeleteAsync                                | IQueue.**DeleteMessages**                        |                        |
 | IQueue.StartMessageProcessorAsync                 | IQueue.**StartMessageProcessor**                 |                        |
-| IAzureBlobStorage.AcquireLeaseAsync| IAzureBlobStorage.**AcquireLease**                 |                        |
-| IAzureBlobStorage.BreakLeaseAsync| IAzureBlobStorage.**BreakLease**                 |                        |
-| IAzureBlobStorage.GetContainerPublicAccessAsync| IAzureBlobStorage.**GetContainerPublicAccess**                 |                        |
-| IAzureBlobStorage.SetContainerPublicAccessAsync| IAzureBlobStorage.**SetContainerPublicAccess**                 |                        |
-| IAzureBlobStorage.GetStorageSasAsync| IAzureBlobStorage.**GetStorageSas**                 |                        |
-| IAzureBlobStorage.GetContainerSasAsync| IAzureBlobStorage.**GetContainerSas**                 |                        |
-| IAzureBlobStorage.GetBlobSasAsync| IAzureBlobStorage.**GetBlobSas**                 |                        |
+| IAzureBlobStorage.AcquireLeaseAsync| IAzureBlobStore.**AcquireLease**                 |                        |
+| IAzureBlobStorage.BreakLeaseAsync| IAzureBlobStore.**BreakLease**                 |                        |
+| IAzureBlobStorage.GetContainerPublicAccessAsync| IAzureBlobStore.**GetContainerPublicAccess**                 |                        |
+| IAzureBlobStorage.SetContainerPublicAccessAsync| IAzureBlobStore.**SetContainerPublicAccess**                 |                        |
+| IAzureBlobStorage.GetStorageSasAsync| IAzureBlobStore.**GetStorageSas**                 |                        |
+| IAzureBlobStorage.GetContainerSasAsync| IAzureBlobStore.**GetContainerSas**                 |                        |
+| IAzureBlobStorage.GetBlobSasAsync| IAzureBlobStore.**GetBlobSas**                 |                        |
 | IAzureServiceBusMessenger.SendToQueueAsync        | IAzureServiceBus.**SendToQueue**                 |                        |
 | IAzureServiceBusMessenger.SendToTopicAsync        | IAzureServiceBus.**SendToTopic**                 |                        |
 | IAzureServiceBusMessenger.SendToSubscriptionAsync | IAzureServiceBus.**SendToSubscription**          |                        |
