@@ -1,29 +1,3 @@
-## Azure Data Lake Gen 1 [deprecated]
-
-<img src="https://raw.githubusercontent.com/robinrodricks/FluentStorage/develop/.github/providers/azure-data-lake.png" width="128" align="right"></img> 
-In order to use Azure DataLake Gen 1, reference [![NuGet](https://img.shields.io/nuget/v/FluentStorage.Azure.DataLake.svg)](https://www.nuget.org/packages/FluentStorage.Azure.DataLake/) package first.
-
-To create using a factory method, use the following signature:
-
-```csharp
-IBlobStorage storage = StorageFactory.Blobs.AzureDataLakeGen1StoreByClientSecret(
-         string accountName,
-         string tenantId,
-         string principalId,
-         string principalSecret,
-         int listBatchSize = 5000)
-```
-
-The last parameter *listBatchSize* indicates how to query storage for list operations - by default a batch of 5k items will be used. Note that the larger the batch size, the more data you will receive in the request. This speeds up list operations, however may result in HTTP time-out the slower your internet connection is. This feature is not available in the standard .NET SDK and was implemented from scratch.
-
-You can also use connection strings:
-
-```csharp
-IBlobStorage storage = StorageFactory.Blobs.FromConnectionString("azure.datalake.gen1://account=...;tenantId=...;principalId=...;principalSecret=...;listBatchSize=...");
-```
-
-the last parameter *listBatchSize* is optional and defaults to `5000`.
-
 ## Azure Data Lake Gen 2
 
 <img src="https://raw.githubusercontent.com/robinrodricks/FluentStorage/develop/.github/providers/azure-data-lake.png" width="128" align="right"></img> 
