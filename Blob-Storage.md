@@ -19,21 +19,13 @@
 
 ## API
 
-All of the core methods are defined in the `IBlobStorage` interface. This is the interface that's enough for a new storage provider to implement in order to add a new storage provider.
+All of the API methods are defined in the `IStore` interface.
 
-However, some providers support more than just basic operations, for instance Azure Blob Storage supports blob leasing, shared access signatures etc., therefore it actually implements `IAzureBlobStorage` interface that in turn implements `IBlobStorage` interface, and extends the functionality further. Same goes for AWS S3 and others.
+However Azure Blob Storage supports blob leasing, shared access signatures, and implements `IAzureBlobStorage` that extends the functionality further.
 
 ## Getting Started
 
-Blob Storage stores files. A file has only two properties - `ID` and raw data. If you build an analogy with disk filesystem, file ID is a file name.
-
-Blob Storage is really simple abstraction - you read or write file data by it's ID, nothing else.
-
-The entry point to a blog storage is [IBlobStorage](src/FluentStorage/Blobs/IBlobStorage.cs) interface. This interface is small but contains all possible methods to work with blobs, such as uploading and downloading data, listing storage contents, deleting files etc. The interface is kept small so that new storage providers can be added easily, without implementing a plethora of interface methods.
-
-In addition to this interface, there are plency of extension methods which enrich the functionality, therefore you will see more methods than this interface actually declares. They add a lot of useful and functionality rich methods to work with storage. For instance, `IBlobStorage` upload functionality only works with streams, however extension methods allows you to upload text, stream, file or even a class as a blob. Extension methods are also provider agnostic, therefore all the rich functionality just works and doesn't have to be reimplemented in underlying data provider.
-
-All the storage implementations can be created either directly or using factory methods available in the `FluentStorage.StorageFactory.Blobs` class. More methods appear in that class as you reference a **NuGet** package containing specific implementations, however there are a few built-in implementations available out of the box as well. After referencing an appropriate package from NuGet you can call to a storage factory to create a respective storage implementation.
+All the storage implementations can be created either directly using factory methods available in the factory classes.
 
 You can also use connection strings to create blob storage instances. Connection strings are often useful if you want to completely abstract yourself from the underlying implementation. Please read the appropriate implementation details for connection string details. For instance, to create an instance of Azure Blob Storage provider you could write:
 
@@ -41,19 +33,14 @@ You can also use connection strings to create blob storage instances. Connection
 IBlobStorage storage = StorageFactory.Blobs.FromConnectionString("azure.blobs://...parameters...");
 ```
 
-In this example we create a blob storage implementation which happens to be Microsoft Azure blob storage. The project is referencing an appropriate [nuget package](https://www.nuget.org/packages/FluentStorage.Microsoft.Azure.Storage.Blobs/). As blob storage methods promote streaming we create a `MemoryStream` over a string for simplicity sake. In your case the actual stream can come from a variety of sources.
+In this example we create an Azure blob storage, then upload and download a text string to a blob.
 
 ```csharp
-public async Task BlobStorage_sample2()
-{
-    IBlobStorage storage = StorageFactory.Blobs.AzureBlobStorageWithSharedKey(
-		"storage name",
-		"storage key");
+    IStore storage = AzureBlobStorage.FromSharedKey("storage name","storage key");
 
-    //upload it
-    await storage.WriteTextAsync("mycontainer/someid", "test content");
+    // upload it
+    await storage.SetText("mycontainer/someid", "test content");
 
-    //read back
-    string content = await storage.ReadTextAsync("mycontainer/someid");
-}
+    // download it
+    string content = await storage.GetText("mycontainer/someid");
 ```
