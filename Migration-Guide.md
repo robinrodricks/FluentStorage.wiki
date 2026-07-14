@@ -176,6 +176,9 @@ The entire FluentStorage [API surface was redesigned from scratch](https://githu
 | IQueue.PeekAsync                                  | IQueue.**PeekMessages**                          |                        |
 | IQueue.DeleteAsync                                | IQueue.**DeleteMessages**                        |                        |
 | IQueue.StartMessageProcessorAsync                 | IQueue.**StartMessageProcessor**                 |                        |
+| IQueue.SendAsync                                   | IQueue.**SendMessage**                 |                        |
+| IQueue.CreateChannelAsync                         | IQueue.**CreateChannel**                 |                        |
+| IQueue.DeleteChannelAsync                         | IQueue.**DeleteChannel**                 |                        |
 | IAzureBlobStorage.AcquireLeaseAsync| IAzureBlobStore.**AcquireLease**                 |           "Async" removed             |
 | IAzureBlobStorage.BreakLeaseAsync| IAzureBlobStore.**BreakLease**                 |                        |
 | IAzureBlobStorage.GetContainerPublicAccessAsync| IAzureBlobStore.**GetContainerPublicAccess**                 |                        |
@@ -199,7 +202,7 @@ The entire FluentStorage [API surface was redesigned from scratch](https://githu
 |IAzureDataLakeStorage.CreateFilesystemAsync    |  IAzureDataLakeStore.**CreateFilesystem** ||
 |IAzureDataLakeStorage.DeleteFilesystemAsync    |  IAzureDataLakeStore.**DeleteFilesystem** ||
 |IAzureDataLakeStorage.SetAccessControlAsync    |  IAzureDataLakeStore.**SetAccessControl** ||
-|IAzureDataLakeStorage.GetAccessControlAsync    |  IAzureDataLakeStore.**GetAccessControl** ||
+|IQueueProcessor.ProcessMessagesAsync |  IAzureDataLakeStore.**ProcessMessages** ||
 |IQueueProcessor.ProcessMessagesAsync |  IAzureDataLakeStore.**ProcessMessages** ||
 |IQueueReceiver.GetMessageCountAsync    |  IQueueReceiver.**GetMessageCount** |"Async" removed|
 |IQueueReceiver.ConfirmMessagesAsync    |  IQueueReceiver.**ConfirmMessages** ||
