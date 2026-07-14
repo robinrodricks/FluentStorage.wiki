@@ -143,7 +143,7 @@ The entire FluentStorage API surface was redesigned from scratch to keep it mean
 | Blob.Kind                                         | StorageObject.**Type**                           | Improved term          |
 | Blob.CreatedTime                                  | StorageObject.**DateCreated**                    | "Time" is a misnomer   |
 | Blob.LastModificationTime                         | StorageObject.**DateModified**                   | "Time" is a misnomer   |
-| IBlobStorage.ListAsync                            | IStore.**ListObjects**                           | "Async" suffix removed |
+| IBlobStorage.ListAsync                            | IStore.**ListObjects**                           | "Async" removed |
 | IBlobStorage.ListDirectoryAsync                   | IStore.**ListDirectory**                         |                        |
 | IBlobStorage.ListFilesAsync                       | IStore.**ListFiles**                             |                        |
 | IBlobStorage.ExistsAsync                          | IStore.**ObjectExists**                          |                        |
@@ -166,7 +166,7 @@ The entire FluentStorage API surface was redesigned from scratch to keep it mean
 | IBlobStorage.RenameAsync                          | IStore.**RenameObject**                          |                        |
 | IBlobStorage.DeleteAsync                          | IStore.**DeleteObject** / IStore.**DeleteObjects** |                        |
 | IBlobStorage.CreateFolderAsync                    | IStore.**CreateDirectory**                       |                        |
-| IQueue.CreateChannelsAsync2                       | IQueue.**CreateChannels**                        |                        |
+| IQueue.CreateChannelsAsync                       | IQueue.**CreateChannels**                        |  "Async" removed       |
 | IQueue.ListChannelsAsync                          | IQueue.**ListChannels**                          |                        |
 | IQueue.DeleteChannelsAsync                        | IQueue.**DeleteChannels**                        |                        |
 | IQueue.GetMessageCountAsync                       | IQueue.**GetMessageCount**                       |                        |
@@ -175,14 +175,14 @@ The entire FluentStorage API surface was redesigned from scratch to keep it mean
 | IQueue.PeekAsync                                  | IQueue.**PeekMessages**                          |                        |
 | IQueue.DeleteAsync                                | IQueue.**DeleteMessages**                        |                        |
 | IQueue.StartMessageProcessorAsync                 | IQueue.**StartMessageProcessor**                 |                        |
-| IAzureBlobStorage.AcquireLeaseAsync| IAzureBlobStore.**AcquireLease**                 |                        |
+| IAzureBlobStorage.AcquireLeaseAsync| IAzureBlobStore.**AcquireLease**                 |           "Async" removed             |
 | IAzureBlobStorage.BreakLeaseAsync| IAzureBlobStore.**BreakLease**                 |                        |
 | IAzureBlobStorage.GetContainerPublicAccessAsync| IAzureBlobStore.**GetContainerPublicAccess**                 |                        |
 | IAzureBlobStorage.SetContainerPublicAccessAsync| IAzureBlobStore.**SetContainerPublicAccess**                 |                        |
 | IAzureBlobStorage.GetStorageSasAsync| IAzureBlobStore.**GetStorageSas**                 |                        |
 | IAzureBlobStorage.GetContainerSasAsync| IAzureBlobStore.**GetContainerSas**                 |                        |
 | IAzureBlobStorage.GetBlobSasAsync| IAzureBlobStore.**GetBlobSas**                 |                        |
-| IAzureServiceBusMessenger.SendToQueueAsync        | IAzureServiceBus.**SendToQueue**                 |                        |
+| IAzureServiceBusMessenger.SendToQueueAsync        | IAzureServiceBus.**SendToQueue**                 |       "Async" removed                 |
 | IAzureServiceBusMessenger.SendToTopicAsync        | IAzureServiceBus.**SendToTopic**                 |                        |
 | IAzureServiceBusMessenger.SendToSubscriptionAsync | IAzureServiceBus.**SendToSubscription**          |                        |
 | IAzureServiceBusMessenger.CreateQueueAsync        | IAzureServiceBus.**CreateQueue**                 |                        |
@@ -194,11 +194,18 @@ The entire FluentStorage API surface was redesigned from scratch to keep it mean
 | IAzureServiceBusMessenger.CountQueueAsync         | IAzureServiceBus.**CountQueue**                  |                        |
 | IAzureServiceBusMessenger.CountSubScriptionAsync  | IAzureServiceBus.**CountSubscription**           |                        |
 | IAzureServiceBusMessenger.CountTopicAsync         | IAzureServiceBus.**CountTopic**                  |                        |
-|IAzureDataLakeStorage.ListFilesystems    |  IAzureDataLakeStore.**ListFilesystems** |
-|IAzureDataLakeStorage.CreateFilesystem    |  IAzureDataLakeStore.**CreateFilesystem** |
-|IAzureDataLakeStorage.DeleteFilesystem    |  IAzureDataLakeStore.**DeleteFilesystem** |
-|IAzureDataLakeStorage.SetAccessControl    |  IAzureDataLakeStore.**SetAccessControl** |
-|IAzureDataLakeStorage.GetAccessControl    |  IAzureDataLakeStore.**GetAccessControl** |
+|IAzureDataLakeStorage.ListFilesystemsAsync    |  IAzureDataLakeStore.**ListFilesystems** | "Async" removed |
+|IAzureDataLakeStorage.CreateFilesystemAsync    |  IAzureDataLakeStore.**CreateFilesystem** ||
+|IAzureDataLakeStorage.DeleteFilesystemAsync    |  IAzureDataLakeStore.**DeleteFilesystem** ||
+|IAzureDataLakeStorage.SetAccessControlAsync    |  IAzureDataLakeStore.**SetAccessControl** ||
+|IAzureDataLakeStorage.GetAccessControlAsync    |  IAzureDataLakeStore.**GetAccessControl** ||
+|IQueueProcessor.ProcessMessagesAsync |  IAzureDataLakeStore.**ProcessMessages** ||
+|IQueueReceiver.GetMessageCountAsync    |  IQueueReceiver.**GetMessageCount** |"Async" removed|
+|IQueueReceiver.ConfirmMessagesAsync    |  IQueueReceiver.**ConfirmMessages** ||
+|IQueueReceiver.DeadLetterAsync    |  IQueueReceiver.**DeadLetterMessage** ||
+|IQueueReceiver.PeekMessagesAsync    |  IQueueReceiver.**PeekMessages** ||
+|IQueueReceiver.StartMessagePumpAsync    |  IQueueReceiver.**StartMessagePump** ||
+|IQueueReceiver.KeepAliveAsync    |  IQueueReceiver.**KeepAlive** ||
 
 | Old Namespace                        | New Namespace                            |
 | ------------------------------------ | ---------------------------------------- |
