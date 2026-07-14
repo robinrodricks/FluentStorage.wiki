@@ -17,6 +17,7 @@
 - [Hetzner Storage](/robinrodricks/FluentStorage/wiki/Hetzner-Storage)
 - [Vultr Storage](/robinrodricks/FluentStorage/wiki/Vultr-Storage)
 - [GCP Storage](/robinrodricks/FluentStorage/wiki/Google-Cloud-Storage)
+- [Alibaba OSS Storage](/robinrodricks/FluentStorage/wiki/Alibaba-OSS-Storage)
 - [Azure Blob Storage](/robinrodricks/FluentStorage/wiki/Azure-Blob-Storage)
 - [Azure File Storage](/robinrodricks/FluentStorage/wiki/Azure-Files-Storage)
 - [Azure Data Lake](/robinrodricks/FluentStorage/wiki/Azure-Data-Lake)
