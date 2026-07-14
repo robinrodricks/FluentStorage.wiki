@@ -30,7 +30,7 @@ All the storage implementations can be created either directly using factory met
 You can also use connection strings to create blob storage instances. Connection strings are often useful if you want to completely abstract yourself from the underlying implementation. Please read the appropriate implementation details for connection string details. For instance, to create an instance of Azure Blob Storage provider you could write:
 
 ```csharp
-IBlobStorage storage = StorageFactory.Blobs.FromConnectionString("azure.blobs://...parameters...");
+IStore storage = StorageFactory.FromConnectionString("azure.blobs://...parameters...");
 ```
 
 In this example we create an Azure blob storage, then upload and download a text string to a blob.
