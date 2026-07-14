@@ -89,6 +89,7 @@ The entire FluentStorage API surface was redesigned from scratch to keep it mean
 | IBlobStorage              | **IStore**                 | "Bucket" is the most common terminology across all providers |
 | IHierarchicalBlobStorage  | **IStore**                 |                                                              |
 | IExtendedBlobStorage      | **IStore**                 |                                                              |
+| IAzureBlobStorage         | **IAzureBlobStore**        | "Store" terminology                                          |
 | IMessenger                | **IQueue**                 | "Queue" is the most common terminology across all providers  |
 | IMessageReceiver          | **IQueueReceiver**         |                                                              |
 | IMessageProcessor         | **IQueueProcessor**        |                                                              |
