@@ -81,7 +81,7 @@
 
 ### Renamed API
 
-The entire FluentStorage API surface was redesigned from scratch to keep it meaningful, simple and consistent.
+The entire FluentStorage [API surface was redesigned from scratch](https://github.com/robinrodricks/FluentStorage#polycloud-api) to keep it meaningful, simple and consistent.
 
 | Old Class                 | New Class                  | Notes                                                        |
 | ------------------------- | -------------------------- | ------------------------------------------------------------ |
