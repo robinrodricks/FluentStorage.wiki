@@ -90,6 +90,7 @@ The entire FluentStorage API surface was redesigned from scratch to keep it mean
 | IHierarchicalBlobStorage  | **IStore**                 |                                                              |
 | IExtendedBlobStorage      | **IStore**                 |                                                              |
 | IAzureBlobStorage         | **IAzureBlobStore**        | "Store" terminology                                          |
+| IAzureDataLakeStorage     | **IAzureDataLakeStore**    | "Store" terminology                                          |
 | IMessenger                | **IQueue**                 | "Queue" is the most common terminology across all providers  |
 | IMessageReceiver          | **IQueueReceiver**         |                                                              |
 | IMessageProcessor         | **IQueueProcessor**        |                                                              |
@@ -193,6 +194,11 @@ The entire FluentStorage API surface was redesigned from scratch to keep it mean
 | IAzureServiceBusMessenger.CountQueueAsync         | IAzureServiceBus.**CountQueue**                  |                        |
 | IAzureServiceBusMessenger.CountSubScriptionAsync  | IAzureServiceBus.**CountSubscription**           |                        |
 | IAzureServiceBusMessenger.CountTopicAsync         | IAzureServiceBus.**CountTopic**                  |                        |
+|IAzureDataLakeStorage.ListFilesystems    |  IAzureDataLakeStore.**ListFilesystems** |
+|IAzureDataLakeStorage.CreateFilesystem    |  IAzureDataLakeStore.**CreateFilesystem** |
+|IAzureDataLakeStorage.DeleteFilesystem    |  IAzureDataLakeStore.**DeleteFilesystem** |
+|IAzureDataLakeStorage.SetAccessControl    |  IAzureDataLakeStore.**SetAccessControl** |
+|IAzureDataLakeStorage.GetAccessControl    |  IAzureDataLakeStore.**GetAccessControl** |
 
 | Old Namespace                        | New Namespace                            |
 | ------------------------------------ | ---------------------------------------- |
