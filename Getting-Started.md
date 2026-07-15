@@ -12,9 +12,9 @@ In addition, you can use these in-built providers:
 
  | Factory method                                                   | Purpose                                                                                               |
 | ---------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
-| `StorageFactory.FromConnectionString`                      | Creates a blob storage instance from a connection string                                              |
-| `StorageFactory.Disk`                            | Creates a storage for a specific disk directory                                                       |
-| `StorageFactory.InMemory`                                  | Creates a storage which stores everyting in memory                                                    |
+| `StorageFactory.FromConnectionString`                      | Creates a bucket storage instance from a connection string                                              |
+| `StorageFactory.Disk`                                      | Creates a storage for a specific disk directory                                                       |
+| `StorageFactory.InMemory`                                  | Creates a storage which stores everything in memory                                                    |
 
 ## Connect to message queues
 
