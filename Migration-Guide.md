@@ -25,6 +25,7 @@ using FluentStorage.Model;
 | IMessenger                | IQueue | 
 
 3. Switch to the [new factory classes](#new-factory-classes-per-provider) instead of using `StorageFactory.Blobs`.
+4. Delete the suffix "Async" from all API method calls.
 
 ### Major API behavioral changes
 
