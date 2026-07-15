@@ -48,7 +48,7 @@ The provider is built into FluentStorage main package.
 To construct, use:
 
 ```csharp
-services.AddSingleton<FluentStorage.Messaging.IMessenger>(_ =>
+services.AddSingleton<FluentStorage.Queue.IQueue>(_ =>
     FluentStorage.QueueFactory.InMemory(queueName)
 );
 ```
