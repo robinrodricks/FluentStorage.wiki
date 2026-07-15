@@ -10,13 +10,11 @@ All of the API methods are defined in the `IStore` and `IQueue` interfaces.
 
 However Azure Blob Storage supports blob leasing, shared access signatures, and implements `IAzureBlobStorage` that extends the functionality further.
 
-## Getting Started
-
-### Connecting to storage providers
+## Connecting to storage providers
 
 All the storage implementations can be created directly using [factory API in the factory classes](https://github.com/robinrodricks/FluentStorage#storage-providers).
 
-### Connecting using connection strings
+## Connecting using connection strings
 
 You can also use connection strings to create blob storage instances. Connection strings are often useful if you want to completely abstract yourself from the underlying implementation. Please read the appropriate implementation details for connection string details.
 
@@ -38,7 +36,7 @@ In this example we create an Azure blob storage, then upload and download a text
     string content = await store.GetText("mycontainer/someid");
 ```
 
-### Using in-built storage providers
+## Using in-built storage providers
 
 In addition, you can use these in-built providers:
 
@@ -48,7 +46,7 @@ In addition, you can use these in-built providers:
 | `StorageFactory.Disk`                                      | Creates a storage for a specific disk directory                                                       |
 | `StorageFactory.InMemory`                                  | Creates a storage which stores everything in memory                                                    |
 
-### Connecting to message queues
+## Connecting to message queues
 
 To construct storage classes, you need to use the [factory methods as per the provider](https://github.com/robinrodricks/FluentStorage#storage-providers).
 
