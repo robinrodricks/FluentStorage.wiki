@@ -14,14 +14,14 @@ using FluentStorage.Model;
 
 | Find                      | Replace                  	 |
 | ------------------------- | -------------------------- |
-| StorageFactory.Blobs.FromConnectionString | **StorageFactory.FromConnectionString**  |
-| StorageFactory.Blobs.DirectoryFiles       | **StorageFactory.Disk**       | 
-| StorageFactory.Blobs.AwsS3 | **AwsS3Storage.FromCredentials** |
+| StorageFactory.Blobs.FromConnectionString |StorageFactory.FromConnectionString  |
+| StorageFactory.Blobs.DirectoryFiles       |StorageFactory.Disk       | 
+| StorageFactory.Blobs.AwsS3 |AwsS3Storage.FromCredentials |
 | FluentStorage.AWS.Blobs              | FluentStorage.AWS.Storage                |
-| IBlobStorage              | **IStore**                 |
-| IHierarchicalBlobStorage  | **IStore**                 |
-| IExtendedBlobStorage      | **IStore**                 |
-| IAzureBlobStorage         | **IAzureBlobStore**        |
+| IBlobStorage              |IStore                 |
+| IHierarchicalBlobStorage  |IStore                 |
+| IExtendedBlobStorage      |IStore                 |
+| IAzureBlobStorage         |IAzureBlobStore        |
 
 3. Switch to the [new factory classes](#new-factory-classes-per-provider) instead of using `StorageFactory.Blobs`.
 
