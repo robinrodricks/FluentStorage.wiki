@@ -10,11 +10,11 @@ To construct storage classes, you need to use the [factory methods as per the pr
 
 In addition, you can use these in-built providers:
 
-| Package                                                                 | Factory method                                                   | Purpose                                                                                               |
-| ----------------------------------------------------------------------- | ---------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
-| [Package](https://nuget.org/packages/FluentStorage)                     | `StorageFactory.FromConnectionString`                      | Creates a blob storage instance from a connection string                                              |
-| [Package](https://nuget.org/packages/FluentStorage)                     | `StorageFactory.Disk`                            | Creates a storage for a specific disk directory                                                       |
-| [Package](https://nuget.org/packages/FluentStorage)                     | `StorageFactory.InMemory`                                  | Creates a storage which stores everyting in memory                                                    |
+ | Factory method                                                   | Purpose                                                                                               |
+| ---------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| `StorageFactory.FromConnectionString`                      | Creates a blob storage instance from a connection string                                              |
+| `StorageFactory.Disk`                            | Creates a storage for a specific disk directory                                                       |
+| `StorageFactory.InMemory`                                  | Creates a storage which stores everyting in memory                                                    |
 
 ## Connect to message queues
 
@@ -22,8 +22,8 @@ To construct storage classes, you need to use the [factory methods as per the pr
 
 In addition, you can use these in-built providers:
 
-| Package                                                              | Factory method                                          | Purpose                                                                        |
-| -------------------------------------------------------------------- | ------------------------------------------------------- | ------------------------------------------------------------------------------ |
-| [Package](https://nuget.org/packages/FluentStorage)                  | `QueueFactory.FromConnectionString` | Creates a message publisher from connection string                             |
-| [Package](https://nuget.org/packages/FluentStorage)                  | `QueueFactory.InMemory`                      | Creates a message publisher which holds messages in memory                     |
-| [Package](https://nuget.org/packages/FluentStorage)                  | `QueueFactory.Disk`                          | Creates a message publisher that uses local disk directory as a backing store. |
+| Factory method                                          | Purpose                                                                        |
+| ------------------------------------------------------- | ------------------------------------------------------------------------------ |
+| `QueueFactory.FromConnectionString` | Creates a message publisher from connection string                             |
+| `QueueFactory.InMemory`                      | Creates a message publisher which holds messages in memory                     |
+| `QueueFactory.Disk`                          | Creates a message publisher that uses local disk directory as a backing store. |
