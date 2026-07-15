@@ -49,7 +49,7 @@ To construct, use:
 
 ```csharp
 services.AddSingleton<FluentStorage.Messaging.IMessenger>(_ =>
-    QueueFactory.InMemory(queueName)
+    FluentStorage.QueueFactory.InMemory(queueName)
 );
 ```
 
