@@ -37,8 +37,8 @@
 - `VultrStorage`
 - `WasabiStorage`
 - `AzureBlobStore`
-- `AzureDataLakeStore`
-- `AzureFilesStore`
+- `AzureDataLakeStorage`
+- `AzureFilesStorage`
 - `AzureKeyVaultStorage`
 - `AzureQueueStorage`
 - `AzureServiceBus`
