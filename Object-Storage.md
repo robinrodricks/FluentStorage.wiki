@@ -26,7 +26,11 @@ However Azure Blob Storage supports blob leasing, shared access signatures, and 
 
 ## Getting Started
 
+### Connecting using Factory API
+
 All the storage implementations can be created directly using [factory API in the factory classes](https://github.com/robinrodricks/FluentStorage#storage-providers).
+
+### Connecting using connection strings
 
 You can also use connection strings to create blob storage instances. Connection strings are often useful if you want to completely abstract yourself from the underlying implementation. Please read the appropriate implementation details for connection string details.
 
