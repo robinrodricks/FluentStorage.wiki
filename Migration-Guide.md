@@ -1,5 +1,30 @@
 ## Migrating from FluentStorage v7 to v8+
 
+### Migration steps
+
+1. Add these imports into code that uses FluentStorage:
+
+```cs
+using FluentStorage.Enums;
+using FluentStorage.Exceptions;
+using FluentStorage.Model;
+```
+
+2. Find and replace the most common terms:
+
+| Find                      | Replace                  	 |
+| ------------------------- | -------------------------- |
+| StorageFactory.Blobs.FromConnectionString | **StorageFactory.FromConnectionString**  |
+| StorageFactory.Blobs.DirectoryFiles       | **StorageFactory.Disk**       | 
+| StorageFactory.Blobs.AwsS3 | **AwsS3Storage.FromCredentials** |
+| FluentStorage.AWS.Blobs              | FluentStorage.AWS.Storage                |
+| IBlobStorage              | **IStore**                 |
+| IHierarchicalBlobStorage  | **IStore**                 |
+| IExtendedBlobStorage      | **IStore**                 |
+| IAzureBlobStorage         | **IAzureBlobStore**        |
+
+3. Switch to the [new factory classes](#new-factory-classes-per-provider) instead of using `StorageFactory.Blobs`.
+
 ### Major API behavioral changes
 
 1. All extension-method factory API has been removed: For example `StorageFactory.Blobs` and `StorageFactory.Messages` no longer exist.
@@ -135,7 +160,7 @@ The entire FluentStorage [API surface was redesigned from scratch](https://githu
 | StorageFactory.Blobs.Ftp                              | **FtpStorage.From...**                  |                                             |
 | StorageFactory.Blobs.Sftp                             | **SftpStorage.From...**                 |                                             |
 | StorageFactory.Blobs.FromConnectionString             | StorageFactory.**FromConnectionString** |                                             |
-| StorageFactory.Blobs.DirectoryFiles                   | StorageFactory.**DirectoryFiles**       |                                             |
+| StorageFactory.Blobs.DirectoryFiles                   | StorageFactory.**Disk**                 |                                             |
 | StorageFactory.Blobs.InMemory                         | StorageFactory.**InMemory**             |                                             |
 | StorageFactory.Messages.MessengerFromConnectionString | QueueFactory.**FromConnectionString**   |                                             |
 | StorageFactory.Messages.Disk                          | QueueFactory.**Disk**                   |                                             |
