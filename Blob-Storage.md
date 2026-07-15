@@ -28,7 +28,9 @@ However Azure Blob Storage supports blob leasing, shared access signatures, and 
 
 All the storage implementations can be created directly using [factory API in the factory classes](https://github.com/robinrodricks/FluentStorage#storage-providers).
 
-You can also use connection strings to create blob storage instances. Connection strings are often useful if you want to completely abstract yourself from the underlying implementation. Please read the appropriate implementation details for connection string details. For instance, to create an instance of Azure Blob Storage provider you could write:
+You can also use connection strings to create blob storage instances. Connection strings are often useful if you want to completely abstract yourself from the underlying implementation. Please read the appropriate implementation details for connection string details.
+
+For instance, to create an instance of Azure Blob Storage provider you could write:
 
 ```csharp
 IStore storage = StorageFactory.FromConnectionString("azure.blobs://...parameters...");
