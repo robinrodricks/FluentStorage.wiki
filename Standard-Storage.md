@@ -2,12 +2,12 @@
 
 ## Local Disk Storage
 
-Local disk providers maps a local folder to `IBlobStorage` instance, so that you can both use local disk and replicate directory structure as blob storage interface.
+Local disk providers maps a local folder to `IStore ` instance, so that you can both use local disk and replicate directory structure as blob storage interface.
 
 The provider is built into FluentStorage main package.
 
 ```csharp
-IBlobStorage storage = StorageFactory.Disk(directory);
+IStore storage = StorageFactory.Disk(directory);
 ```
 
 where `directory` is an instance of `System.IO.DirectoryInfo` that points to that directory. The directory does not have to exist on local disk, however it will be created on any write operation.
@@ -15,7 +15,7 @@ where `directory` is an instance of `System.IO.DirectoryInfo` that points to tha
 To create from connection string:
 
 ```csharp
-IBlobStorage storage = StorageFactory.FromConnectionString("disk://path=path_to_directory");
+IStore storage = StorageFactory.FromConnectionString("disk://path=path_to_directory");
 ```
 
 
@@ -28,7 +28,7 @@ The provider is built into FluentStorage main package.
 To construct, use:
 
 ```csharp
-IBlobStorage storage = StorageFactory.InMemory();
+IStore storage = StorageFactory.InMemory();
 ```
 
 which constructs a new instance of in-memory storage. Further calls to this factory create a new unique instance.
@@ -36,7 +36,7 @@ which constructs a new instance of in-memory storage. Further calls to this fact
 To create from connection string:
 
 ```csharp
-IBlobStorage storage = StorageFactory.FromConnectionString("inmemory://");
+IStore storage = StorageFactory.FromConnectionString("inmemory://");
 ```
 
 ## In-Memory Message Storage
@@ -64,5 +64,5 @@ The provider is built into FluentStorage main package.
 To construct from a connection string, use:
 
 ```csharp
-IMessenger messenger = QueueFactory.FromConnectionString("disk://path=the_path");
+IQueue messenger = QueueFactory.FromConnectionString("disk://path=the_path");
 ```
