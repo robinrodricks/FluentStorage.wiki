@@ -17,11 +17,11 @@ There are two abstractions available - **message publisher** and **message recei
 
 ### Publishing Messages
 
-To publish messages you will usually construct an instance of `IMessagePublisher` with an appropriate implementation. All the available implementations can be created using factory methods in the `FluentStorage.StorageFactory.Messages` class. More methods appear in that class as you reference an assembly containing specific implementations.
+To publish messages you will usually construct an instance of `IMessagePublisher` with an appropriate implementation. All the available implementations can be created using factory methods in the [factory classes](https://github.com/robinrodricks/FluentStorage#storage-providers).
 
 ### Receiving Messages
 
-Similarly, to receive messages you can use factory methods to create receivers which all implement `IMessageReceiver` interface.
+Similarly, to receive messages you can use factory methods to create receivers which all implement `IQueueReceiver` interface.
 
 The primary method of this interface
 
@@ -55,13 +55,13 @@ Blob is deleted from the blob storage only when message is confirmed by the rece
 Large message handling works **on any supported queue implementation** because it's implemented in the core library itself, outside of specific queue implementation. To enable it, call `.HandleLargeContent` on both publisher and receiver:
 
 ```csharp
-IBlobStorage offloadStorage = ...; // your blob storage for offloading content
+IStore offloadStorage = ...; // your blob storage for offloading content
 
-IMessagePublisher publisher = StorageFactory.Messages
+IMessagePublisher publisher = {QueueFactory}
   .XXXPublisher(...)
   .HandleLargeContent(offloadStorage, thresholdValue);
 
-IMessageReceiver receiver = StorageFactory.Messages
+IQueueReceiver receiver = {QueueFactory}
   .XXXReceiver(...)
   .HandleLargeContent(offloadStorage);
 ```

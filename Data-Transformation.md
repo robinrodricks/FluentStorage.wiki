@@ -15,8 +15,8 @@ Transform sinks is another awesome feature of FluentStorage that works across al
 Let's say you would like to *gzip* all of the files that you upload/download to a storage. You can do that in the following way:
 
 ```csharp
-IBlobStorage myGzippedStorage = StorageFactory.Blobs
-   .AzureBlobStorageWithSharedKey("name", "key")
+IStore myGzippedStorage = {StorageFactory}
+   .FromXXX()
    .WithGzipCompression();
 ```
 

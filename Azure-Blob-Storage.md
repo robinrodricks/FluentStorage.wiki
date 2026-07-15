@@ -1,4 +1,4 @@
-In order to use Microsoft Azure blob or file storage you need to reference [![NuGet](https://img.shields.io/nuget/v/FluentStorage.Azure.Blobs.svg)](https://www.nuget.org/packages/FluentStorage.Azure.Blobs/).
+In order to use Microsoft Azure blob or file storage you need to reference [FluentStorage.Azure.Blobs](https://www.nuget.org/packages/FluentStorage.Azure.Blobs/).
 
 ## Connect to Azure Blob Storage
 <img src="https://raw.githubusercontent.com/robinrodricks/FluentStorage/develop/.github/providers/azure-blob-block.png" width="128" align="right"></img> 
@@ -6,58 +6,58 @@ In order to use Microsoft Azure blob or file storage you need to reference [![Nu
 To create Azure Blob Storage with Shared Key:
 
 ```csharp
-IBlobStorage storage = StorageFactory.Blobs.AzureBlobStorageWithSharedKey(accountName, accountKey);
-IBlobStorage storage = StorageFactory.Blobs.AzureBlobStorageWithSharedKey(accountName, accountKey, cloudEnvironment);
-IBlobStorage storage = StorageFactory.Blobs.AzureBlobStorageWithSharedKey(accountName, accountKey, serviceUri, cloudEnvironment);
+IStore store = AzureBlobStorage.FromSharedKey(accountName, accountKey);
+IStore store = AzureBlobStorage.FromSharedKey(accountName, accountKey, cloudEnvironment);
+IStore store = AzureBlobStorage.FromSharedKey(accountName, accountKey, serviceUri, cloudEnvironment);
 ```
 
 To create Azure Blob Storage with Azure AD (optionally with AD Authority endpoint):
 
 ```csharp
-IBlobStorage storage = StorageFactory.Blobs.AzureBlobStorageWithAzureAd(accountName, tenantId, applicationId, applicationSecret);
-IBlobStorage storage = StorageFactory.Blobs.AzureBlobStorageWithAzureAd(accountName, tenantId, applicationId, applicationSecret, cloudEnvironment);
-IBlobStorage storage = StorageFactory.Blobs.AzureBlobStorageWithAzureAd(accountName, tenantId, applicationId, applicationSecret, activeDirectoryAuthEndpoint);
-IBlobStorage storage = StorageFactory.Blobs.AzureBlobStorageWithAzureAd(accountName, tenantId, applicationId, applicationSecret, activeDirectoryAuthEndpoint, cloudEnvironment);
+IStore store = AzureBlobStorage.FromAzureAd(accountName, tenantId, applicationId, applicationSecret);
+IStore store = AzureBlobStorage.FromAzureAd(accountName, tenantId, applicationId, applicationSecret, cloudEnvironment);
+IStore store = AzureBlobStorage.FromAzureAd(accountName, tenantId, applicationId, applicationSecret, activeDirectoryAuthEndpoint);
+IStore store = AzureBlobStorage.FromAzureAd(accountName, tenantId, applicationId, applicationSecret, activeDirectoryAuthEndpoint, cloudEnvironment);
 ```
 
 To create Azure Blob Storage with Token Credentials:
 
 ```csharp
-IBlobStorage storage = StorageFactory.Blobs.AzureBlobStorageWithTokenCredential(accountName, tokenCredential);
-IBlobStorage storage = StorageFactory.Blobs.AzureBlobStorageWithTokenCredential(accountName, tokenCredential, cloudEnvironment);
+IStore store = AzureBlobStorage.FromTokenCredential(accountName, tokenCredential);
+IStore store = AzureBlobStorage.FromTokenCredential(accountName, tokenCredential, cloudEnvironment);
 ```
 
 To create Azure Blob Storage with Managed Identity:
 
 ```csharp
-IBlobStorage storage = StorageFactory.Blobs.AzureBlobStorageWithMsi(accountName);
-IBlobStorage storage = StorageFactory.Blobs.AzureBlobStorageWithMsi(accountName, cloudEnvironment);
-IBlobStorage storage = StorageFactory.Blobs.AzureBlobStorageWithMsi(accountName, clientId);
-IBlobStorage storage = StorageFactory.Blobs.AzureBlobStorageWithMsi(accountName, clientId, cloudEnvironment);
+IStore store = AzureBlobStorage.FromMsi(accountName);
+IStore store = AzureBlobStorage.FromMsi(accountName, cloudEnvironment);
+IStore store = AzureBlobStorage.FromMsi(accountName, clientId);
+IStore store = AzureBlobStorage.FromMsi(accountName, clientId, cloudEnvironment);
 ```
 
 To create an instance of Azure Blob Storage that wraps around the native SDK `CloudBlobClient` (use the native option with caution)
 
 ```csharp
-IBlobStorage storage = StorageFactory.Blobs.AzureBlobStorage(client);
+IStore store = AzureBlobStorage.FromClient(client);
 ```
 
 To create an instance of Azure Blob Storage that uses the local development storage emulator:
 
 ```csharp
-IBlobStorage storage = StorageFactory.Blobs.AzureBlobStorageWithLocalEmulator();
+IStore store = AzureBlobStorage.FromLocalEmulator();
 ```
 
-## Connection Strings
+## Connect using Connection Strings
 
 To use connection strings, first register the module when your program starts by calling `StorageFactory.Modules.UseAzureBlobStorage();` then use the following:
 
 ```csharp
 //using account name and key
-IBlobStorage storage = StorageFactory.Blobs.FromConnectionString("azure.blob://account=account_name;key=secret_value");
+IStore store = StorageFactory.FromConnectionString("azure.blob://account=account_name;key=secret_value");
 
 //local development emulator
-IBlobStorage storage = StorageFactory.Blobs.FromConnectionString("azure.blob://development=true");
+IStore store = StorageFactory.FromConnectionString("azure.blob://development=true");
 ```
 
 This storage is working with `block blobs` only. We are planning to add `append blobs` support but that requires some architectural changes and as always you're welcome to help.
@@ -65,9 +65,16 @@ This storage is working with `block blobs` only. We are planning to add `append 
 This package treats the first part of the path as **container name**. This allows you to have access to all the containers at once. For instance, path `root/file.txt` creates file `file.txt` in the root of container called `root`. `root/folder1/file.txt` creates file `file.txt` in folder `folder1` under container `root` and so on. You can check if the folder returned is a container by referring to `isContainer` custom property (`blob.Properties["IsContainer"] == "True"`).
 
 
-## Native Operations
+## Perform storage operations
 
-You can access some native, blob storage specific operations by casting (unsafe) `IBlobStorage` to `IAzureBlobStorage`.
+Use our simple [polycloud API](https://github.com/robinrodricks/FluentStorage#polycloud-api) to perform file and object manipulation operations.
+
+
+## Native operations
+
+Access some Azure-specific operations by casting `IStore` to `IAzureBlobStore`.
+
+Call the `IStore.GetClient()` method to return the native SDK client and perform any native operations.
 
 #### SAS Tokens
 
@@ -101,7 +108,7 @@ The second boolean parameter indicates whether to return full URL to the storage
 To connect to an account using a policy, use the following factory method:
 
 ```csharp
-IBlobStorage sasInstance = StorageFactory.Blobs.AzureBlobStorageWithSas(sasUrl);
+IStore sasInstance = AzureBlobStorage.FromSas(sasUrl);
 ```
 
 ##### Container
@@ -115,10 +122,10 @@ string sasUrl = await _native.GetContainerSasAsync(containerName, policy, true);
 This returns SAS URL that can be used in Azure Storage Explorer, or you can use it to connect in this library itself:
 
 ```csharp
-IBlobStorage sasInstance = StorageFactory.Blobs.AzureBlobStorageFromSas(sasUrl);
+IStore sasInstance = AzureBlobStorage.FromSas(sasUrl);
 ```
 
-Note that the method's signature is identical to account's one, actually it's the same method. FluentStorage takes care of figuring out whether SAS URL is for a container or for a storage account automatically. However, in case of a container SAS, the root folder in `IBlobStorage` instance is the container itself.
+Note that the method's signature is identical to account's one, actually it's the same method. FluentStorage takes care of figuring out whether SAS URL is for a container or for a storage account automatically. However, in case of a container SAS, the root folder in `IStore` instance is the container itself.
 
 ##### Blob
 

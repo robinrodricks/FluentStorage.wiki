@@ -1,26 +1,26 @@
-<img src="https://raw.githubusercontent.com/robinrodricks/FluentStorage/develop/.github/providers/aws-s3.png" width="128" align="right"></img> In order to use **AWS S3** or **S3-compatible** storage you need to reference [![NuGet](https://img.shields.io/nuget/v/FluentStorage.AWS.svg)](https://www.nuget.org/packages/FluentStorage.AWS/) package first. The provider wraps around the standard AWS SDK which is updated regularly, but adds a lot of untrivial workarounds that makes your life painless.
+<img src="https://raw.githubusercontent.com/robinrodricks/FluentStorage/develop/.github/providers/aws-s3.png" width="128" align="right"></img> In order to use **AWS S3** or **S3-compatible** storage you need to reference the [FluentStorage.AWS](https://www.nuget.org/packages/FluentStorage.AWS/) package first. The provider wraps around the standard AWS SDK.
 
 ## Connect to AWS S3
 
-You can use the `AwsS3` methods to connect to [AWS S3](https://aws.amazon.com/s3/) storage.
+You can use the `AwsS3Storage` factory class to connect to [AWS S3](https://aws.amazon.com/s3/) storage.
 
 ```csharp
-IBlobStorage storage = StorageFactory.Blobs.AwsS3(
+IStore store = AwsS3Storage.FromCredentials(
     accessKeyId, secretAccessKey, sessionToken, bucketName);
 ```
 
-## Connection Strings
+## Connect using Connection Strings
 
 To create with a connection string, first reference the module:
 
 ```csharp
-StorageFactory.Modules.UseAwsStorage();
+AwsS3Storage.Use();
 ```
 
 Then construct using the following format:
 
 ```csharp
-IBlobStorage storage = StorageFactory.Blobs.FromConnectionString("aws.s3://keyId=...;key=...;bucket=...;region=...");
+IStore store = StorageFactory.FromConnectionString("aws.s3://keyId=...;key=...;bucket=...;region=...");
 ```
 
 where:
@@ -31,6 +31,10 @@ where:
 - **serviceUrl** is the optional URL of the storage provider (for example for DigitalOcean).
 
 If **keyId** and **key** are omitted, the AWS SDK's default approach to credential resolution will be used. For example: if running in Lambda, it will assume the Lambda execution role; if there are credentials configured in ~/.aws, it will use those; etc.  See [AWS SDK Documentation](https://docs.aws.amazon.com/sdk-for-net/v3/developer-guide/net-dg-config-creds.html) for more details.
+
+## Perform storage operations
+
+Use our simple [polycloud API](https://github.com/robinrodricks/FluentStorage#polycloud-api) to perform file and object manipulation operations.
 
 ## AWS CLI Profile Support
 
@@ -54,7 +58,7 @@ aws_session_token = FQoGZXI...
 To connect using say `anotherProfile` credentials, construct the instance by:
 
 ```csharp
-IBlobStorage bs = StorageFactory.Blobs.AwsS3(
+IStore bs = AwsS3Storage.FromConfigFile(
    "anotherProfile",
    "bucketName",
    "region");
@@ -67,6 +71,6 @@ IBlobStorage bs = StorageFactory.Blobs.AwsS3(
 - Remote directory recursion occurs on S3 cloud rather than locally (`ListFolderAsync` API).
 - `ListOptions` has a `PageSize` parameter which can be used to control the internal paging size used for remote recursion.
 
-## Native Operations
+## Native operations
 
-Native operations are exposed via [IAwsS3BlobStorageNativeOperations](../../src/AWS/FluentStorage.Amazon.Aws/Blobs/IAwsS3BlobStorage.cs) interface.
+Call the `IStore.GetClient()` method to return the native SDK client and perform any native operations.

@@ -9,8 +9,8 @@ It uses [AES](https://learn.microsoft.com/en-us/dotnet/api/system.security.crypt
 To add:
 
 ```csharp
-IBlobStorage storage = StorageFactory.Blobs
-   .XXX()
+IStore store = {StorageFactory}
+   .FromXXX()
    .WithAesSymmetricEncryption(string encryptionKey, string encryptionSecret)
 ```
 
@@ -25,8 +25,8 @@ It uses [Rijndael](https://web.archive.org/web/20070711123800/http://csrc.nist.g
 To add:
 
 ```csharp
-IBlobStorage storage = StorageFactory.Blobs
-   .XXX()
+IStore store = {StorageFactory}
+   .FromXXX()
    .WithSymmetricEncryption(string encryptionKey, string encryptionSecret)
 ```
 

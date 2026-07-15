@@ -47,16 +47,16 @@ This sink simply takes incoming stream and wraps it around in the standard built
 In order to use the sink, you can simply call `.WithSinks` extension method and pass the sink you want to use. For instance, to enable GZipSink do the following:
 
 ```csharp
-IBlobStorage storage = StorageFactory.Blobs
-   .XXX()
+IStore store = {StorageFactory}
+   .FromXXX()
    .WithSinks(new GZipSink());
 ```
 
 You can also create an extension method if you use this often:
 
 ```csharp
-public static IBlobStorage WithGzipCompression(
-   this IBlobStorage blobStorage, CompressionLevel compressionLevel = CompressionLevel.Optimal)
+public static IStore WithGzipCompression(
+   this IStore blobStorage, CompressionLevel compressionLevel = CompressionLevel.Optimal)
 {
    return blobStorage.WithSinks(new GZipSink(compressionLevel));
 }
@@ -67,12 +67,13 @@ public static IBlobStorage WithGzipCompression(
 `.WithSinks` extension method in fact accept an array of sinks, which means that sinks can be chained together. This is useful when you need to do multiple transformations at the same time. For instance, if I would like to both compress, and encrypt data in the target storage, I could initialise my storage in the following way:
 
 ```csharp
-IBlobStorage encryptedAndCompressed =          
-   StorageFactory.Blobs
-      .InMemory()
-      .WithSinks(
-         new GZipSink(),
-         new SymmetricEncryptionSink("To6X5XVaNNMKFfxssJS6biREGpOVZjEIC6T7cc1rJF0=")))
+IStore encryptedAndCompressed =          
+   {StorageFactory}
+		.FromXXX()
+		.InMemory()
+		.WithSinks(
+			new GZipSink(),
+			new SymmetricEncryptionSink("To6X5XVaNNMKFfxssJS6biREGpOVZjEIC6T7cc1rJF0=")))
 ```
 
 Note that declaration order matters here - when writing, the data is **compressed first**, and **encrypted second**.

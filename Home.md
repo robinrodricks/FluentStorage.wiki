@@ -2,7 +2,7 @@
  
 - [Migration Guide](https://github.com/robinrodricks/FluentStorage/wiki/Migration-Guide) - how to migrate from Storage.NET and previous versions
 
-- [Blob Storage](https://github.com/robinrodricks/FluentStorage/wiki/Blob-Storage) - store unstructured binary files of any size. (AWS S3, Azure Blob Storage, GCP Storage, local folder..)
+- [Object Storage](https://github.com/robinrodricks/FluentStorage/wiki/Object-Storage) - store unstructured binary files of any size. (AWS S3, Azure Blob Storage, GCP Storage, local folder..)
 
 - [Message Storage](https://github.com/robinrodricks/FluentStorage/wiki/Message-Storage) - send and receive messages between systems. (AWS SQS, MSMQ, Azure Service Bus..)
 

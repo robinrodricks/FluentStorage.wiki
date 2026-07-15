@@ -42,8 +42,8 @@ In this example we create an Azure blob storage, then upload and download a text
     IStore storage = AzureBlobStorage.FromSharedKey("storage name","storage key");
 
     // upload it
-    await storage.SetText("mycontainer/someid", "test content");
+    await store.SetText("mycontainer/someid", "test content");
 
     // download it
-    string content = await storage.GetText("mycontainer/someid");
+    string content = await store.GetText("mycontainer/someid");
 ```

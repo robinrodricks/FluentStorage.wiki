@@ -1,14 +1,23 @@
-<img src="https://raw.githubusercontent.com/robinrodricks/FluentStorage/develop/.github/providers/azure-queue-storage.png" width="128" align="right"></img> In order to use Azure Queue Storage reference [![NuGet](https://img.shields.io/nuget/v/FluentStorage.Azure.Queues.svg)](https://www.nuget.org/packages/FluentStorage.Azure.Queues) package first.
+<img src="https://raw.githubusercontent.com/robinrodricks/FluentStorage/develop/.github/providers/azure-queue-storage.png" width="128" align="right"></img> In order to use Azure Queue Storage reference [FluentStorage.Azure.Queues](https://www.nuget.org/packages/FluentStorage.Azure.Queues) package first.
 
+## Connect to Azure Queue
+
+You can use the `AzureQueueStorage` factory class to connect to Azure Queue Storage.
 
 ```csharp
-IMessagePublisher publisher = StorageFactory.Messages.AzureStorageQueuePublisher();
-
-IMessageReceiver receiver = StorageFactory.Messages.AzureStorageQueueReceiver();
+IQueue publisher = AzureQueueStorage.FromCredentials();
 ```
 
-```csharp
-IMessagePublisher publisher = StorageFactory.Messages.PublisherFromConnectionString("azure.queue://account=...;key=...;queue=...");
+## Connect using Connection Strings
 
-IMessageReceiver receiver = StorageFactory.Messages.ReceiverFromConnectionString("azure.queue://account=..;key=...;queue=...");
+To create with a connection string, first reference the module:
+
+```csharp
+AzureQueueStorage.Use();
+```
+
+Then construct using the following format:
+
+```csharp
+IQueue publisher = QueueFactory.FromConnectionString("azure.queue://account=...;key=...;queue=...");
 ```

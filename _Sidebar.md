@@ -6,7 +6,7 @@
 
 ### [Standard Storage](/robinrodricks/FluentStorage/wiki/Standard-Storage)
 
-### [Blob Storage](/robinrodricks/FluentStorage/wiki/Blob-Storage)
+### [Object Storage](/robinrodricks/FluentStorage/wiki/Object-Storage)
 
 - [AWS S3 Storage](/robinrodricks/FluentStorage/wiki/AWS-S3-Storage)
 - [Cloudflare R2 Storage](/robinrodricks/FluentStorage/wiki/Cloudflare-R2-Storage)

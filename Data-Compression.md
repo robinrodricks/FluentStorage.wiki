@@ -5,7 +5,7 @@ Part of the [Data Transformation](https://github.com/robinrodricks/FluentStorage
 To create the sink, call extension method `WithGzipCompression` and optionally pass a *compression level* which defaults to `Optimal`:
 
 ```csharp
-IBlobStorage storage = StorageFactory.Blobs
-   .XXX()
+IStore store = {StorageFactory}
+   .FromXXX()
    .WithGzipCompression(CompressionLevel compressionLevel = CompressionLevel.Optimal)
 ```
