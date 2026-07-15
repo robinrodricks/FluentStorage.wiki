@@ -20,7 +20,7 @@ IStore store = MinioStorage.FromCredentials(
 Not yet supported. Create a ticket if you need this.
 
 
-## Connect to MinIO using Amazon S3 SDK
+## Connect to MinIO using S3 SDK
 
 First reference the [FluentStorage.AWS](https://www.nuget.org/packages/FluentStorage.AWS/) nuget. This provider wraps around the standard AWS SDK.
 
@@ -33,7 +33,7 @@ IStore store = MinioS3Storage.FromCredentials(
     accessKeyId, secretAccessKey, bucketName, awsRegion, minioServerUrl);
 ```
 
-### Connection Strings using Amazon S3 SDK
+### Connection Strings using S3 SDK
 
 To create with a connection string, first reference the module:
 
