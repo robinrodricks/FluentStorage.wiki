@@ -33,7 +33,6 @@
 - `CloudflareR2Storage`
 - `DigitalOceanSpacesStorage`
 - `HetznerStorage`
-- `MinlOStorage`
 - `VultrStorage`
 - `WasabiStorage`
 - `AzureBlobStore`
@@ -43,6 +42,9 @@
 - `AzureQueueStorage`
 - `AzureServiceBus`
 - `GoogleCloudStorage`
+- `MinioStorage`
+- `MinioS3Storage`
+- `AlibabaStorage`
 - `FtpStorage`
 - `SftpStorage`
 
