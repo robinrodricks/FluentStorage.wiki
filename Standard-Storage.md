@@ -7,7 +7,7 @@ Local disk providers maps a local folder to `IBlobStorage` instance, so that you
 The provider is built into FluentStorage main package.
 
 ```csharp
-IBlobStorage storage = StorageFactory.Blobs.DirectoryFiles(directory);
+IBlobStorage storage = StorageFactory.Disk(directory);
 ```
 
 where `directory` is an instance of `System.IO.DirectoryInfo` that points to that directory. The directory does not have to exist on local disk, however it will be created on any write operation.
@@ -15,7 +15,7 @@ where `directory` is an instance of `System.IO.DirectoryInfo` that points to tha
 To create from connection string:
 
 ```csharp
-IBlobStorage storage = StorageFactory.Blobs.FromConnectionString("disk://path=path_to_directory");
+IBlobStorage storage = StorageFactory.FromConnectionString("disk://path=path_to_directory");
 ```
 
 
@@ -28,7 +28,7 @@ The provider is built into FluentStorage main package.
 To construct, use:
 
 ```csharp
-IBlobStorage storage = StorageFactory.Blobs.InMemory();
+IBlobStorage storage = StorageFactory.InMemory();
 ```
 
 which constructs a new instance of in-memory storage. Further calls to this factory create a new unique instance.
@@ -36,7 +36,7 @@ which constructs a new instance of in-memory storage. Further calls to this fact
 To create from connection string:
 
 ```csharp
-IBlobStorage storage = StorageFactory.Blobs.FromConnectionString("inmemory://");
+IBlobStorage storage = StorageFactory.FromConnectionString("inmemory://");
 ```
 
 ## In-Memory Message Storage
@@ -49,7 +49,7 @@ To construct, use:
 
 ```csharp
 services.AddSingleton<FluentStorage.Messaging.IMessenger>(_ =>
-    FluentStorage.StorageFactory.Messages.InMemory(queueName)
+    QueueFactory.InMemory(queueName)
 );
 ```
 
@@ -64,5 +64,5 @@ The provider is built into FluentStorage main package.
 To construct from a connection string, use:
 
 ```csharp
-IMessenger messenger = StorageFactory.Messages.MessengerFromConnectionString("disk://path=the_path");
+IMessenger messenger = QueueFactory.FromConnectionString("disk://path=the_path");
 ```
