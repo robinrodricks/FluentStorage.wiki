@@ -22,6 +22,7 @@ using FluentStorage.Model;
 | IHierarchicalBlobStorage  |IStore                 |
 | IExtendedBlobStorage      |IStore                 |
 | IAzureBlobStorage         |IAzureBlobStore        |
+| IMessenger                | IQueue | 
 
 3. Switch to the [new factory classes](#new-factory-classes-per-provider) instead of using `StorageFactory.Blobs`.
 
