@@ -1,6 +1,8 @@
 <img src="https://raw.githubusercontent.com/robinrodricks/FluentStorage/develop/.github/providers/aws-sqs.png" width="128" align="right"></img> In order to use [AWS Simple Queue Service](https://aws.amazon.com/sqs/) you need to reference
 [FluentStorage.AWS](https://www.nuget.org/packages/FluentStorage.AWS/) first. The provider wraps around the standard AWS SDK.
 
+## Connect to AWS SQS
+
 To construct a publisher use the following:
 
 ```csharp
