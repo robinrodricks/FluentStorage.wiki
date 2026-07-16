@@ -3,7 +3,7 @@
 
 ## Connect to AWS SQS
 
-To construct a publisher use the following:
+To construct a SQS publisher use the following:
 
 ```csharp
 IMessagePublisher queuePublisher = AwsSqsStorage.PublisherFromCredentials(
@@ -12,7 +12,10 @@ IMessagePublisher queuePublisher = AwsSqsStorage.PublisherFromCredentials(
   serviceUrl,
   queueName,
   regionEndpoint);
+```
 
+To construct a SQS consumer use the following:
+```csharp
 IMessagePublisher topicPublisher = AwsSqsStorage.ReceiverFromCredentials(
   accessKeyId,
   secretAccessKey,
