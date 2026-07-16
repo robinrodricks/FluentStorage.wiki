@@ -100,6 +100,7 @@ using FluentStorage.Model;
 * File seeking/streaming
   * `OpenSeekable`
   * `OpenRange`
+  * `GetObjectLength`
 * File manipulation
   * `MoveObject`
   * `DownloadObject`
