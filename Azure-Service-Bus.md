@@ -41,7 +41,7 @@ The new interface `IAzureServiceBus` extends `IQueue`. So, if you cast your `Azu
 - **CreateTopic()** - Create a new Topic in Azure ServiceBus
 - **CreateSubscription()** - Create a new Subscription in Azure ServiceBus
 - **DeleteQueue()** - Deletes the specified queue asynchronously.
-- **DeleteSubscriptionAsyn()** - Deletes the specified topic subscription asynchronously.
+- **DeleteSubscription- Deletes the specified topic subscription asynchronously.
 - **DeleteTopic()** - Deletes the specified topic asynchronously.
 - **CountQueue()** - Counts the number of messages in the specified queue asynchronously.
 - **CountSubscription()** - Counts the number of messages in the specified topic subscription asynchronously.
