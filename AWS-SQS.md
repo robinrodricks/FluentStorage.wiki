@@ -19,7 +19,7 @@ IMessagePublisher topicPublisher = AwsSqsStorage.ReceiverFromCredentials(
   regionEndpoint);
 ```
 
-- **accessKeyId** and **secretAccessKey*) are credentials to access the queue.
+- **accessKeyId** and **secretAccessKey** are credentials to access the queue.
 - **serviceUrl** indicates the service URL, for instance `https://sqs.us-east-1.amazonaws.com`
 - **queueName** is the name of the queue
 - **retionEndpoint** is optional and defaults to `USEast1`
