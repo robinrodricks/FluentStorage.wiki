@@ -18,9 +18,8 @@ Where `ServiceBusClientOptions` and `ServiceBusProcessorOptions` are optional pa
 
 ### IQueue
 
-The interface used to send messages is `IQueue` but is a bit limited because it doesn't have the notions of queues, topics and subscriptions.
+The interface used to send messages is `IQueue`. When passing a channel you have to use this format:
 
-So, if you want to use the `IQueue` interface, when passing a channel you have to use this format:
 - _`q/queue name`_ for working with queues
 - _`t/topic name`_ for working with topics
 - _`t/topic name/subscription name`_ for working with subscriptions (as subscriptions are embedded inside topics)
