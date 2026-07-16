@@ -129,6 +129,8 @@ The entire FluentStorage [API surface was redesigned from scratch](https://githu
 | IMessageReceiver          | **IQueueReceiver**         |                                                              |
 | IMessageProcessor         | **IQueueProcessor**        |                                                              |
 | IAzureServiceBusMessenger | **IAzureServiceBus**       |                                                              |
+| InMemoryBlobStorage       | MemoryStore                | For simplicity                                               |
+| InMemoryMessenger         | MemoryMessenger            | For simplicity                                               |
 | StorageConnectionString   | **ConnectionString**       | For consistency                                              |
 | KnownPrefix               | **ConnectionStringPrefix** | For consistency                                              |
 | KnownParameter            | **ConnectionStringParam**  | For consistency                                              |
