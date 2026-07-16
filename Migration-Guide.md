@@ -97,6 +97,9 @@ using FluentStorage.Model;
 
 * Client info
   * `GetClient`
+* File seeking/streaming
+  * `GetSeekable`
+  * `GetRange`
 * File manipulation
   * `MoveObject`
   * `DownloadObject`
