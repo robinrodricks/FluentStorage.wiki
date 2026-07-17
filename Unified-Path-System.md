@@ -26,7 +26,7 @@ Different storage systems have different path rules:
 
 ## Root directories
 
-[Local Disk](https://github.com/robinrodricks/FluentStorage/wiki/Standard-Storage) and [SFTP](https://github.com/robinrodricks/FluentStorage/wiki/SFTP-Storage) can have a configured root directory, allowing an input path of `images/cute.png` to write to `/home/user/uploads/images/cute.png`.
+[Local Disk](https://github.com/robinrodricks/FluentStorage/wiki/Standard-Storage) and [SFTP](https://github.com/robinrodricks/FluentStorage/wiki/SFTP-Storage) can have a configured root directory, allowing an input path of `images/cute.png` to write to `/apache/htdocs/images/cute.png`, assuming a root directory of `/apache/htdocs/`.
 
 [FTP](https://github.com/robinrodricks/FluentStorage/wiki/FTP-Storage) does not have a root directory, because all FTP connections have a "working directory" that can be set instead.
 
