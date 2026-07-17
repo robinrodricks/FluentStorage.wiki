@@ -55,7 +55,7 @@ Examples:
 
 ## Benefits
 
-This unified path system is critical to supporting a polycloud API without forcing devs to hard-code different path handling when switching to different providers. It provides many benefits:
+This unified path system is critical to supporting a polycloud API without forcing users to hard-code different path handling when switching to different providers. It provides many benefits:
 
 * One path format across all storage providers
 * No provider-specific path handling
