@@ -257,8 +257,9 @@ The entire FluentStorage [API surface was redesigned from scratch](https://githu
 
 We have deleted less used functionality to reduce bloat and help focus on our priority offering.
 
-| Deleted classes      | Reason                                                   |
+| Deleted API | Reason                                                   |
 | -------------------- | -------------------------------------------------------- |
+| **StoragePath.Normalize** | Overly aggressive path mutation behaviour |
 | **ITransaction**     | Transactions were never implemented so this was dead API |
 | **EmptyTransaction** | Transactions were never implemented so this was dead API |
 | **VirtualStorage**   | Virtual storage is out of scope and removed              |
