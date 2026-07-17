@@ -27,3 +27,7 @@ IStore store = StorageFactory.FromConnectionString("sftp://host=hostname;user=us
 ## Perform storage operations
 
 Use our simple [polycloud API](https://github.com/robinrodricks/FluentStorage#polycloud-api) to perform file and object manipulation operations.
+
+## Path handling
+
+SFTP uses [unified paths](https://github.com/robinrodricks/FluentStorage/wiki/Unified-Path-System), however all file paths provided in API calls are appended to the "root directory" set when creating the SFTP store.
