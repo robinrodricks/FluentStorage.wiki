@@ -16,13 +16,13 @@ Do not write: `/home/user/uploads/images/cute.png`, instead write `images/cute.p
 
 Different storage systems have different path rules:
 
-| Provider                   | FluentStorage path | Provider path                |
-| -------------------------- | ------------------ | ---------------------------- |
-| S3 / S3-compatible storage | `images/logo.png`  | `images/logo.png`            |
-| Azure Blob Storage         | `images/logo.png`  | `images/logo.png`            |
-| Google Cloud Storage       | `images/logo.png`  | `images/logo.png`            |
-| Disk-based storage         | `images/logo.png`  | `C:\Storage\images\logo.png` |
-| SFTP                       | `images/logo.png`  | `/Storage/images/logo.png`   |
+|| Provider                   | FluentStorage path | Provider path                |
+|--| -------------------------- | ------------------ | ---------------------------- |
+|<img src="https://raw.githubusercontent.com/robinrodricks/FluentStorage/develop/.github/providers/aws.png" width="32"></img>|  S3 / S3-compatible| `images/logo.png`  | `images/logo.png`            |
+|<img src="https://raw.githubusercontent.com/robinrodricks/FluentStorage/develop/.github/providers/azure.png" width="32"></img>| Azure Blob        | `images/logo.png`  | `images/logo.png`            |
+|<img src="https://raw.githubusercontent.com/robinrodricks/FluentStorage/develop/.github/providers/gcp.png" width="32"></img>| Google Cloud      | `images/logo.png`  | `images/logo.png`            |
+|<img src="https://raw.githubusercontent.com/robinrodricks/FluentStorage/develop/.github/providers/local.png" width="32"></img>| Local Disk        | `images/logo.png`  | `C:\Storage\images\logo.png` |
+|<img src="https://raw.githubusercontent.com/robinrodricks/FluentStorage/develop/.github/providers/sftp.png" width="32"></img>|  SFTP              | `images/logo.png`  | `/apache/htdocs/images/logo.png`   |
 
 ## Root directories
 
