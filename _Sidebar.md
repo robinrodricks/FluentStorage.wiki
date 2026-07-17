@@ -4,6 +4,8 @@
 
 ### [Migration Guide](/robinrodricks/FluentStorage/wiki/Migration-Guide)
 
+### [Unified Path System](/robinrodricks/FluentStorage/wiki/Unified-Path-System)
+
 ### [Standard Storage](/robinrodricks/FluentStorage/wiki/Standard-Storage)
 
 ### [Object Storage](/robinrodricks/FluentStorage/wiki/Object-Storage)
