@@ -1,6 +1,6 @@
 New in v8, FluentStorage introduces a simple unified path system. Users work with the same path format across all storage providers, without having to deal with provider-specific path details.
 
-The idea is simple: write your application logic against one storage abstraction. Start with local disk, switch to S3, Azure Blob, GCP, or SFTP later. Your application code does not need to change.
+The idea is to allow devs to write app logic against one storage abstraction. Start with local disk, switch to S3, Azure Blob, GCP, or SFTP later, without changing any app logic.
 
 ## Unified path format
 
