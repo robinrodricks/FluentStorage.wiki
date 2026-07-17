@@ -21,6 +21,7 @@
 - [Backblaze B2 Storage](/robinrodricks/FluentStorage/wiki/Backblaze-B2-Storage)
 - [Hetzner Storage](/robinrodricks/FluentStorage/wiki/Hetzner-Storage)
 - [Vultr Storage](/robinrodricks/FluentStorage/wiki/Vultr-Storage)
+- [MongoDB GridFS Storage](/robinrodricks/FluentStorage/wiki/MongoDB-GridFS-Storage)
 - [Alibaba OSS Storage](/robinrodricks/FluentStorage/wiki/Alibaba-OSS-Storage)
 - [FTP Storage](/robinrodricks/FluentStorage/wiki/FTP-Storage)
 - [SFTP Storage](/robinrodricks/FluentStorage/wiki/SFTP-Storage)
