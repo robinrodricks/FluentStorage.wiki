@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/robinrodricks/FluentStorage/develop/.github/providers/alibaba.png" width="128" align="right"></img> In order to use **Alibaba OSS** storage you need to reference the [FluentStorage.AWS](https://www.nuget.org/packages/FluentStorage.AWS/) package first. The provider wraps around the standard Aliyun SDK.
+<img src="https://raw.githubusercontent.com/robinrodricks/FluentStorage/develop/.github/providers/alibaba.png" width="128" align="right"></img> In order to use **Alibaba OSS** storage you need to reference the [FluentStorage.Alibaba](https://www.nuget.org/packages/FluentStorage.Alibaba/) package first. The provider wraps around the standard Aliyun SDK.
 
 ## Connect to Alibaba OSS
 
