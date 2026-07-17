@@ -2,7 +2,7 @@
 
 ## Connect to MongoDB GridFS
 
-You can use the `MongoGridStorage` factory class to connect to [Alibaba Object Storage Service](https://www.alibabacloud.com/en/product/object-storage-service) servers.
+You can use the `MongoGridStorage` factory class to connect to [MongoDB GridFS](https://www.mongodb.com/docs/manual/core/gridfs/) services.
 
 ```csharp
 IStore store = MongoGridStorage.FromCredentials(
