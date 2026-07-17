@@ -1,6 +1,6 @@
 # <img src="https://github.com/robinrodricks/FluentStorage/raw/develop/.github/logo.png" height="50" align="top"> Documentation
  
-- [Migration Guide](https://github.com/robinrodricks/FluentStorage/wiki/Migration-Guide) - how to migrate from Storage.NET and previous versions
+- [Migration Guide](https://github.com/robinrodricks/FluentStorage/wiki/Migration-Guide) - how to migrate to FluentStorage v8
 
 - [Unified Path System](/robinrodricks/FluentStorage/wiki/Unified-Path-System) - a single path system across all storage providers
 
