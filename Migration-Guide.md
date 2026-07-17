@@ -17,6 +17,7 @@
 2. `DeleteObjects()` will consistently delete multiple files or folders from the bucket/server.
 2. `GetClient()` will consistently return the internal cloud SDK client for all types of cloud storage. (Replaces `NativeBlobClient`)
 2. Collections returned by APIs will always be `List` instead of `IReadOnlyCollection`. 
+2. `StoragePath.Normalize` has been deleted due to its overly aggresive path mutation behaviour, and each provider implements its own gentle ID/path normalization
 2. Exceptions are moved into the `FluentStorage.Exceptions` namespace
 2. Enums are moved into the `FluentStorage.Enums` namespace
 2. FTP and SFTP server stores now support [directory and server API](#new-ftpsftp-api) in addition to the object manipulation API
