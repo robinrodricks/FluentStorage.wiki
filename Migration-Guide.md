@@ -49,8 +49,8 @@ Instead of making multiple releases with constant breaking API changes, I decide
    - [Hetzner](https://github.com/robinrodricks/FluentStorage/wiki/Hetzner-Storage) using S3-compatible SDK
    - [Vultr](https://github.com/robinrodricks/FluentStorage/wiki/Vultr-Storage) using S3-compatible SDK
 2. **New features added**
-   - FTP and SFTP server stores now support [directory and server API](#new-ftpsftp-api) in addition to the object manipulation API
    - Bucket stores now support [streaming/seeking, presigned URL, object versions, tagging, storage tiers and more](#new-bucket-api)
+   - FTP and SFTP server stores now support [directory and server API](#new-ftpsftp-api)
 2. **Outdated providers removed**
    - We no longer support [Databricks, ServiceFabric, EventHub](#deleted-libraries), [Virtual storage and ZIP archives](#deleted-api)
 2. **Improved automated tests**
