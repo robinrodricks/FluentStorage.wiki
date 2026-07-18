@@ -1,5 +1,24 @@
 ## Migrating from FluentStorage v7 to v8+
 
+### Rationale
+
+FluentStorage is the successor of Storage.NET, which had many systemic issues that I could not fix before. The community that surrounded FluentStorage added a few features, but the API has stayed in mostly the same shape. The library was also very limited, and only offered basic read/write functionality for storage providers, with a focus on Azure. GCP and S3 were an afterthought.
+
+In 2026, the situation has changed, and we need a cloud-first approach, with an API surface that can unify the needs of AWS, Azure, GCP, and other smaller cloud providers, in addition to offering compatibility with disk based systems like FTP and SFTP.
+
+In this release my goals were:
+
+1. Redesign the API surface to offer a unified API across all major cloud providers
+2. Add all of the popular cloud storage providers
+2. Add all the "missing" APIs to make this library actually functional in complex projects
+2. Fix broken logic, the broken path system, and the various unjustifiable decisions made by the original author
+2. Fix technical debt by dropping old providers and outdated concepts
+2. Modernize the codebase
+2. Improve code organization
+2. Improve the automated test suite
+
+Instead of making multiple releases with constant breaking API changes, I decided to roll this into a single large release. v8 is the culmination of all of the above goals.
+
 ### Major API behavioral changes
 
 1. All extension-method factory API has been removed: For example `StorageFactory.Blobs` and `StorageFactory.Messages` no longer exist.
