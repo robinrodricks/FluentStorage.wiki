@@ -26,7 +26,7 @@ Instead of making multiple releases with constant breaking API changes, I decide
    - Factory classes have been introduced on a [per-provided basis](#new-factory-classes-per-provider).
    - Factory classes can be accessed directly to construct new `IStore` objects: For example `StorageFactory.Blobs.AwsS3` is now `AwsS3Storage.FromCredentials`.
 2. **Redesigned API**
-   - All methods are `async` and the "Async" suffix has been dropped. The old goal of supporting sync and async makes no sense since all cloud transfer APIs are async.
+   - All methods are `async` and the "Async" suffix has been dropped.
    - All methods have an optional `CancellationToken` rather than forcing users to provide one.
    - Collections returned by APIs will always be `List` instead of `IReadOnlyCollection`. 
    - `StoragePath` has been completely rewritten to offer a [unified path system](https://github.com/robinrodricks/FluentStorage/wiki/Unified-Path-System) across all disk and cloud stores
