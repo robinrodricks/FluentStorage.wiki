@@ -11,11 +11,11 @@ In 2026, the situation has changed. With the world moving onto the cloud, we nee
 1. Redesign the API surface to offer a unified API across all major cloud providers
 2. Add all of the popular cloud storage providers
 2. Add all the "missing" APIs to make this library actually functional in complex projects
-2. Fix broken logic, the broken path system, and the various unjustifiable decisions made by the original author
+2. Fix broken logic and the broken path system
 2. Fix technical debt by dropping old providers and outdated concepts
 2. Modernize the codebase
 2. Improve code organization
-2. Improve the automated test suite
+2. Improve automated tests
 
 Instead of making multiple releases with constant breaking API changes, I decided to roll this into a single large release. v8 is the culmination of all of the above goals.
 
