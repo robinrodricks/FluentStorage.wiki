@@ -53,6 +53,11 @@ Instead of making multiple releases with constant breaking API changes, I decide
    - Bucket stores now support [streaming/seeking, presigned URL and more object manipulation API](#new-bucket-api)
 2. **Outdated providers removed**
    - We no longer support [Databricks, ServiceFabric, EventHub](#deleted-libraries), [Virtual storage and ZIP archives](#deleted-api)
+2. **Improved automated tests**
+   - Merge all tests into a single project, cleanly seperating unit and integration tests
+   - New tests for path normalization, path combination and path splitting
+   - New tests for `SeekableStream` used in seeking/streaming
+   - New tests for `IStore` operations and fixes made to local disk implementation
 2. **Code organization**
    - Exceptions are moved into the `FluentStorage.Exceptions` namespace
    - Enums are moved into the `FluentStorage.Enums` namespace
