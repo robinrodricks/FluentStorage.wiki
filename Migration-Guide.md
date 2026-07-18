@@ -29,7 +29,7 @@ Instead of making multiple releases with constant breaking API changes, I decide
    - All methods are `async` and the "Async" suffix has been dropped. The old goal of supporting sync and async makes no sense since all cloud transfer APIs are async and the handful of edge cases like local memory storage and local disk storage do not matter.
    - All methods have an optional `CancellationToken` rather than forcing users to provide one.
    - Collections returned by APIs will always be `List` instead of `IReadOnlyCollection`. 
-   - `StoragePath.Normalize` has been completely rewritten to offer a unified path system across all disk and cloud stores
+   - `StoragePath` has been completely rewritten to offer a [unified path system](https://github.com/robinrodricks/FluentStorage/wiki/Unified-Path-System) across all disk and cloud stores
    - `GetClient()` will consistently return the internal cloud SDK client for all types of cloud storage. (Replaces `NativeBlobClient`)
 3. **Behaviour changes in core API**
    - At initialization, S3-compatible stores will no longer create the bucket if the specified bucket does not exist. FluentStorage is not an [IaC framework](https://aws.amazon.com/what-is/iac/) and this "feature" has been troublesome for many cloud storage providers.
