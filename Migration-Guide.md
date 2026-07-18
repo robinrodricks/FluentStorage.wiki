@@ -6,7 +6,7 @@ FluentStorage is the successor of Storage.NET, which had many systemic issues th
 
 In 2026, the situation has changed. With the world moving onto the cloud, we need a cloud-first approach. We need an API surface that can unify the needs of AWS, Azure, GCP, and all other cloud storage providers, in addition to offering compatibility with disk based systems like FTP and SFTP.
 
-In this release my goals were:
+**In this release my goals were:**
 
 1. Redesign the API surface to offer a unified API across all major cloud providers
 2. Add all of the popular cloud storage providers
