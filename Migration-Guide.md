@@ -40,6 +40,14 @@ Instead of making multiple releases with constant breaking API changes, I decide
    - `ExistsAsync()` is renamed to `ObjectExists()` and will consistently return true/false if the file or folder exists on the bucket/server.
    - `DeleteAsync()` is renamed to `DeleteObject()` and will consistently delete a single file or folder from the bucket/server.
    - `DeleteObjects()` will consistently delete multiple files or folders from the bucket/server.
+2. **New providers added**
+   - [MongoDB GridFS](https://github.com/robinrodricks/FluentStorage/wiki/MongoDB-GridFS-Storage) using native MongoDB Driver
+   - [MinIO](https://github.com/robinrodricks/FluentStorage/wiki/MinIO-Storage) using native Minio SDK
+   - [Alibaba OSS](https://github.com/robinrodricks/FluentStorage/wiki/Alibaba-OSS-Storage) using native Aliyun SDK
+   - [Cloudflare R2](https://github.com/robinrodricks/FluentStorage/wiki/Cloudflare-R2-Storage) using S3-compatible SDK
+   - [Backblaze B2](https://github.com/robinrodricks/FluentStorage/wiki/Backblaze-B2-Storage) using S3-compatible SDK
+   - [Hetzner](https://github.com/robinrodricks/FluentStorage/wiki/Hetzner-Storage) using S3-compatible SDK
+   - [Vultr](https://github.com/robinrodricks/FluentStorage/wiki/Vultr-Storage) using S3-compatible SDK
 2. **New features added**
    - FTP and SFTP server stores now support [directory and server API](#new-ftpsftp-api) in addition to the object manipulation API
    - Bucket stores now support [streaming/seeking, presigned URL and more object manipulation API](#new-bucket-api)
