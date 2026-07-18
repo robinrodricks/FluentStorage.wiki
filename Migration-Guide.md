@@ -126,8 +126,6 @@ using FluentStorage.Model;
   * `DeleteDirectory`
   * `DirectoryExists`
   * `MoveDirectory`
-  * `GetFilePermissions`
-  * `SetFilePermissions`
   * `UploadDirectory`
   * `DownloadDirectory`
 * File manipulation
@@ -136,6 +134,8 @@ using FluentStorage.Model;
   * `UploadObject`
   * `GetBytes`
   * `SetBytes`
+  * `GetFilePermissions`
+  * `SetFilePermissions`
 
 #### New bucket API
 
