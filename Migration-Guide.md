@@ -128,6 +128,8 @@ using FluentStorage.Model;
   * `MoveDirectory`
   * `GetFilePermissions`
   * `SetFilePermissions`
+  * `UploadDirectory`
+  * `DownloadDirectory`
 * File manipulation
   * `MoveObject`
   * `DownloadObject`
@@ -149,6 +151,9 @@ using FluentStorage.Model;
   * `UploadObject`
   * `OpenRead`
   * `OpenWrite`
+* Directory manipulation
+  * `UploadDirectory`
+  * `DownloadDirectory`
 * Presigned URL generation
   * `GetUploadUrl`
   * `GetDownloadUrl`
