@@ -4,7 +4,7 @@ FluentStorage has a large suite of automated tests that run against all enabled 
 
 - Unit tests are in the `FluentStorage.Tests.Unit` NS.
 - Integration tests are in the `FluentStorage.Tests.Integration` NS.
-- The main `IStore` integration test suite is in the `FluentStorage.Tests.Integration.Storage.TestSuite` NS and is split across multiple files, each containing a related group of tests (uploading, downloading, directory operations, metadata, streaming, etc.).
+- The main `IStore` integration test suite is in the `FluentStorage.Tests.Integration.Storage.TestSuite` NS and is split across multiple files, each containing a related group of tests (file transfer, directory transfer, metadata, streaming, etc.).
 
 ## Running the tests
 
