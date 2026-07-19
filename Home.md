@@ -10,6 +10,6 @@
 
 - [Message Storage](https://github.com/robinrodricks/FluentStorage/wiki/Message-Storage) - send and receive messages between systems. (AWS SQS, MSMQ, Azure Service Bus..)
 
-- [Standard Storage](https://github.com/robinrodricks/FluentStorage/wiki/Standard-Storage) - In-Memory, Disk & ZIP storage included in the base package.
+- [Standard Storage](https://github.com/robinrodricks/FluentStorage/wiki/Standard-Storage) - In-Memory and Local Disk storage included in the base package.
 
 - [Data Transformation](https://github.com/robinrodricks/FluentStorage/wiki/Data-Transformation) - encryption and compression data transformation sinks.
