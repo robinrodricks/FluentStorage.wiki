@@ -6,6 +6,8 @@
 
 ### [Unified Path System](/robinrodricks/FluentStorage/wiki/Unified-Path-System)
 
+### [Automated Tests](/robinrodricks/FluentStorage/wiki/Automated-Tests)
+
 ### [Standard Storage](/robinrodricks/FluentStorage/wiki/Standard-Storage)
 
 ### [Object Storage](/robinrodricks/FluentStorage/wiki/Object-Storage)
