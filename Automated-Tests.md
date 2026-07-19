@@ -47,6 +47,14 @@ FluentStorage has a large suite of automated tests that run against all enabled 
             <td>⚠️ Not tested recently</td>
         </tr>
         <tr>
+            <td>Azure Data Lake</td>
+            <td>⚠️ Not tested recently</td>
+        </tr>
+        <tr>
+            <td>Azure KeyVault</td>
+            <td>⚠️ Not tested recently</td>
+        </tr>
+        <tr>
             <td>AWS S3</td>
             <td>⚠️ Not tested recently</td>
         </tr>
