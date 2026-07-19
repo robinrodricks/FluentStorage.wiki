@@ -8,12 +8,12 @@ FluentStorage has a large suite of automated tests that run against all enabled 
 
 ## Running the tests
 
+1. Download the FluentStorage repository locally.
 1. Copy the YAML template `fluentstorage.yaml.template` in the project root to create a new file named `fluentstorage.yaml`.
-2. Edit `fluentstorage.yaml` and fill in the connection details for the providers you want to test.
-3. Any provider with missing or incomplete configuration will throw errors indicating the settings it needs.
-4. Download the FluentStorage repository locally.
-5. Build the solution.
-6. Run the integration tests under `FluentStorage.Tests.Integration.Storage.*` corresponding to your storage provider.
+1. Edit `fluentstorage.yaml` and fill in the connection details for the providers you want to test.
+1. Any provider with missing or incomplete configuration will throw errors indicating the settings it needs.
+1. Build the solution.
+1. Run the integration tests under `FluentStorage.Tests.Integration.Storage.*` corresponding to your storage provider.
 
 ## Provider test coverage
 
