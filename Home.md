@@ -4,6 +4,8 @@
 
 - [Unified Path System](/robinrodricks/FluentStorage/wiki/Unified-Path-System) - a single path system across all storage providers
 
+- [Automated Tests](/robinrodricks/FluentStorage/wiki/Automated-Tests) - large set of unit and integration tests across all providers
+
 - [Object Storage](https://github.com/robinrodricks/FluentStorage/wiki/Object-Storage) - store unstructured binary files of any size. (AWS S3, Azure Blob Storage, GCP Storage, local folder..)
 
 - [Message Storage](https://github.com/robinrodricks/FluentStorage/wiki/Message-Storage) - send and receive messages between systems. (AWS SQS, MSMQ, Azure Service Bus..)
