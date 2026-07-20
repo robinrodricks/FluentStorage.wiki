@@ -32,6 +32,10 @@ FluentStorage has a large suite of automated tests that run against all enabled 
             <td>✔️ Extremely well tested (100% test cases passing)</td>
         </tr>
         <tr>
+            <td>Memory Store</td>
+            <td>✔️ Extremely well tested (95% test cases passing)</td>
+        </tr>
+        <tr>
             <td>FTP</td>
             <td>⚠️ Not tested recently</td>
         </tr>
