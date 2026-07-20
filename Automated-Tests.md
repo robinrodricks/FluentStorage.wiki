@@ -41,7 +41,7 @@ FluentStorage has a large suite of automated tests that run against all enabled 
         </tr>
         <tr>
             <td>SFTP</td>
-            <td>✔️ Extremely well tested (95%+ test cases passing)</td>
+            <td>✔️ Extremely well tested (95% test cases passing)</td>
         </tr>
         <tr>
             <td>Azure Blobs</td>
