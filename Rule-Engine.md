@@ -23,7 +23,7 @@ The rules that are supported are listed here:
 
 | Rule Class			| Parameters				| Description                  	|
 |---------------		|-----------				|---------------------------	|
-| **ExtensionRule**  	        | `extensions`	| Only transfer files of a certain extension, or blacklist files of a certain extension.|
+| **ExtensionRule**  	        | `extensions`	| Only transfer objects of a certain extension, or blacklist files of a certain extension. Only works for storage providers where the object has an extension in its path. |
 | **ObjectNameRule**  		| `names`	| Only transfer objects of a certain name, or blacklist files of a certain name |
 | **DirectoryNameRule**  	| `names`	| Only transfer folders of a certain name, or blacklist folders of a certain name |
 | **FullPathRule**  	        | `paths`	| Only transfer objects that contain the given path(s), or blacklist objects that contain the given path(s) |
