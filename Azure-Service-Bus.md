@@ -4,6 +4,7 @@
 
 This provider supports both topics and queues, for publishing and receiving.
 
+## Interfaces
 ### IQueueReceiver
 
 This package introduces the following methods for the `IQueueReceiver` interface:
