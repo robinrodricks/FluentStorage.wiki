@@ -6,6 +6,8 @@
 
 ### [Unified Path System](/robinrodricks/FluentStorage/wiki/Unified-Path-System)
 
+### [Rule Engine](/robinrodricks/FluentStorage/wiki/Rule-Engine)
+
 ### [Automated Tests](/robinrodricks/FluentStorage/wiki/Automated-Tests)
 
 ### [Standard Storage](/robinrodricks/FluentStorage/wiki/Standard-Storage)
