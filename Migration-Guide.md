@@ -154,6 +154,9 @@ using FluentStorage.Model;
   * `OpenRead`
   * `OpenWrite`
 * Directory manipulation
+  * `CreateDirectory` (NOP)
+  * `DeleteDirectory`
+  * `DirectoryExists`
   * `UploadDirectory`
   * `DownloadDirectory`
 * Presigned URL generation
