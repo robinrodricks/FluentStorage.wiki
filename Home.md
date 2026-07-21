@@ -8,7 +8,7 @@
 
 - [Object Storage](https://github.com/robinrodricks/FluentStorage/wiki/Object-Storage) - interface with any cloud storage or filesystem-based storage provider
 
-- [Message Storage](https://github.com/robinrodricks/FluentStorage/wiki/Message-Storage) - send and receive messages between systems
+- [Message Storage](https://github.com/robinrodricks/FluentStorage/wiki/Message-Storage) - interface with any supported queue/messaging provider
 
 - [Standard Storage](https://github.com/robinrodricks/FluentStorage/wiki/Standard-Storage) - In-Memory and Local Disk storage included in the base package.
 
