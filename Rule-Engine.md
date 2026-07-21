@@ -26,10 +26,10 @@ The rules that are supported are listed here:
 | **ExtensionRule**  	        | `extensions`	| Only transfer files of a certain extension, or blacklist files of a certain extension.|
 | **ObjectNameRule**  		| `names`	| Only transfer objects of a certain name, or blacklist files of a certain name |
 | **DirectoryNameRule**  	| `names`	| Only transfer folders of a certain name, or blacklist folders of a certain name |
-| **FullPathRule**  	        | `names`	| Only transfer objects that contain the given path(s), or blacklist objects that contain the given path(s) |
-| **ObjectNameRegexRule**  	| `regexPatterns`	| Only transfer objects whose names match the given regular expression(s), or blacklist files that match |
-| **DirectoryNameRegexRule**  	| `regexPatterns`	| Only transfer folders whose names match the given regular expression(s), or blacklist folders that match |
-| **FullPathRule**  	        | `names`	| Only transfer objects whose full paths match the given regular expression(s), or blacklist files that match |
+| **FullPathRule**  	        | `paths`	| Only transfer objects that contain the given path(s), or blacklist objects that contain the given path(s) |
+| **ObjectNameRegexRule**  	| `regexPatterns` | Only transfer objects whose names match the given regular expression(s), or blacklist files that match |
+| **DirectoryNameRegexRule**  	| `regexPatterns` | Only transfer folders whose names match the given regular expression(s), or blacklist folders that match |
+| **FullPathRule**  	        | `regexPatterns` | Only transfer objects whose full paths match the given regular expression(s), or blacklist files that match |
 
 
 ## How do I use rules to only download PDF files within the attachments subfolder?
