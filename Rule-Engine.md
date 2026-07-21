@@ -42,7 +42,7 @@ var rules = new List<StorageRule>{
    new DirectoryNameRule(true, "attachments ")          // only allow anything in the "attachments" folder
 };
 
-await client.DownloadDirectory(@"/user/home/attachments", @"C:\attachments\", StorageExistsMode.Skip, null, rules);
+await client.DownloadDirectory(@"/user/home/", @"C:\homedir\", StorageExistsMode.Skip, null, rules);
 ```
 
 ## How do I use rules to skip large and unwanted directories?
