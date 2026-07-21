@@ -6,9 +6,9 @@
 
 - [Automated Tests](/robinrodricks/FluentStorage/wiki/Automated-Tests) - large set of unit and integration tests across all providers
 
-- [Object Storage](https://github.com/robinrodricks/FluentStorage/wiki/Object-Storage) - store unstructured binary files of any size. (AWS S3, Azure Blob, GCP, local folder..)
+- [Object Storage](https://github.com/robinrodricks/FluentStorage/wiki/Object-Storage) - interface with any cloud storage or filesystem-based storage provider
 
-- [Message Storage](https://github.com/robinrodricks/FluentStorage/wiki/Message-Storage) - send and receive messages between systems. (AWS SQS, MSMQ, Azure Service Bus..)
+- [Message Storage](https://github.com/robinrodricks/FluentStorage/wiki/Message-Storage) - send and receive messages between systems
 
 - [Standard Storage](https://github.com/robinrodricks/FluentStorage/wiki/Standard-Storage) - In-Memory and Local Disk storage included in the base package.
 
