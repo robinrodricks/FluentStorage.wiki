@@ -19,7 +19,7 @@ Only files that pass *all* the rules are copied from the source to the target.
 
 ## What kinds of rules are supported?
 
-The rules that are supported are listed here:
+First import the `FluentStorage.Rules` NS and then use any of these rules:
 
 | Rule Class			| Parameters				| Description                  	|
 |---------------		|-----------				|---------------------------	|
