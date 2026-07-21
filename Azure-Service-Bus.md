@@ -4,6 +4,8 @@
 
 This provider supports both topics and queues, for publishing and receiving.
 
+## Connect to Azure Service Bus
+
 ## Interfaces
 ### IQueueReceiver
 
