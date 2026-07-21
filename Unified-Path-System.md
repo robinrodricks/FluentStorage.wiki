@@ -16,7 +16,7 @@ Do not write: `/home/user/uploads/images/cute.png`, instead write `images/cute.p
 
 Different storage systems have different path rules:
 
-|| Provider                   | FluentStorage path | Automatically converted into this path                |
+|| Provider                   | Unified path | Automatically converted into this path                |
 |--| -------------------------- | ------------------ | ---------------------------- |
 |<img src="https://raw.githubusercontent.com/robinrodricks/FluentStorage/develop/.github/providers/aws.png" width="32"></img>|  S3 / S3-compatible| `images/logo.png`  | `images/logo.png`            |
 |<img src="https://raw.githubusercontent.com/robinrodricks/FluentStorage/develop/.github/providers/azure.png" width="32"></img>| Azure Blob        | `images/logo.png`  | `images/logo.png`            |
