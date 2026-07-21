@@ -10,11 +10,14 @@ These Polycloud API methods currently support the rule engine.
 
 
 
-## What kinds of rules are supported and how do rules work?
+## How do rules work?
 
 Rules allow you to declaratively specify which files and folders should be copied and which should be skipped. There are rules that let you filter on file extension (eg: upload only PDF files) or folder name (eg: skip folders called "node_modules") and various other parameters.
 
 Only files that pass *all* the rules are copied from the source to the target.
+
+
+## What kinds of rules are supported?
 
 The rules that are supported are listed here:
 
