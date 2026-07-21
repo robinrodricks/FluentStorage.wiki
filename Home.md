@@ -4,6 +4,8 @@
 
 - [Unified Path System](/robinrodricks/FluentStorage/wiki/Unified-Path-System) - a single path system across all storage providers
 
+- [Rule Engine](/robinrodricks/FluentStorage/wiki/Rule-Engine) - upload/download directories by filtering files using these declarative rules 
+
 - [Automated Tests](/robinrodricks/FluentStorage/wiki/Automated-Tests) - large set of unit and integration tests across all providers
 
 - [Object Storage](https://github.com/robinrodricks/FluentStorage/wiki/Object-Storage) - interface with any cloud storage or filesystem-based storage provider
