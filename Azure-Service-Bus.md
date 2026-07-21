@@ -6,6 +6,14 @@ This provider supports both topics and queues, for publishing and receiving.
 
 ## Connect to Azure Service Bus
 
+You can use the `AzureServiceBus` factory class to connect to Azure Queue Storage.
+
+```csharp
+IAzureServiceBus bus = AzureServiceBus.FromConnectionString();
+IQueueReceiver rec = AzureServiceBus.ForTopicReceiver();
+IQueueReceiver rec = AzureServiceBus.ForReceiver();
+```
+
 ## Interfaces
 ### IQueueReceiver
 
