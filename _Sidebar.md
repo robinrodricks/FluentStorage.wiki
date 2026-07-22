@@ -39,7 +39,3 @@
 - [Azure Service Bus](/robinrodricks/FluentStorage/wiki/Azure-Service-Bus)
 
 ### [Data Transformation](/robinrodricks/FluentStorage/wiki/Data-Transformation)
-
-- [Data Compression](/robinrodricks/FluentStorage/wiki/Data-Compression)
-- [Data Encryption](/robinrodricks/FluentStorage/wiki/Data-Encryption)
-- [Custom Sinks](/robinrodricks/FluentStorage/wiki/Custom-Sinks)
