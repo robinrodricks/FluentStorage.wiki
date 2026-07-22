@@ -6,13 +6,9 @@ Are we saying that ALL polycloud API will work seamlessly and magically encrypt/
 
 If compression should be implemented, then it should be an addon package called `FluentStorage.Compression` which will use a strong library like `SharpCompress` to support a ton of formats, plus supporting native 7-zip which is the fastest possible compression/decompression engine to use for large files since it works with native C++ code. The current implementation is wrong, sub-par and is not part of my vision.
 
-## Architecture
-
-![](https://raw.githubusercontent.com/robinrodricks/FluentStorage/develop/.github/sinks-memory.svg)
-
 ## Getting Started
 
-Transform sinks is another awesome feature of FluentStorage that works across all the storage providers. Transform sinks allow you to **transform data stream** for both upload and download to somehow transform the underlying stream of data. Examples of transform sinks would be *gzipping data* transparently, *encrypting it*, and so on.
+Transform sinks allow you to **transform data stream** for both upload and download to somehow transform the underlying stream of data. Examples of transform sinks would be *gzipping data* transparently, *encrypting it*, and so on.
 
 Let's say you would like to *gzip* all of the files that you upload/download to a storage. You can do that in the following way:
 
