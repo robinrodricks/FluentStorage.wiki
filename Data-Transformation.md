@@ -4,7 +4,7 @@ I'm not very happy with this being in the library and it may be phase out/remove
 
 Are we saying that ALL polycloud API will work seamlessly and magically encrypt/decrypt data across ALL providers? What a monumental task to support. And for what? Data transformation is an endless sea of possibilities, and I don't like how few of them are implemented here, putting additional pressure on an already strained implementation. This is part of a legacy set of features inherited from Storage.NET and I don't like the way Ivan made it a part of a storage library.
 
-If compression should be implemented, then it should be an addon package called `FluentStorage.Compression` which will use a strong library like `SharpCompress` to support a ton of formats, plus supporting native 7-zip which is the fastest possible compression/decompression engine to use for large files since it works with native C++ code. The current implementation is wrong, sub-par and is not part of my vision.
+If compression should be implemented, then it should be an addon package called `FluentStorage.Compression` which will use a strong library like `SharpCompress` to support a ton of formats, plus supporting native 7-zip which is the fastest possible compression/decompression engine to use for large files since it works with native C++ code. The current implementation is wrong, sub-par, badly implemented and is not part of my vision.
 
 ## Getting Started
 
