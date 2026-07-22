@@ -1,5 +1,9 @@
 Part of the [Data Transformation](https://github.com/robinrodricks/FluentStorage/wiki/Data-Transformation) suite of functions.
 
+## ⚠️ Author's Note ⚠️
+
+I'm not very happy with this being in the library and it may be phase out/removed in future versions. I believe FluentStorage should be focussed on being the best polycloud storage library and it should not go into tangental directions. Are we saying that ALL polycloud API will work seamlessly and magically encode/decode data across ALL providers? What a monumental task to support. And not something I'd like to get into. 
+
 ## Build Your Own Sink
 
 Implementing your own transformation sink is a matter of implementing a new class derived from [`ITransformSink`](../src/FluentStorage/Blobs/Sinks/ITransformSink.cs) interface, which only has two methods:
