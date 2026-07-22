@@ -2,7 +2,7 @@ Part of the [Data Transformation](https://github.com/robinrodricks/FluentStorage
 
 ## ⚠️ Author's Note ⚠️
 
-I'm not very happy with this being in the library and it may be phase out/removed in future versions. I believe FluentStorage should be focussed on being the best polycloud storage library and it should not go into tangental directions. I feel that encryption is way out of scope, and the way sinks/transformations are implemented causes a lot of headache and frustration because there are too many APIs. Are we saying that ALL polycloud API will work seamlessly and magically encrypt/decrypt the contents across ALL providers? What a monumental task to support. And for what? Data transformation is an endless sea of possibilities, and I don't like how few of them are implemented here, putting additional pressure on an already strained implementation.
+I'm not very happy with this being in the library and it may be phase out/removed in future versions. I believe FluentStorage should be focussed on being the best polycloud storage library and it should not go into tangental directions. I feel that encryption is way out of scope, and the way sinks/transformations are implemented causes a lot of headache and frustration because there are too many APIs. Are we saying that ALL polycloud API will work seamlessly and magically encrypt/decrypt data across ALL providers without ANY issues? What a monumental task to support. And for what? Data transformation is an endless sea of possibilities, and I don't like how few of them are implemented here, putting additional pressure on an already strained implementation.
 
 ## AES Symmetric Encryption
 
