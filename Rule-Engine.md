@@ -32,7 +32,7 @@ First import the `FluentStorage.Rules` NS and then use any of these rules:
 | **FullPathRule**  	        | `regexPatterns` | Only transfer objects whose full paths match the given regular expression(s), or blacklist files that match |
 
 
-## How do I use rules to only download PDF files within the attachments subfolder?
+## How do I only download PDF files within the attachments subfolder?
 
 Declare the rules and then call `DownloadDirectory` or `UploadDirectory` with those rules:
 
@@ -45,7 +45,7 @@ var rules = new List<StorageRule>{
 await client.DownloadDirectory(@"/user/home/", @"C:\homedir\", StorageExistsMode.Skip, null, rules);
 ```
 
-## How do I use rules to skip large and unwanted directories?
+## How do I skip large and unwanted directories?
 
 Declare the rules and then call `DownloadDirectory` or `UploadDirectory` with those rules:
 
@@ -57,4 +57,19 @@ var rules = new List<StorageRule>{
 };
 
 await client.DownloadDirectory(@"/user/home/attachments", @"C:\attachments\", StorageExistsMode.Skip, null, rules);
+```
+
+
+## How do I upload only .NET application files?
+
+Declare the rules and then call `UploadDirectory` with those rules:
+
+```cs
+
+var rules = new List<StorageRule> {
+	new ExtensionRule(true, new List<string> { "dll", "exe", "json", "so", "dylib" }),          // only include .NET outputs
+	new DirectoryNameRule(false, new List<string> { "osx-x64", "win", "win-x64", "win-x86" })   // exclude OSX and windows native libs
+};
+
+await client.UploadDirectory(@"/user/myapp/", @"C:\MyApp\publish\", StorageExistsMode.Overwrite, null, rules);
 ```
