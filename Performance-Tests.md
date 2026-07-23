@@ -7,6 +7,10 @@
 
 A single file is generated, uploaded, downloaded, and then verified.
 
+- The "SetBytes" test uses the `SetBytes` and `GetBytes` API
+- The "UploadObject" test uses the `UploadObject` and `DownloadObject` API
+- While they have equivalent functionality, performance might differ based on the provider implementation. 
+
 ### Local Disk performance
 Windows x64 machine, July 2026, FluentStorage 8.0.13:
 
