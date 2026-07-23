@@ -259,7 +259,7 @@ The entire FluentStorage [API surface was redesigned from scratch](https://githu
 | IBlobStorage.GetBlobsAsync                        | IStore.**GetObjectsInfo**                        |                        |
 | IBlobStorage.SetBlobAsync                         | IStore.**SetObjectInfo**                         |                        |
 | IBlobStorage.SetBlobsAsync                        | IStore.**SetObjectsInfo**                        |                        |
-| IBlobStorage.GetMD5HashAsync                      | IStore.**GetObjectMD5**                          |                        |
+| IBlobStorage.GetMD5HashAsync                      | IStore.**GetObjectChecksum(..., StorageHash.MD5)**         |             |
 | IBlobStorage.OpenReadAsync                        | IStore.**OpenRead**                              |                        |
 | IBlobStorage.ReadToStreamAsync                    | IStore.**GetObject**                             |                        |
 | IBlobStorage.ReadBytesAsync                       | IStore.**GetBytes**                              |                        |
