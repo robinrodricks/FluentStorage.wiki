@@ -10,6 +10,8 @@
 
 ### [Automated Tests](/robinrodricks/FluentStorage/wiki/Automated-Tests)
 
+### [Performance Tests](/robinrodricks/FluentStorage/wiki/Performance-Tests)
+
 ### [Standard Storage](/robinrodricks/FluentStorage/wiki/Standard-Storage)
 
 ### [Object Storage](/robinrodricks/FluentStorage/wiki/Object-Storage)
