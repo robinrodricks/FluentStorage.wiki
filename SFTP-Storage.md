@@ -40,6 +40,6 @@ SFTP has special handling for:
 - `GetObjectChecksum` - Fast implementation which computes a server-side checksum of the file using native SSH Shell commands. It uses a powerful engine built for Windows and Unix support, it detects which Shell utilities are available once, then quickly uses this information to compute a server-side hash of the file without needing to download it. Since it is running SSH Shell commands, it responsibly performs many security checks on the given file path to prevent path-injection and command-injection using the [tried-and-tested Security engine from FluentFTP](https://github.com/robinrodricks/FluentFTP/wiki/Security).
 - `ListDirectory` - Correctly lists files based on the given filters, and skips junk file entries
 - `ListObjects` - Correctly lists files, and skips junk file entries
-- `UploadObject`, `SetBytes`, `SetObject` - Automatically creates the parent directory structure before writing the file. Uses the fastest available SFTP API to transfer file data quickly
-- `DownloadObject`, `GetBytes`, `GetObject` - Uses the fastest available SFTP API to transfer file data quickly.
+- `UploadObject`, `SetBytes`, `SetObject` - Automatically creates the parent directory structure before writing the file. Uses the fastest available SFTP API to [transfer file data quickly](https://github.com/robinrodricks/FluentStorage/wiki/Performance-Tests).
+- `DownloadObject`, `GetBytes`, `GetObject` - Uses the fastest available SFTP API to [transfer file data quickly](https://github.com/robinrodricks/FluentStorage/wiki/Performance-Tests).
 - `CreateDirectory` - Creates the entire directory path instead of just the last folder part
