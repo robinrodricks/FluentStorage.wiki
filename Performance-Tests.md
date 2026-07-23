@@ -2,8 +2,8 @@
 
 A single file is generated, uploaded, downloaded, and then verified.
 
-- The "SetBytes" tests uses the `SetBytes` and `GetBytes` API
-- The "UploadObject" tests uses the `UploadObject` and `DownloadObject` API
+- The "SetBytes" tests use the `SetBytes` and `GetBytes` API
+- The "UploadObject" tests use the `UploadObject` and `DownloadObject` API
 - While they have equivalent functionality, performance might differ based on the provider implementation. 
 
 ## How to run performance tests?
