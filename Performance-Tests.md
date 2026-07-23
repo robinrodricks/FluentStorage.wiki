@@ -3,12 +3,12 @@
 1. Setup the local test project by following [these steps](/robinrodricks/FluentStorage/wiki/Automated-Tests)
 2. Run the `PerformanceTest` set of tests under `FluentStorage.Tests.Integration.Storage` test group for your chosen provider, to see the data roundtrip test. A single file will be created, uploaded, downloaded, and then verified.
 
+## Test results
+
 ### Local Disk performance
 Windows x64 machine, July 2026, FluentStorage 8.0.13:
 
 <img width="382" height="186" alt="image" src="https://github.com/user-attachments/assets/e909318e-36d9-4927-8633-a13d66de2abb" />
-
-## Test results
 
 ### SFTP performance
 Windows x64 machine to Ubuntu SFTP server, July 2026, FluentStorage 8.0.13:
