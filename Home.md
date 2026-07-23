@@ -8,6 +8,8 @@
 
 - [Automated Tests](/robinrodricks/FluentStorage/wiki/Automated-Tests) - large set of unit and integration tests across all providers
 
+- [Performance Tests](/robinrodricks/FluentStorage/wiki/Performance-Tests) - how to test data transfer performance against your cloud provider
+
 - [Object Storage](https://github.com/robinrodricks/FluentStorage/wiki/Object-Storage) - interface with any cloud storage or filesystem-based storage provider
 
 - [Message Storage](https://github.com/robinrodricks/FluentStorage/wiki/Message-Storage) - interface with any supported queue/messaging provider
