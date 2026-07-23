@@ -38,3 +38,5 @@ SFTP has special handling for:
 
 - `GetServer` - Returns all possible SFTP server metadata
 - `GetObjectChecksum` - Fast implementation which computes a server-side checksum of the file using native SSH Shell commands (a powerful engine built for Windows and Unix support, it detects which Shell utilities are available once, then quickly uses this information to compute a server-side hash of the file without needing to download it).
+- `ListDirectory` - Correctly lists files based on the given filters, and skips junk file entries
+- `ListObjects` - Correctly lists files, and skips junk file entries
