@@ -1,9 +1,11 @@
 ## How to run performance tests?
 
 1. Setup the test project on your machine by following [these steps](/robinrodricks/FluentStorage/wiki/Automated-Tests)
-2. Run the `PerformanceTest` set of tests under `FluentStorage.Tests.Integration.Storage` test group for your chosen provider, to see the data roundtrip test. A single file will be created, uploaded, downloaded, and then verified.
+2. Run the `PerformanceTest` set of tests under `FluentStorage.Tests.Integration.Storage` test group for your chosen provider, to see the data roundtrip test. 
 
 ## Test results
+
+A single file is generated, uploaded, downloaded, and then verified.
 
 ### Local Disk performance
 Windows x64 machine, July 2026, FluentStorage 8.0.13:
