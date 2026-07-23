@@ -37,3 +37,5 @@ FTP has special handling for:
 - `GetObjectChecksum` - Fast implementation which computes a server-side checksum of the file using native FTP commands
 - `DownloadDirectory` - Uses the FluentFTP implementation which handles all complexities internally
 - `UploadDirectory` - Uses the FluentFTP implementation which handles all complexities internally
+- `ListDirectory` - Correctly lists files based on the given filters
+- `ListObjects` - Correctly lists files
