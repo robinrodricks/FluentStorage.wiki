@@ -1,6 +1,6 @@
 ## How to run performance tests?
 
-1. Setup the local test project by following [these steps](/robinrodricks/FluentStorage/wiki/Automated-Tests)
+1. Setup the test project on your machine by following [these steps](/robinrodricks/FluentStorage/wiki/Automated-Tests)
 2. Run the `PerformanceTest` set of tests under `FluentStorage.Tests.Integration.Storage` test group for your chosen provider, to see the data roundtrip test. A single file will be created, uploaded, downloaded, and then verified.
 
 ## Test results
