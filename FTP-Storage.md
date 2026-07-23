@@ -28,3 +28,12 @@ IStore store = StorageFactory.FromConnectionString("ftp://host=hostname;user=use
 
 Use our simple [polycloud API](https://github.com/robinrodricks/FluentStorage#polycloud-api) to perform file and object manipulation operations.
 
+
+## Special handling
+
+FTP has special handling for:
+
+- `GetServer` - Returns all possible FTP server metadata
+- `GetObjectChecksum` - Fast implementation which computes a server-side checksum of the file using native FTP commands
+- `DownloadDirectory` - Uses the FluentFTP implementation which handles all complexities internally
+- `UploadDirectory` - Uses the FluentFTP implementation which handles all complexities internally
