@@ -31,3 +31,10 @@ Use our simple [polycloud API](https://github.com/robinrodricks/FluentStorage#po
 ## Path handling
 
 SFTP uses [unified paths](https://github.com/robinrodricks/FluentStorage/wiki/Unified-Path-System), however all file paths provided in API calls are appended to the "root directory" set when creating the SFTP store.
+
+## Special handling
+
+SFTP has special handling for:
+
+- `GetServer` - Returns all possible SFTP server metadata
+- `GetObjectChecksum` - Fast implementation which computes a server-side checksum of the file using native SSH Shell commands (a powerful engine built for Windows and Unix support, it detects which Shell utilities are available once, then quickly uses this information to compute a server-side hash of the file without needing to download it).
