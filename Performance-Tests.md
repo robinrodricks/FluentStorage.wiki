@@ -1,15 +1,17 @@
-## How to run performance tests?
-
-1. Setup the test project on your machine by following [these steps](/robinrodricks/FluentStorage/wiki/Automated-Tests)
-2. Run the `PerformanceTest` set of tests under `FluentStorage.Tests.Integration.Storage` test group for your chosen provider, to see the data roundtrip test. 
-
-## Test results
+## Testing method
 
 A single file is generated, uploaded, downloaded, and then verified.
 
 - The "SetBytes" test uses the `SetBytes` and `GetBytes` API
 - The "UploadObject" test uses the `UploadObject` and `DownloadObject` API
 - While they have equivalent functionality, performance might differ based on the provider implementation. 
+
+## How to run performance tests?
+
+1. Setup the test project on your machine by following [these steps](/robinrodricks/FluentStorage/wiki/Automated-Tests)
+2. Run the `PerformanceTest` set of tests under `FluentStorage.Tests.Integration.Storage` test group for your chosen provider, to see the data roundtrip test. 
+
+## Test results
 
 ### Local Disk performance
 Windows x64 machine, July 2026, FluentStorage 8.0.13:
