@@ -32,6 +32,18 @@ First import the `FluentStorage.Rules` NS and then use any of these rules:
 | **FullPathRule**  	        | `regexPatterns` | Only transfer objects whose full paths match the given regular expression(s), or blacklist files that match |
 
 
+## How do I only transfer changed files?
+
+Use the `StorageExistsMode.OverwriteIfChanged` mode to only overwrite files if they have changed.
+
+```cs
+// only download changed files
+await client.DownloadDirectory(@"/user/myapp/", @"C:\MyApp\publish\", StorageExistsMode.OverwriteIfChanged);
+
+// only upload changed files
+await client.UploadDirectory(@"/user/myapp/", @"C:\MyApp\publish\", StorageExistsMode.OverwriteIfChanged);
+```
+
 ## How do I only download PDF files within the attachments subfolder?
 
 Declare the rules and then call `DownloadDirectory` or `UploadDirectory` with those rules:
