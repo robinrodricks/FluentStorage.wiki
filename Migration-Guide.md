@@ -41,7 +41,7 @@ Instead of making multiple releases with constant breaking API changes, I decide
    - `DeleteAsync()` is renamed to `DeleteObject()` and will consistently delete a single file or folder from the bucket/server.
    - `DeleteObjects()` will consistently delete multiple files or folders from the bucket/server.
    - `DeleteObject` will no longer delete objects from a virtual directory, use `DeleteDirectory()` for that.
-   - `GetObjectMMD5` is removed and replaced with `GetObjectChecksum` that allows many more hashing algorithms.
+   - `GetObjectMD5` is removed and replaced with `GetObjectChecksum` that allows many more hashing algorithms.
 2. **New providers added**
    - [MongoDB GridFS](https://github.com/robinrodricks/FluentStorage/wiki/MongoDB-GridFS-Storage) using native MongoDB Driver
    - [MinIO](https://github.com/robinrodricks/FluentStorage/wiki/MinIO-Storage) using native Minio SDK
