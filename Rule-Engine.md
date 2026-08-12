@@ -1,7 +1,5 @@
 ﻿## API
 
-_**Tip:** For detailed documentation refer to the IntelliSense tips that appear when you call a given API method._
-
 These Polycloud API methods currently support the rule engine.
 
   - IStore.**UploadDirectory**()
