@@ -1,4 +1,4 @@
-This package lets you read and write files in a folder (or the root) of a git repository. The repository is cloned into a local working directory and every FluentStorage operation is performed against that working tree.
+This package lets you read and write files in a folder of a Git repository. The repository is cloned into a local working directory and every FluentStorage operation is performed against that working tree.
 
 In order to use FluentStorage to manage Git Repositories, you need to reference [FluentStorage.Git](https://www.nuget.org/packages/FluentStorage.Git/)  which wraps [LibGit2Sharp](https://github.com/libgit2/libgit2sharp/).
 
