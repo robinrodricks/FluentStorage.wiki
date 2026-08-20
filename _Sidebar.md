@@ -33,6 +33,7 @@
 - [Alibaba OSS Storage](/robinrodricks/FluentStorage/wiki/Alibaba-OSS-Storage)
 - [FTP Storage](/robinrodricks/FluentStorage/wiki/FTP-Storage)
 - [SFTP Storage](/robinrodricks/FluentStorage/wiki/SFTP-Storage)
+- [Git Repository Storage](/robinrodricks/FluentStorage/wiki/Git-Repository-Storage)
 
 ### [Message Storage](/robinrodricks/FluentStorage/wiki/Message-Storage)
 
