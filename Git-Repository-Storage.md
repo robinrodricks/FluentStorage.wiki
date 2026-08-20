@@ -21,7 +21,7 @@ In addition to supporting many `IStore` API methods, `GitStore` provides the fol
 
 * `GetCurrentCommit` - Returns the current HEAD commit, or null if the repository has no commits. Uses the repository's HEAD reference and returns its tip commit.
 
-* `GitCommit` - Stages all pending changes under the store's root and commits them. When `PullBeforeWrite` is true, the remote is pulled (best effort) before committing. Returns the created commit, or null if there was nothing to commit. Runs on a worker thread and maps Git exceptions.
+* `GitCommit` - Stages all pending changes under the store's root and commits them. When `PullBeforeWrite` is true, the remote is pulled (best effort) before committing. Returns the created commit, or `null` if there was nothing to commit. Runs on a worker thread and maps Git exceptions.
 
 * `GitCommitAndPush` - Commits all pending changes and pushes them to the remote. Calls `GitCommit` first, then `GitPush`, both operations are performed through their respective locked Git operations.
 
