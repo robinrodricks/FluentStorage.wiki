@@ -18,3 +18,4 @@
 - [In-Memory, Local Disk & ZIP](/robinrodricks/FluentStorage/wiki/Standard-Storage)
 - [FTP & FTPS Storage](/robinrodricks/FluentStorage/wiki/FTP-Storage)
 - [SFTP Storage](/robinrodricks/FluentStorage/wiki/SFTP-Storage)
+- [Git Repository Storage](/robinrodricks/FluentStorage/wiki/Git-Repository-Storage)
