@@ -1,6 +1,6 @@
-In order to use FluentStorage to manage Git Repositories, you need to reference [FluentStorage.Git](https://www.nuget.org/packages/FluentStorage.Git/)  which wraps [LibGit2Sharp](https://github.com/libgit2/libgit2sharp/).
-
 This package lets you read and write files in a folder (or the root) of a git repository. The repository is cloned into a local working directory and every FluentStorage operation is performed against that working tree.
+
+In order to use FluentStorage to manage Git Repositories, you need to reference [FluentStorage.Git](https://www.nuget.org/packages/FluentStorage.Git/)  which wraps [LibGit2Sharp](https://github.com/libgit2/libgit2sharp/).
 
 > **Note**: This package targets `net8.0` and `net9.0` only, because LibGit2Sharp 0.32 does not ship a `netstandard2.0` build.
 
