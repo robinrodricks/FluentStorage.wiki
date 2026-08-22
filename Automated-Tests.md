@@ -44,6 +44,14 @@ FluentStorage has a large suite of automated tests that run against all enabled 
             <td>✔️ Extremely well tested (95% test cases passing)</td>
         </tr>
         <tr>
+            <td>MongoDB GridFS</td>
+            <td>✔️ Extremely well tested (95% test cases passing)</td>
+        </tr>
+        <tr>
+            <td>Git</td>
+            <td>✔️ Extremely well tested (95% test cases passing)</td>
+        </tr>
+        <tr>
             <td>Azure Blobs</td>
             <td>⚠️ Not tested recently</td>
         </tr>
@@ -102,14 +110,6 @@ FluentStorage has a large suite of automated tests that run against all enabled 
         <tr>
             <td>Alibaba OSS</td>
             <td>❌ Never tested</td>
-        </tr>
-        <tr>
-            <td>MongoDB GridFS</td>
-            <td>✔️ Extremely well tested (95% test cases passing)</td>
-        </tr>
-        <tr>
-            <td>Git</td>
-            <td>✔️ Extremely well tested (95% test cases passing)</td>
         </tr>
     </tbody>
 </table>
