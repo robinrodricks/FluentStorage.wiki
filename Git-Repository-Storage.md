@@ -4,7 +4,7 @@ In order to use FluentStorage to manage Git Repositories, you need to reference 
 
 This package targets `net8.0` and `net9.0` only, because LibGit2Sharp 0.32 does not ship a `netstandard2.0` build.
 
-Special thanks to [Gustavo Mauricio de Barros](https://github.com/gumbarros) for the first version of this package.
+Special thanks to [Gustavo Mauricio de Barros](https://github.com/gumbarros) for the foundational version of this package.
 
 ## Configuration
 
