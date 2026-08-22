@@ -107,5 +107,9 @@ FluentStorage has a large suite of automated tests that run against all enabled 
             <td>MongoDB GridFS</td>
             <td>✔️ Extremely well tested (95% test cases passing)</td>
         </tr>
+        <tr>
+            <td>Git</td>
+            <td>✔️ Extremely well tested (95% test cases passing)</td>
+        </tr>
     </tbody>
 </table>
