@@ -57,10 +57,10 @@ var store = (GitStore)GitStorage.FromToken(url, token);
 // explicit commit/push (group many files into a single commit)
 await store.SetText("folder/a.txt", "aaa");
 await store.SetText("folder/b.txt", "bbb");
-await store.CommitAndPushAsync("add a and b");
+await store.GitCommitAndPush("add a and b");
 
 // or pull the latest remote changes
-await store.PullAsync();
+await store.GitPull();
 ```
 
 Automatic commit/push on every write:
